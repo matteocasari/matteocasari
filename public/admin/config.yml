@@ -27,8 +27,8 @@ backend:
 output:
   omit_empty_optional_fields: true
 
-site_url: https://matteocasari.netlify.app
-display_url: https://matteocasari.netlify.app
+site_url: https://matteocasariarchitetto.it
+display_url: https://matteocasariarchitetto.it
 
 # una sola colonna: il modulo da compilare, senza l'anteprima a destra
 editor:

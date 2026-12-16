@@ -10,7 +10,7 @@ const tel = cifre.startsWith("+") ? cifre : `+39${cifre}`;
 export const site = {
   name: "Matteo Casari Architetto",
   fullName: "Studio di Architettura Matteo Casari – Mirandola",
-  url: "https://matteocasari.netlify.app", // dominio definitivo da confermare: cambiarlo qui e in astro.config.mjs
+  url: "https://matteocasariarchitetto.it", // dominio (Aruba -> Netlify): se cambia, aggiornarlo anche in astro.config.mjs e public/admin/config.yml
   tagline: "Studio di architettura a Mirandola, nella bassa modenese",
   description:
     "Lo studio di architettura dell'Arch. Matteo Casari a Mirandola (MO) opera in progettazione urbanistica e architettonica, architettura del paesaggio, interni e design, acustica ambientale ed edilizia, direzione lavori e sicurezza in cantiere, certificazione energetica e valutazioni immobiliari.",
