@@ -9,8 +9,8 @@ logo:
 
 backend:
   name: github
-  # DA AGGIORNARE quando il repository passa all'account GitHub di Matteo (es. NomeUtenteMatteo/matteocasari)
-  repo: bdmediamain-maker/matteocasari
+  # repository di Matteo (account GitHub matteocasari)
+  repo: matteocasari/matteocasari
   branch: main
   # accesso con GitHub tramite il provider OAuth di Netlify
   # (OAuth App su GitHub con callback https://api.netlify.com/auth/done, client ID e secret inseriti su Netlify)
