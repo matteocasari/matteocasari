@@ -4,7 +4,7 @@ seoTitle: "Blocchi cassero Isotex: come funzionano e quando usarli"
 description: "Struttura antisismica, isolamento termico e acustico in un'unica parete: come si costruisce con i blocchi cassero in legno-cemento Isotex, come leggere i dati delle schede e quali sono i limiti."
 date: 2026-11-09T12:01:00+01:00
 updated: 2026-11-09T12:01:00+01:00
-cover: blog/blocchi-cassero-legno-cemento
+cover: /media/blog/blocchi-cassero-legno-cemento-1380.webp
 category: Sistemi costruttivi
 video:
   file: /video/blog-blocchi-cassero-legno-cemento.mp4

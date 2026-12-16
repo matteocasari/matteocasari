@@ -63,8 +63,11 @@ const seoTitle = [`${base} | Arch. Matteo Casari`, `${base} | Arch. Casari`, `${
       <div class="reveal">
         <h2 class="text-h2">{titoloConLuogo(p)}</h2>
         <div class="prose-mc mt-6">
-          {p.paras.map((x) => <p set:html={md(x)} />)}
-          {p.list?.map((l) => <>{l.title && <h3>{l.title}</h3>}<ul>{l.items.map((it) => <li set:html={md(it)} />)}</ul></>)}
+          {p.blocchi.map((b) =>
+            b.tipo === "p" ? <p set:html={md(b.testo)} />
+            : b.tipo === "titolo" ? <h3 set:html={md(b.testo)} />
+            : <>{b.titolo && <h3 set:html={md(b.titolo)} />}<ul>{b.voci.map((it) => <li set:html={md(it)} />)}</ul></>
+          )}
         </div>
         {p.documento && (
           <a href={p.documento.href} download class="group mt-8 flex items-center gap-5 rounded-2xl border border-line p-5 transition-colors hover:border-ink md:p-6">

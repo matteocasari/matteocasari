@@ -4,7 +4,7 @@ seoTitle: "Sisma Bonus 2026: aliquote, requisiti e cosa cambia dal 2027"
 description: "Il Sisma Bonus nel 2026: 50% sull'abitazione principale e 36% sugli altri immobili, cosa cambia dal 2027, il Sisma Bonus acquisti e cosa sapere nella bassa modenese."
 date: 2026-11-09T12:07:00+01:00
 updated: 2026-11-09T12:07:00+01:00
-cover: blog/sisma-bonus-2026
+cover: /media/blog/sisma-bonus-2026-1380.webp
 category: Sisma Bonus
 video:
   file: /video/blog-sisma-bonus-2026.mp4

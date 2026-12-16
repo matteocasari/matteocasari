@@ -1,0 +1,98 @@
+{
+  "ordine": 100,
+  "slug": "manifestazioni-di-pubblico-spettacolo",
+  "nav": "Pubblico spettacolo ed eventi",
+  "name": "Manifestazioni di pubblico spettacolo",
+  "serviceType": "Piani di sicurezza e relazioni tecniche per manifestazioni ed eventi",
+  "h1": "Sicurezza per manifestazioni di *pubblico spettacolo*",
+  "seoTitle": "Sicurezza eventi e pubblico spettacolo | Arch. Matteo Casari",
+  "description": "Relazioni tecniche e piani di sicurezza per concerti, fiere, eventi sportivi, spettacoli e locali con afflusso di pubblico: sopralluogo, analisi dei rischi, collaborazione con Forze dell'Ordine e Vigili del Fuoco.",
+  "hero": "/media/eventi/concerto-200-990.webp",
+  "card": "/media/eventi/piazza-concerto-800.webp",
+  "short": "Relazioni tecniche e piani di sicurezza per concerti, fiere, eventi sportivi e locali con afflusso di pubblico, in dialogo con le autorità.",
+  "lead": "Lo studio si occupa della **redazione di pratiche per il pubblico spettacolo**: consulenza, elaborazione e stesura dei documenti di sicurezza per **manifestazioni pubbliche** come concerti, fiere ed eventi sportivi, per spettacoli teatrali, musicali e cinematografici e per i **locali con afflusso di pubblico**, dai ristoranti alle discoteche, dai centri commerciali ai musei.",
+  "tags": [
+    "Piani di sicurezza",
+    "Relazioni tecniche",
+    "Eventi all’aperto",
+    "Gestione della folla"
+  ],
+  "blocks": [
+    {
+      "type": "split",
+      "eyebrow": "Il team",
+      "title": "Competenze diverse per un unico obiettivo: la sicurezza",
+      "paras": [
+        "Il team è composto da **risk manager** che individuano e valutano i rischi, **security manager** che progettano le strategie di protezione, **esperti di gestione eventi** che assicurano fluidità operativa e coordinamento, e **architetti** che valutano adeguatezza strutturale, vie di esodo e conformità edilizia."
+      ],
+      "img": "/media/eventi/piano-sicurezza-1100.webp",
+      "contain": true
+    },
+    {
+      "type": "phases",
+      "title": "Il metodo operativo: dalla valutazione all’applicazione",
+      "intro": [
+        "Un processo rigoroso, strutturato in fasi definite per un risultato completo, efficace e personalizzato."
+      ],
+      "items": [
+        {
+          "title": "Ricognizione e analisi",
+          "text": "Sopralluogo dettagliato delle aree: logistica, vie di accesso e di fuga, punti critici e peculiarità del contesto. Poi l’analisi di ogni potenziale pericolo – ambientale, strutturale, legato alla folla e al tipo di evento – con probabilità e conseguenze di ogni scenario.",
+          "img": "/media/eventi/misure-622.webp"
+        },
+        {
+          "title": "Collaborazione istituzionale",
+          "text": "Interagiamo con Forze dell’Ordine, Vigili del Fuoco e istituzioni competenti per integrare direttive ed esigenze territoriali, allineando il piano alle normative, alle best practice e al contesto locale.",
+          "img": "/media/eventi/normative-882.webp"
+        },
+        {
+          "title": "Piano e applicazione",
+          "text": "Procedure operative, piani di emergenza, schemi di evacuazione, gestione della folla e protocolli di comunicazione. Non ci limitiamo al documento: affianchiamo il cliente nell’applicazione e nella formazione del personale.",
+          "img": "/media/eventi/piazza-concerto-800.webp"
+        }
+      ]
+    },
+    {
+      "type": "videos",
+      "title": "Alcune manifestazioni seguite",
+      "intro": "Relazioni tecniche e piani della sicurezza redatti dallo studio.",
+      "items": [
+        {
+          "id": "GKccRABQXpY",
+          "thumb": "/media/video/cinevalley-1280.webp",
+          "title": "CineValley – Il Villaggio del Cinema, San Felice sul Panaro (2024)"
+        },
+        {
+          "id": "Q-Qa_T2o4cM",
+          "thumb": "/media/video/villaggio-fantozzi-1280.webp",
+          "title": "Villaggio Fantozzi, San Felice sul Panaro (2023)"
+        },
+        {
+          "id": "x0VnuzdunCw",
+          "thumb": "/media/video/supercar-napoli-1280.webp",
+          "title": "I° Supercar Napoli 2024, piazza del Plebiscito"
+        }
+      ]
+    }
+  ],
+  "cta": "Stai organizzando un evento o una manifestazione?",
+  "faq": [
+    {
+      "q": "Per quali eventi redigete il piano di sicurezza?",
+      "a": "Concerti, fiere, eventi sportivi, spettacoli teatrali, musicali e cinematografici e locali con afflusso di pubblico, anche per manifestazioni all’aperto fino a 200 persone per area spettacolo."
+    },
+    {
+      "q": "Cosa contiene la documentazione?",
+      "a": "Relazione tecnica con planimetria, accessi e vie di fuga, dimensionamento delle aree, impianti e misure antincendio, servizio di vigilanza, presidio sanitario e procedure di emergenza."
+    },
+    {
+      "q": "Vi interfacciate con le autorità?",
+      "a": "Sì: con Forze dell’Ordine, Vigili del Fuoco e istituzioni competenti, per allineare il piano alle direttive e al contesto locale."
+    }
+  ],
+  "progetti": [
+    "cinevalley-san-felice-sul-panaro",
+    "notti-saponate-revival-mirandola",
+    "obiettivo-zero-mirandola"
+  ]
+}

@@ -4,7 +4,7 @@ seoTitle: "APE: quando serve, quanto dura e come migliorare la classe"
 description: "L'attestato di prestazione energetica: cosa indica, quando è obbligatorio, quanto dura, le regole in Emilia-Romagna, le sanzioni e come migliorare la classe energetica di una casa."
 date: 2026-11-09T12:06:00+01:00
 updated: 2026-11-09T12:06:00+01:00
-cover: blog/ape-quando-serve
+cover: /media/blog/ape-quando-serve-1380.webp
 category: Energia
 video:
   file: /video/blog-ape-quando-serve.mp4

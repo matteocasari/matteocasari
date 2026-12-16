@@ -1,3 +1,4 @@
+import { articoli } from "../lib/blog";
 // llms.txt: indice leggibile dai motori generativi (GEO). https://llmstxt.org
 import type { APIRoute } from "astro";
 import { getCollection } from "astro:content";
@@ -8,7 +9,7 @@ import { guide } from "../data/guide";
 import { plain } from "../lib/md";
 
 export const GET: APIRoute = async () => {
-  const posts = (await getCollection("blog")).sort((a, b) => +b.data.date - +a.data.date);
+  const posts = (await articoli()).sort((a, b) => +b.data.date - +a.data.date);
   const u = (p: string) => new URL(p, site.url).href;
   const txt = `# ${site.name} – Studio di architettura a Mirandola (MO)
 

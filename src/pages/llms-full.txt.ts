@@ -1,3 +1,4 @@
+import { articoli } from "../lib/blog";
 // llms-full.txt: tutto il contenuto testuale del sito in un unico file (GEO).
 import type { APIRoute } from "astro";
 import { getCollection } from "astro:content";
@@ -26,7 +27,7 @@ const blockText = (b: Block): string => {
 };
 
 export const GET: APIRoute = async () => {
-  const posts = (await getCollection("blog")).sort((a, b) => +b.data.date - +a.data.date);
+  const posts = (await articoli()).sort((a, b) => +b.data.date - +a.data.date);
   const u = (p: string) => new URL(p, site.url).href;
   const out = [
     `# ${site.name}\n\n${site.description}\n\nSito: ${site.url} · Telefono: ${site.phone.label} · Email: ${site.email} · Facebook: ${site.facebook}\nIndirizzo: ${site.address.street}, ${site.address.postalCode} ${site.address.city} (${site.address.province}). P. IVA ${site.piva}.`,

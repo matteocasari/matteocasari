@@ -6,6 +6,7 @@ export const GET: APIRoute = () =>
     `User-agent: *
 Allow: /
 Disallow: /grazie/
+Disallow: /admin/
 
 User-agent: GPTBot
 Allow: /

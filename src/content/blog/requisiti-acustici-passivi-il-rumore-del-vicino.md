@@ -4,7 +4,7 @@ seoTitle: "Requisiti acustici passivi: i limiti del DPCM 5/12/1997"
 description: "Isolamento tra alloggi, calpestio e rumore degli impianti: cosa chiede il DPCM 5 dicembre 1997, i difetti che tornano nei collaudi e come lo studio segue il percorso dal progetto al collaudo in opera."
 date: 2026-11-09T12:05:00+01:00
 updated: 2026-11-09T12:05:00+01:00
-cover: blog/requisiti-acustici-passivi
+cover: /media/blog/requisiti-acustici-passivi-1380.webp
 category: Acustica
 video:
   file: /video/blog-requisiti-acustici-passivi.mp4

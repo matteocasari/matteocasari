@@ -4,7 +4,7 @@ seoTitle: "Premio Calvino XXXIX: il giudizio su Skypass di Matteo Casari"
 description: "La scheda di lettura del Comitato del Premio Italo Calvino (XXXIX edizione) su Skypass, il romanzo di Matteo Casari."
 date: 2026-08-03
 updated: 2026-08-03
-cover: blog/premio-calvino
+cover: /media/blog/premio-calvino-464.webp
 category: Skypass
 ---
 

@@ -1,4 +1,6 @@
 ---
+import pagine from "../../data/contenuti/pagine.json";
+import { articoli } from "../../lib/blog";
 import { getCollection } from "astro:content";
 import Base from "../../layouts/Base.astro";
 import PageHero from "../../components/PageHero.astro";
@@ -6,7 +8,7 @@ import Img from "../../components/Img.astro";
 import { abs } from "../../lib/schema";
 import { media } from "../../lib/media";
 
-const posts = (await getCollection("blog")).sort((a, b) => +b.data.date - +a.data.date);
+const posts = (await articoli()).sort((a, b) => +b.data.date - +a.data.date);
 const fmt = (d: Date) => d.toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric" });
 const crumbs = [{ name: "Blog", path: "/blog/" }];
 // numeri in accento, segmenti di avanzamento neutri (stile editoriale sobrio)
@@ -16,15 +18,15 @@ const blog = { "@type": "Blog", "@id": abs("/blog/#blog"), name: "Blog di Matteo
 ---
 
 <Base footerCta={false} frames={false}
-  title="Blog: sisma, acustica, energia e Skypass | Arch. Casari"
-  description="Il blog dell'architetto Matteo Casari: video-articoli su Sisma Bonus, ricostruzione, acustica, APE e sistemi costruttivi nella bassa modenese, interviste e notizie su Skypass, il suo primo romanzo."
+  title={pagine.blog.seo.titolo}
+  description={pagine.blog.seo.descrizione}
   image="blog/sulpanaro"
   overlay
   crumbs={crumbs}
   pageType="CollectionPage"
   schema={[blog]}
 >
-  <PageHero image="blog/skypass" split contain={false} eyebrow="Blog" title="Approfondimenti, interviste e *Skypass*" text="Sisma Bonus, ricostruzione, acustica, energia e sistemi costruttivi spiegati in brevi video dall’Arch. Matteo Casari, le interviste e le notizie sul suo romanzo d’esordio." crumbs={crumbs} />
+  <PageHero image={pagine.blog.hero.immagine} split contain={false} eyebrow={pagine.blog.hero.etichetta} title={pagine.blog.hero.titolo} text={pagine.blog.hero.testo} crumbs={crumbs} />
 
   <!-- Sticky Content Switch: a sinistra il titolo resta fermo, a destra scorrono le copertine;
        quando una copertina arriva al centro dello schermo il testo a sinistra cambia con lei. -->

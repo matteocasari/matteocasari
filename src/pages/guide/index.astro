@@ -1,4 +1,5 @@
 ---
+import pagine from "../../data/contenuti/pagine.json";
 import Base from "../../layouts/Base.astro";
 import PageHero from "../../components/PageHero.astro";
 import Img from "../../components/Img.astro";
@@ -18,14 +19,14 @@ const raccolta = {
 ---
 
 <Base footerCta={false}
-  title="Guide: pratiche edilizie, bonus, APE, acustica | Arch. Casari"
-  description="Risposte chiare dell'Arch. Matteo Casari di Mirandola alle domande più frequenti: costi dell'architetto, CILA e SCIA, sanatorie, APE, acustica, bonus edilizi 2026, sicurezza in cantiere ed eventi."
+  title={pagine.guide.seo.titolo}
+  description={pagine.guide.seo.descrizione}
   image="progettazione/schizzo"
   overlay
   crumbs={crumbs}
   schema={[raccolta]}
 >
-  <PageHero image="progettazione/schizzo" eyebrow="Guide" title="Le risposte alle domande *più frequenti*" text="Costi, pratiche edilizie, sanatorie, APE, acustica, bonus, sicurezza ed eventi: spiegati in modo semplice dall’Arch. Matteo Casari, con le norme di riferimento e la data di aggiornamento." crumbs={crumbs} />
+  <PageHero image={pagine.guide.hero.immagine} eyebrow={pagine.guide.hero.etichetta} title={pagine.guide.hero.titolo} text={pagine.guide.hero.testo} crumbs={crumbs} />
 
   {categorie.map((c, ci) => (
     <section class:list={["py-10 md:py-12", ci % 2 === 1 && "bg-sand-light"]} aria-label={c}>

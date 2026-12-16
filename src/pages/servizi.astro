@@ -1,4 +1,5 @@
 ---
+import pagine from "../data/contenuti/pagine.json";
 import Base from "../layouts/Base.astro";
 import PageHero from "../components/PageHero.astro";
 import Img from "../components/Img.astro";
@@ -13,15 +14,15 @@ const list = { "@type": "ItemList", name: "Servizi dello studio Matteo Casari Ar
 ---
 
 <Base footerCta={false}
-  title="Servizi di architettura a Mirandola | Arch. Matteo Casari"
-  description="Progettazione e direzione lavori, interni, rendering, Sisma Bonus, acustica, APE, giardini, sicurezza nei cantieri, valutazioni immobiliari e piani di sicurezza per eventi: i servizi dello studio di Mirandola."
+  title={pagine.servizi.seo.titolo}
+  description={pagine.servizi.seo.descrizione}
   image="progettazione/schizzo"
   overlay
   crumbs={crumbs}
   pageType="CollectionPage"
   schema={[list, ...servizi.map((s) => serviceSchema(s.slug))]}
 >
-  <PageHero image="home/mappa-servizi" split eyebrow="Servizi" title="Tutti i servizi dello studio, *un solo interlocutore*" text="Lo studio di architettura in Mirandola **Matteo Casari Architetto** opera in diversificati ambiti di intervento: dalla progettazione urbanistica e architettonica all’acustica, dalla direzione lavori alla certificazione energetica." crumbs={crumbs} />
+  <PageHero image={pagine.servizi.hero.immagine} split eyebrow={pagine.servizi.hero.etichetta} title={pagine.servizi.hero.titolo} text={pagine.servizi.hero.testo} crumbs={crumbs} />
 
   <section class="container-site py-10 md:py-14" aria-label="Elenco dei servizi">
     <ol class="divide-y divide-line border-y border-line">

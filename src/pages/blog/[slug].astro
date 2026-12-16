@@ -1,4 +1,5 @@
 ---
+import { articoli } from "../../lib/blog";
 // Articoli del blog con gli URL originali (/blog/<slug>/)
 import { getCollection, render } from "astro:content";
 import Base from "../../layouts/Base.astro";
@@ -7,7 +8,7 @@ import { abs, imageObject, PERSON } from "../../lib/schema";
 import { media } from "../../lib/media";
 
 export async function getStaticPaths() {
-  const posts = await getCollection("blog");
+  const posts = await articoli();
   return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
 }
 const { post } = Astro.props;
@@ -16,7 +17,7 @@ const { Content } = await render(post);
 const path = Astro.url.pathname;
 const fmt = (x: Date) => x.toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric" });
 const crumbs = [{ name: "Blog", path: "/blog/" }, { name: d.title.split(/[:–]/)[0].trim(), path }];
-const others = (await getCollection("blog")).filter((x) => x.id !== post.id).sort((a, b) => +b.data.date - +a.data.date).slice(0, 3);
+const others = (await articoli()).filter((x) => x.id !== post.id).sort((a, b) => +b.data.date - +a.data.date).slice(0, 3);
 const v = d.video;
 // testo dell'articolo senza markdown: trascrizione del video-articolo per lo schema VideoObject
 const testo = (post.body ?? "").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/^\|?\s*-{3}.*$/gm, "").replace(/[#*|>]/g, " ").replace(/\s+/g, " ").trim();

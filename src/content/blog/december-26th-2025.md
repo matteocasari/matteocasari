@@ -3,7 +3,7 @@ title: "Skypass – intervista su SulPanaro.com"
 description: "Chi è Matteo Casari, architetto di Mirandola: studi, impegno politico e ordinistico, e come è nato Skypass. L'intervista pubblicata da SulPanaro.com."
 date: 2025-12-26
 updated: 2025-12-26
-cover: blog/sulpanaro
+cover: /media/blog/sulpanaro-1100.webp
 category: Skypass
 ---
 

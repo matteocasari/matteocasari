@@ -3,3 +3,7 @@ dist/
 .astro/
 .media-cache/
 .DS_Store
+
+# foto caricate dal pannello: versioni generate a ogni build da scripts/media-caricate.mjs
+public/media/caricate/
+src/data/media-caricate.json

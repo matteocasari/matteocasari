@@ -1,0 +1,107 @@
+{
+  "ordine": 40,
+  "slug": "coordinatore-sicurezza-cantiere",
+  "domanda": "Quando serve il coordinatore della sicurezza in cantiere?",
+  "breve": "Coordinatore della sicurezza",
+  "seoTitle": "Quando serve il coordinatore della sicurezza | Arch. Casari",
+  "description": "CSP e CSE, notifica preliminare, PSC e POS: quando il committente deve nominare il coordinatore della sicurezza secondo il D.Lgs. 81/2008 e cosa rischia senza.",
+  "categoria": "Sicurezza",
+  "inBreve": "Il coordinatore della sicurezza è obbligatorio quando nel cantiere lavora **più di un’impresa**, anche in momenti diversi (art. 90 del D.Lgs. 81/2008). Il committente nomina il coordinatore per la progettazione (CSP) prima di affidare i lavori e quello per l’esecuzione (CSE) prima che inizino. Nei lavori privati sotto i 100.000 euro non soggetti a permesso di costruire, il CSE svolge anche il ruolo del CSP.",
+  "punti": [
+    "Basta la presenza di due imprese, anche non contemporanee, per far scattare l’obbligo.",
+    "Il coordinatore redige il PSC; ogni impresa redige il proprio POS.",
+    "La notifica preliminare (art. 99) va inviata prima dell’inizio dei lavori nei casi previsti.",
+    "Una notifica obbligatoria mancante può far perdere le detrazioni fiscali.",
+    "Dal 1° ottobre 2024 nei cantieri serve la patente a crediti per imprese e lavoratori autonomi."
+  ],
+  "sezioni": [
+    {
+      "h2": "Chi nomina il coordinatore e quando",
+      "paras": [
+        "Il committente, cioè chi fa eseguire i lavori, nomina il coordinatore per la progettazione contestualmente all’affidamento dell’incarico di progettazione, e quello per l’esecuzione prima dell’affidamento dei lavori. Spesso sono la stessa persona.",
+        "La regola vale anche per i lavori in casa: se il bagno lo rifà un’impresa e l’impianto elettrico un’altra, il coordinatore serve."
+      ]
+    },
+    {
+      "h2": "PSC, POS e fascicolo dell’opera",
+      "table": {
+        "head": [
+          "Documento",
+          "Chi lo redige",
+          "A cosa serve"
+        ],
+        "rows": [
+          {
+            "celle": [
+              "PSC, piano di sicurezza e coordinamento",
+              "Il coordinatore per la progettazione",
+              "Organizza il cantiere e gestisce le interferenze tra le imprese"
+            ]
+          },
+          {
+            "celle": [
+              "POS, piano operativo di sicurezza",
+              "Ogni impresa esecutrice",
+              "Descrive i rischi e le misure delle proprie lavorazioni"
+            ]
+          },
+          {
+            "celle": [
+              "Fascicolo dell’opera",
+              "Il coordinatore",
+              "Raccoglie le informazioni utili per la manutenzione futura dell’edificio"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "h2": "La notifica preliminare",
+      "paras": [
+        "L’art. 99 del D.Lgs. 81/2008 impone al committente di inviare la notifica preliminare prima dell’inizio dei lavori quando nel cantiere operano più imprese, oppure una sola impresa per almeno 200 uomini-giorno. La notifica va affissa in cantiere.",
+        "Per le detrazioni fiscali sui lavori edilizi, l’Agenzia delle Entrate richiede la notifica preliminare quando è obbligatoria: dimenticarla può costare il bonus."
+      ]
+    },
+    {
+      "h2": "L’esperienza dello studio",
+      "paras": [
+        "L’Arch. Matteo Casari è abilitato come coordinatore della sicurezza in fase di progettazione ed esecuzione e dal 2016 è direttore di cantiere nei cantieri della [ricostruzione post-sisma](/progetti/direzione-cantiere-post-sisma-emilia-2012/) della bassa modenese. Ha seguito anche cantieri pubblici, come il rifacimento di 943 metri quadrati di copertura del [cimitero di San Possidonio](/progetti/cimitero-san-possidonio/)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Se lavora una sola impresa serve il coordinatore?",
+      "a": "No, il coordinatore non è obbligatorio. Può però servire la notifica preliminare se l’impresa lavora per almeno 200 uomini-giorno, e l’obbligo scatta se in corso d’opera arriva una seconda impresa."
+    },
+    {
+      "q": "Il coordinatore può essere il direttore dei lavori?",
+      "a": "Sì, se ha i requisiti professionali previsti dal D.Lgs. 81/2008. Non può invece essere un dipendente dell’impresa esecutrice."
+    },
+    {
+      "q": "Cosa rischia il committente senza coordinatore?",
+      "a": "Sanzioni penali e amministrative previste dal D.Lgs. 81/2008, oltre alla responsabilità per eventuali incidenti e al rischio di perdere le detrazioni fiscali."
+    }
+  ],
+  "fonti": [
+    {
+      "t": "D.Lgs. 9 aprile 2008 n. 81 (artt. 89, 90, 99, 100)",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2008-04-09;81"
+    },
+    {
+      "t": "Agenzia delle Entrate: Ristrutturazioni edilizie, le agevolazioni fiscali",
+      "url": "https://www.agenziaentrate.gov.it/portale/ristrutturazioni-edilizie-le-agevolazioni-fiscali"
+    }
+  ],
+  "servizi": [
+    "sicurezza-nei-cantieri"
+  ],
+  "progetti": [
+    "cimitero-san-possidonio",
+    "direzione-cantiere-post-sisma-emilia-2012",
+    "restauro-cippo-tre-martiri-cavezzo"
+  ],
+  "img": "/media/progetti/direzione-cantiere/foto-05-1067.webp",
+  "pubblicata": "2026-10-27",
+  "aggiornata": "2026-10-27"
+}

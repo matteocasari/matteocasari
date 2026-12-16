@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Guida al pannello · Matteo Casari Architetto</title>
+  <style>
+    @font-face { font-family: 'Montserrat Casari'; src: url('/admin/fonts/montserrat.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+    :root { --red: #c21c41; --red-dark: #9e1735; --ink: #0a0a0a; --muted: #5b5b5b; --line: #e2e1dd; --tint: #f7f3f1; --paper: #ffffff; --yellow: #fff6d6; }
+    * { box-sizing: border-box; }
+    html { background: var(--paper); }
+    body { margin: 0; font-family: 'Montserrat Casari', system-ui, sans-serif; color: var(--ink); font-size: 17px; line-height: 1.6; }
+    main { max-width: 860px; margin: 0 auto; padding: 28px 20px 64px; }
+    h1, h2 { letter-spacing: -0.03em; line-height: 1.1; }
+    h1 { font-size: 34px; font-weight: 800; margin: 0 0 6px; }
+    h1 span { color: var(--red); }
+    .lead { color: var(--muted); font-size: 18px; margin: 0 0 22px; }
+    nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; margin: 18px 0 30px; }
+    nav a { display: block; border: 2px solid var(--line); border-radius: 12px; padding: 14px 16px; text-decoration: none; color: var(--ink); font-weight: 700; background: var(--paper); }
+    nav a:hover, nav a:focus { border-color: var(--red); color: var(--red); }
+    nav a small { display: block; font-weight: 400; color: var(--muted); font-size: 14px; margin-top: 2px; }
+    section { border-top: 3px solid var(--ink); padding-top: 18px; margin-top: 34px; }
+    h2 { font-size: 26px; font-weight: 800; margin: 0 0 4px; }
+    .intro { color: var(--muted); margin: 0 0 14px; }
+    ol.steps { list-style: none; counter-reset: s; margin: 0; padding: 0; }
+    ol.steps > li { counter-increment: s; display: grid; grid-template-columns: 44px 1fr; gap: 14px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+    ol.steps > li::before { content: counter(s); width: 38px; height: 38px; border-radius: 50%; background: var(--red); color: #fff; font-weight: 800; font-size: 18px; display: flex; align-items: center; justify-content: center; }
+    ol.steps b { display: block; font-size: 18px; }
+    .btn { display: inline-block; background: var(--red); color: #fff; border-radius: 6px; padding: 1px 10px; font-weight: 700; font-size: 15px; white-space: nowrap; }
+    .box { background: var(--tint); border-left: 5px solid var(--red); border-radius: 8px; padding: 12px 16px; margin: 16px 0; }
+    .warn { background: var(--yellow); border-left: 5px solid #c99a06; border-radius: 8px; padding: 12px 16px; margin: 16px 0; }
+    .box p, .warn p { margin: 0; }
+    .rules { display: grid; gap: 10px; margin: 8px 0 0; padding: 0; list-style: none; }
+    .rules li { background: var(--tint); border-radius: 10px; padding: 12px 16px; }
+    .rules li b { color: var(--red-dark); }
+    table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 16px; }
+    td { border-bottom: 1px solid var(--line); padding: 8px 6px; vertical-align: top; }
+    td:first-child { white-space: nowrap; font-family: ui-monospace, Consolas, monospace; color: var(--red-dark); }
+    footer { margin-top: 40px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); padding-top: 12px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Guida al pannello, <span>passo per passo.</span></h1>
+  <p class="lead">Da qui si cambiano tutti i contenuti del sito: progetti, articoli, servizi, guide, domande, testi delle pagine, contatti e biografia. L’aspetto del sito (colori, caratteri, impaginazione) resta com’è.</p>
+
+  <ul class="rules">
+    <li><b>Si salva solo con il pulsante <span class="btn">Salva</span></b>, in alto a destra. Se esci senza premerlo, le modifiche non vengono salvate.</li>
+    <li><b>Dopo aver salvato, aspetta 2 minuti.</b> Il sito si aggiorna da solo. Poi apri il sito e ricarica la pagina.</li>
+    <li><b>Ogni salvataggio viene registrato.</b> Se qualcosa non va, scrivici: possiamo rimettere com’era qualsiasi versione precedente.</li>
+  </ul>
+
+  <nav aria-label="Cosa vuoi fare">
+    <a href="#progetto">Aggiungere un progetto<small>con le foto</small></a>
+    <a href="#correggere">Correggere un progetto<small>testo, foto, ordine</small></a>
+    <a href="#nascondere">Nascondere un progetto<small>senza cancellarlo</small></a>
+    <a href="#articolo">Scrivere un articolo<small>blog</small></a>
+    <a href="#servizi">Servizi e guide<small>testi e sezioni</small></a>
+    <a href="#altro">Domande, pagine, contatti<small>e biografia</small></a>
+    <a href="#scrivere">Come si scrive<small>grassetto, corsivo, link</small></a>
+  </nav>
+
+  <section id="progetto">
+    <h2>Aggiungere un progetto</h2>
+    <p class="intro">Voce <b>Progetti</b> nel menu a sinistra.</p>
+    <ol class="steps">
+      <li><div><b>Premi <span class="btn">Nuovo progetto</span></b> in alto.</div></li>
+      <li><div><b>Compila nome, comune, anno e categoria.</b> Il comune nei titoli lo aggiunge il sito dove serve.</div></li>
+      <li><div><b>Scrivi la frase di presentazione</b>: una o due frasi, compaiono in apertura, nelle schede e su Google.</div></li>
+      <li><div><b>Carica la copertina</b>: trascina la foto nel riquadro o premi <span class="btn">Sfoglia</span>. Meglio orizzontale.</div></li>
+      <li><div><b>Scrivi il testo del progetto</b>: problema di partenza, soluzione, materiali, tempi, numeri. Paragrafi separati da una riga vuota.</div></li>
+      <li><div><b>Trascina tutte le foto insieme</b> nel campo <b>Foto del progetto</b>, poi riordinale trascinandole.</div></li>
+      <li><div><b>Premi <span class="btn">Salva</span>.</b> Dopo 2 minuti il progetto è online, in cima alla pagina Progetti.</div></li>
+    </ol>
+    <div class="box"><p><b>Le foto non vanno preparate.</b> Vanno bene anche quelle del telefono o le tavole esportate: il pannello le alleggerisce prima di caricarle e il sito ne prepara da solo le versioni per telefono, tablet e schermo grande.</p></div>
+    <div class="box"><p><b>Tante foto?</b> Usa <b>Foto divise in sezioni</b>: ogni sezione ha un titolo (es. Esterni, Interni, Cantiere), due righe di testo e le sue foto. Se ci sono sezioni, la galleria unica non si vede.</p></div>
+  </section>
+
+  <section id="correggere">
+    <h2>Correggere un progetto</h2>
+    <ol class="steps">
+      <li><div><b>Apri Progetti e clicca sul progetto.</b> Puoi cercarlo con la lente o raggrupparli per categoria.</div></li>
+      <li><div><b>Cambia quello che serve</b> e premi <span class="btn">Salva</span>.</div></li>
+    </ol>
+    <table>
+      <tr><td>In evidenza in home</td><td>la home mostra i primi 3 progetti con questa spunta.</td></tr>
+      <tr><td>Posizione nell’elenco</td><td>numero più basso = più in alto nella pagina Progetti. I nuovi partono da 0, cioè in cima.</td></tr>
+      <tr><td>Servizi coinvolti</td><td>collega il progetto alle pagine dei servizi.</td></tr>
+      <tr><td>Documento PDF</td><td>una relazione o una tavola da scaricare.</td></tr>
+      <tr><td>Video YouTube</td><td>basta incollare il link del video.</td></tr>
+    </table>
+  </section>
+
+  <section id="nascondere">
+    <h2>Nascondere un progetto</h2>
+    <p>Spunta <b>Bozza (non pubblicato)</b> e salva: il progetto resta nel pannello ma sparisce dal sito. Per rimetterlo, togli la spunta. Funziona allo stesso modo per gli articoli.</p>
+    <div class="warn"><p><b>Elimina</b> cancella il progetto per sempre dal pannello (noi possiamo comunque recuperarlo). Se hai un dubbio, usa la bozza.</p></div>
+  </section>
+
+  <section id="articolo">
+    <h2>Scrivere un articolo</h2>
+    <ol class="steps">
+      <li><div><b>Voce Blog, poi <span class="btn">Nuovo articolo</span>.</b></div></li>
+      <li><div><b>Titolo, descrizione, data e copertina.</b> La categoria è una parola (es. Acustica, Sisma Bonus, Skypass).</div></li>
+      <li><div><b>Scrivi il testo.</b> Puoi usare titoletti, elenchi, link e inserire immagini nel testo.</div></li>
+      <li><div><b>Collegamenti a fianco dell’articolo</b>: aggiungi le pagine del sito che c’entrano (es. un servizio o una guida).</div></li>
+      <li><div><b>Premi <span class="btn">Salva</span>.</b></div></li>
+    </ol>
+  </section>
+
+  <section id="servizi">
+    <h2>Servizi e guide</h2>
+    <p class="intro">Le pagine dei servizi sono fatte a <b>sezioni</b>: testo con foto, schede, fasi di lavoro, tabelle, gallerie, video.</p>
+    <ol class="steps">
+      <li><div><b>Apri il servizio</b> e poi <b>Sezioni della pagina</b>: ogni riga è una sezione, nell’ordine in cui compare.</div></li>
+      <li><div><b>Clicca su una sezione per aprirla</b> e cambiarne testi o foto. Trascinala per spostarla.</div></li>
+      <li><div><b>Per aggiungere una sezione</b> premi <span class="btn">Aggiungi</span> e scegli il tipo: l’impaginato è già pronto.</div></li>
+    </ol>
+    <div class="box"><p><b>Guide:</b> quando ne aggiorni una, cambia anche la <b>Data di aggiornamento</b>: Google e gli assistenti AI la leggono. Il campo <b>In breve</b> è la risposta diretta (40-80 parole).</p></div>
+  </section>
+
+  <section id="altro">
+    <h2>Domande, pagine, contatti e biografia</h2>
+    <table>
+      <tr><td>Domande frequenti</td><td>le domande sullo studio (home e Chi sono) e quelle per argomento.</td></tr>
+      <tr><td>Testi delle pagine</td><td>titoli e testi della home e delle aperture delle altre pagine, più titolo e descrizione per Google.</td></tr>
+      <tr><td>Lo studio</td><td>email, telefono (anche WhatsApp), indirizzo, biografia, qualifiche, incarichi, il metodo, link e collaborazioni, intervista, sistemi costruttivi.</td></tr>
+    </table>
+    <div class="warn"><p>Cambiando il <b>telefono</b> cambiano anche il pulsante WhatsApp e i dati per Google in tutto il sito.</p></div>
+  </section>
+
+  <section id="scrivere">
+    <h2>Come si scrive</h2>
+    <p class="intro">Nei campi di testo semplici si usano questi segni (nei testi lunghi ci sono i pulsanti).</p>
+    <table>
+      <tr><td>**parola**</td><td><b>grassetto</b></td></tr>
+      <tr><td>*parola*</td><td><i>corsivo</i> (nei titoli: la parte in corsivo)</td></tr>
+      <tr><td>[testo](/acustica/)</td><td>link a una pagina del sito</td></tr>
+      <tr><td>[testo](https://...)</td><td>link a un altro sito (si apre in una nuova scheda)</td></tr>
+    </table>
+    <div class="box"><p><b>Titolo e descrizione per Google:</b> titolo entro 65 caratteri, descrizione entro 155. Meglio con il tipo di lavoro e il luogo.</p></div>
+  </section>
+
+  <footer>Pannello del sito di Matteo Casari Architetto. Per qualsiasi dubbio scrivi ad Altalogik.</footer>
+</main>
+</body>
+</html>

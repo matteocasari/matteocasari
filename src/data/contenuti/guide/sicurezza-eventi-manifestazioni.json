@@ -1,0 +1,130 @@
+{
+  "ordine": 120,
+  "slug": "sicurezza-eventi-manifestazioni",
+  "domanda": "Cosa serve per organizzare un evento o una sagra in sicurezza?",
+  "breve": "Sicurezza di eventi e sagre",
+  "seoTitle": "Eventi e sagre: permessi e piano di sicurezza | Arch. Casari",
+  "description": "SCIA o licenza, relazione tecnica, commissione di vigilanza, piano di emergenza e soccorso sanitario: cosa serve per un evento, un concerto o una sagra a Mirandola e in provincia di Modena.",
+  "categoria": "Eventi e pubblico spettacolo",
+  "inBreve": "Dipende da quante persone attendi e dal tipo di evento. Per gli spettacoli fino a **200 partecipanti** che finiscono entro le 24 basta una **SCIA** al Comune (art. 68 del TULPS). Dal 2025 gli spettacoli dal vivo fino a **2.000 partecipanti** tra le 8 e l’1 possono partire con la SCIA e la **relazione tecnica** di un professionista iscritto all’albo (art. 7 del DL 201/2024). Negli altri casi serve la verifica della **commissione di vigilanza**, che a Mirandola è comunale. Il piano di emergenza serve per qualsiasi manifestazione.",
+  "punti": [
+    "Fino a 200 partecipanti ed entro le 24: SCIA al SUAP.",
+    "Spettacoli dal vivo fino a 2.000 partecipanti tra le 8 e l’1: SCIA con relazione tecnica; il Comune controlla entro 60 giorni.",
+    "A Mirandola la commissione di vigilanza sui locali di pubblico spettacolo è del Comune; oltre le soglie maggiori è competente la Prefettura.",
+    "Il soccorso sanitario va registrato sul portale 118ER da 15 a 45 giorni prima, secondo il livello di rischio.",
+    "Musica oltre i limiti: deroga acustica da chiedere almeno 45 giorni prima."
+  ],
+  "sezioni": [
+    {
+      "h2": "Quale autorizzazione serve",
+      "table": {
+        "head": [
+          "Caso",
+          "Cosa serve"
+        ],
+        "rows": [
+          {
+            "celle": [
+              "Spettacolo fino a 200 partecipanti che finisce entro le 24 del giorno di inizio",
+              "SCIA al SUAP del Comune (art. 68 TULPS)"
+            ]
+          },
+          {
+            "celle": [
+              "Spettacolo dal vivo fino a 2.000 partecipanti, tra le 8 e l’1",
+              "SCIA con relazione tecnica di un professionista iscritto all’albo (art. 7 DL 201/2024)"
+            ]
+          },
+          {
+            "celle": [
+              "Locale o area con capienza fino a 200 persone",
+              "Relazione tecnica al posto del parere della commissione (art. 141 del Regolamento TULPS)"
+            ]
+          },
+          {
+            "celle": [
+              "Eventi oltre queste soglie o in luoghi esclusi",
+              "Licenza e verifica della commissione di vigilanza"
+            ]
+          },
+          {
+            "celle": [
+              "Cinema e teatri oltre 1.300 spettatori, altri locali oltre 5.000",
+              "Commissione provinciale presso la Prefettura"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "h2": "Il piano di sicurezza: safety e security",
+      "paras": [
+        "Dopo i fatti di piazza San Carlo a Torino, la direttiva del Ministero dell’Interno del 18 luglio 2018 ha fissato i modelli per la sicurezza delle manifestazioni. Il piano descrive la capienza dell’area, le vie di esodo e i varchi, il piano di emergenza ed evacuazione, i presidi antincendio secondo la regola tecnica del DM 19/8/1996, l’idoneità di palchi e strutture e l’organizzazione degli addetti.",
+        "Per le manifestazioni pubbliche va dato anche il preavviso al Questore, almeno tre giorni prima."
+      ]
+    },
+    {
+      "h2": "Il soccorso sanitario: il portale 118ER",
+      "paras": [
+        "In Emilia-Romagna gli eventi vanno registrati sul portale **118ER Eventi programmati** (delibera regionale 609/2015): almeno 15 giorni prima se il rischio è basso, 30 giorni prima con un piano di soccorso se è moderato o elevato, 45 giorni prima con autorizzazione esplicita se è molto elevato."
+      ]
+    },
+    {
+      "h2": "Musica e rumore",
+      "paras": [
+        "Concerti e serate con musica devono rispettare i limiti di rumore fissati dal Comune. Se l’evento li rispetta basta una comunicazione al SUAP; altrimenti serve una deroga, da chiedere almeno 45 giorni prima con la valutazione di un tecnico competente in acustica. Vedi la guida sull’[impatto acustico](/guide/impatto-acustico-quando-serve/)."
+      ]
+    },
+    {
+      "h2": "Gli eventi seguiti dallo studio",
+      "paras": [
+        "Lo studio ha preparato la documentazione tecnica e di sicurezza per manifestazioni molto diverse: [Supercar Napoli 2024](/progetti/supercar-napoli-2024-piazza-del-plebiscito/) in piazza del Plebiscito, con l’esposizione di 100-120 auto; il [Villaggio Fantozzi](/progetti/villaggio-fantozzi-san-felice-sul-panaro/) a San Felice sul Panaro; [Notti Saponate](/progetti/notti-saponate-revival-mirandola/) a Mirandola; e lo studio acustico degli spettacoli al [Palasport di Mirandola](/progetti/studio-acustico-palasport-mirandola/)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Una sagra senza spettacoli ha bisogno della commissione di vigilanza?",
+      "a": "Di norma no: la commissione riguarda i luoghi di pubblico spettacolo. Restano le autorizzazioni del Comune, il piano di emergenza e il soccorso sanitario; se ci sono palchi, musica o strutture per il pubblico servono le verifiche previste."
+    },
+    {
+      "q": "Con quanto anticipo va preparata la documentazione?",
+      "a": "Il portale 118ER richiede da 15 a 45 giorni a seconda del rischio e la deroga acustica almeno 45 giorni. Per eventi medi e grandi conviene coinvolgere il tecnico almeno due mesi prima."
+    },
+    {
+      "q": "Chi può firmare la relazione tecnica per un evento?",
+      "a": "Un professionista iscritto all’albo: ingegnere, architetto, geometra o perito industriale, che attesta la rispondenza del luogo e degli allestimenti alle regole tecniche."
+    }
+  ],
+  "fonti": [
+    {
+      "t": "DL 27 dicembre 2024 n. 201, art. 7 (spettacoli fino a 2.000 partecipanti)",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-12-27;201~art7"
+    },
+    {
+      "t": "Testo unico delle leggi di pubblica sicurezza (R.D. 773/1931), artt. 68, 69 e 80",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1931-06-18;773"
+    },
+    {
+      "t": "Comune di Mirandola, Commercio e attività produttive (commissione comunale di vigilanza)",
+      "url": "https://www.comune.mirandola.mo.it/amministrazione/aree-amministrative/commercio-attivita-produttive"
+    },
+    {
+      "t": "118ER, portale Eventi programmati",
+      "url": "https://www.118er.it/eventiprogrammati/"
+    }
+  ],
+  "servizi": [
+    "manifestazioni-di-pubblico-spettacolo",
+    "acustica"
+  ],
+  "progetti": [
+    "supercar-napoli-2024-piazza-del-plebiscito",
+    "villaggio-fantozzi-san-felice-sul-panaro",
+    "notti-saponate-revival-mirandola"
+  ],
+  "img": "/media/video/supercar-napoli-1280.webp",
+  "pubblicata": "2026-10-27",
+  "aggiornata": "2026-10-27",
+  "volatile": "Soglie, moduli e tempi possono variare per regolamento comunale: verifica sempre con il SUAP del Comune. Guida aggiornata al 27 ottobre 2026."
+}

@@ -4,7 +4,7 @@ seoTitle: "Light Steel Frame o muratura: pregi, limiti e zona sismica"
 description: "Tempi di cantiere, peso, isolamento, acustica e comportamento sotto sisma: quando lo studio propone il Light Steel Frame e quando è meglio la muratura, nella pianura modenese."
 date: 2026-11-09T12:04:00+01:00
 updated: 2026-11-09T12:04:00+01:00
-cover: blog/light-steel-frame-o-muratura
+cover: /media/blog/light-steel-frame-o-muratura-1380.webp
 category: Sistemi costruttivi
 video:
   file: /video/blog-light-steel-frame-o-muratura.mp4

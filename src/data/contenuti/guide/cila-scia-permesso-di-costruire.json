@@ -1,0 +1,159 @@
+{
+  "ordine": 70,
+  "slug": "cila-scia-permesso-di-costruire",
+  "domanda": "CILA, SCIA o permesso di costruire: quale pratica serve in Emilia-Romagna?",
+  "breve": "CILA, SCIA o permesso di costruire",
+  "seoTitle": "CILA, SCIA o permesso di costruire? | Arch. Matteo Casari",
+  "description": "Quale titolo edilizio serve secondo la legge regionale 15/2013, i tempi del Comune, la SCEA per l’agibilità e le sanzioni quando manca la pratica.",
+  "categoria": "Pratiche edilizie",
+  "inBreve": "In Emilia-Romagna la pratica dipende dall’intervento (legge regionale 15/2013). La **CILA** basta per la manutenzione straordinaria che non tocca le strutture, come spostare tramezzi o modificare gli impianti. La **SCIA** serve per gli interventi sulle strutture o sui prospetti, per la ristrutturazione edilizia e per i cambi d’uso che aumentano il carico urbanistico. Il **permesso di costruire** serve per le nuove costruzioni non ammesse con SCIA. A fine lavori si presenta la **SCEA** entro 15 giorni.",
+  "punti": [
+    "Manutenzione ordinaria e poche altre opere sono edilizia libera e non richiedono pratiche (art. 7 della LR 15/2013).",
+    "CILA: il Comune verifica la completezza in 5 giorni lavorativi; i lavori vanno conclusi entro 3 anni.",
+    "SCIA: è efficace dopo la verifica di completezza (5 giorni lavorativi) e il Comune ha 30 giorni per il controllo di merito.",
+    "Permesso di costruire: istruttoria di 60 giorni, decisione nei 15 giorni successivi, poi vale il silenzio-assenso.",
+    "Lavori senza CILA: sanzione di 1.000 euro, ridotta di due terzi se la CILA viene presentata spontaneamente a lavori in corso."
+  ],
+  "sezioni": [
+    {
+      "h2": "Quale pratica per quale intervento",
+      "table": {
+        "head": [
+          "Intervento",
+          "Pratica",
+          "Esempi"
+        ],
+        "rows": [
+          {
+            "celle": [
+              "Manutenzione ordinaria",
+              "Nessuna (edilizia libera)",
+              "Tinteggiature, sostituzione di pavimenti e sanitari, pompe di calore aria-aria sotto i 12 kW"
+            ]
+          },
+          {
+            "celle": [
+              "Manutenzione straordinaria non strutturale",
+              "CILA",
+              "Spostare tramezzi, unire due stanze, spostare sanitari e impianti"
+            ]
+          },
+          {
+            "celle": [
+              "Interventi su strutture o prospetti",
+              "SCIA",
+              "Consolidare un solaio, aprire o modificare una finestra in facciata"
+            ]
+          },
+          {
+            "celle": [
+              "Ristrutturazione edilizia",
+              "SCIA",
+              "Demolizione e ricostruzione, trasformazione con opere strutturali"
+            ]
+          },
+          {
+            "celle": [
+              "Cambio d’uso con aumento del carico urbanistico",
+              "SCIA",
+              "Una destinazione che porta nuovi abitanti o nuove attività"
+            ]
+          },
+          {
+            "celle": [
+              "Nuova costruzione",
+              "Permesso di costruire, o SCIA se lo prevede il piano comunale",
+              "Una casa nuova, un ampliamento rilevante"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "h2": "I tempi del Comune",
+      "table": {
+        "head": [
+          "Pratica",
+          "Controllo del Comune",
+          "Validità"
+        ],
+        "rows": [
+          {
+            "celle": [
+              "CILA",
+              "Completezza entro 5 giorni lavorativi; controlli a campione su almeno il 10% delle pratiche entro 30 giorni",
+              "Fine lavori entro 3 anni"
+            ]
+          },
+          {
+            "celle": [
+              "SCIA",
+              "Efficace dopo la verifica di completezza (5 giorni lavorativi); controllo di merito entro 30 giorni",
+              "Inizio entro 1 anno, fine entro 3 anni; inizio differibile fino a 1 anno"
+            ]
+          },
+          {
+            "celle": [
+              "Permesso di costruire",
+              "Istruttoria di 60 giorni (raddoppiabili per progetti complessi), provvedimento nei 15 giorni successivi, poi silenzio-assenso",
+              "Inizio entro 1 anno dal rilascio, fine entro 3 anni"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "h2": "A fine lavori: la SCEA",
+      "paras": [
+        "In Emilia-Romagna l’agibilità si ottiene con la **SCEA**, la segnalazione certificata di conformità edilizia e agibilità, da presentare **entro 15 giorni dalla fine dei lavori** (art. 23 della LR 15/2013). Per nuove costruzioni e ristrutturazioni il Comune la controlla sempre, negli altri casi a campione.",
+        "Il ritardo costa 100 euro per ogni unità immobiliare e per ogni mese, fino a 12 mesi; la mancata presentazione, dopo una diffida di 60 giorni, costa 1.000 euro (art. 26). Per le nuove costruzioni e le ristrutturazioni importanti serve anche l’[APE](/guide/ape-quando-serve/)."
+      ]
+    },
+    {
+      "h2": "Dove si presenta la pratica",
+      "paras": [
+        "Le pratiche si presentano allo **Sportello unico per l’edilizia (SUE)** del Comune con la modulistica unificata regionale, aggiornata dopo la legge regionale 5/2025 e obbligatoria nella nuova versione dal 4 settembre 2025. Le firma il proprietario o chi ne ha titolo, con il progetto e l’asseverazione del tecnico.",
+        "Prima di presentare una pratica conviene verificare lo **stato legittimo** dell’immobile: se emergono difformità, vanno sistemate prima o insieme ai nuovi lavori. Vedi la guida su [sanatoria e Salva Casa](/guide/sanatoria-difformita-salva-casa/)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Posso rifare il bagno senza pratiche?",
+      "a": "Se sostituisci sanitari, piastrelle e finiture senza spostare tramezzi o impianti è manutenzione ordinaria, che non richiede pratiche. Se sposti pareti, sanitari o impianti serve di solito la CILA."
+    },
+    {
+      "q": "Cosa succede se faccio lavori senza CILA?",
+      "a": "In Emilia-Romagna la sanzione è di 1.000 euro, ridotta di due terzi se la CILA viene presentata spontaneamente mentre i lavori sono in corso (art. 16-bis della LR 23/2004)."
+    },
+    {
+      "q": "Chi firma la pratica edilizia?",
+      "a": "La presenta il proprietario o chi ha titolo sull’immobile, con il progetto e l’asseverazione di un tecnico abilitato che si assume la responsabilità della conformità dell’intervento."
+    }
+  ],
+  "fonti": [
+    {
+      "t": "Legge regionale Emilia-Romagna 30 luglio 2013 n. 15, testo coordinato (Demetra)",
+      "url": "https://demetra.regione.emilia-romagna.it/al/articolo?urn=er:assemblealegislativa:legge:2013;15"
+    },
+    {
+      "t": "Legge regionale Emilia-Romagna 21 ottobre 2004 n. 23, sanzioni edilizie (Demetra)",
+      "url": "https://demetra.regione.emilia-romagna.it/al/articolo?urn=er:assemblealegislativa:legge:2004;23"
+    },
+    {
+      "t": "DPR 6 giugno 2001 n. 380, Testo unico dell’edilizia",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2001-06-06;380"
+    }
+  ],
+  "servizi": [
+    "progettazione-direzione-lavori-e-collaudo"
+  ],
+  "progetti": [
+    "villetta-unifamiliare-x-lam-mirandola",
+    "villetta-classe-a-medolla",
+    "muro-di-cinta-via-smerieri-mirandola"
+  ],
+  "img": "/media/progetti/villetta-x-lam-mirandola/foto-02-1066.webp",
+  "pubblicata": "2026-10-27",
+  "aggiornata": "2026-10-27"
+}

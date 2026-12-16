@@ -4,7 +4,7 @@ seoTitle: "Impatto acustico per bar, dehors ed eventi: quando serve"
 description: "Locali con musica, dehors, impianti rumorosi e manifestazioni: quando serve la valutazione di impatto acustico, cosa contiene la relazione, il limite differenziale e la dichiarazione sostitutiva."
 date: 2026-11-09T12:02:00+01:00
 updated: 2026-11-09T12:02:00+01:00
-cover: blog/bar-dehors-eventi
+cover: /media/blog/bar-dehors-eventi-1380.webp
 category: Acustica
 video:
   file: /video/blog-bar-dehors-eventi.mp4

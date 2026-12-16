@@ -1,0 +1,111 @@
+{
+  "ordine": 10,
+  "slug": "come-scegliere-un-architetto",
+  "domanda": "Come scegliere un architetto a Mirandola e nella bassa modenese?",
+  "breve": "Come scegliere un architetto",
+  "seoTitle": "Come scegliere un architetto a Mirandola | Arch. Casari",
+  "description": "Iscrizione all’Ordine, esperienza su interventi simili, preventivo scritto, assicurazione e conoscenza del territorio: cosa verificare prima di affidare un progetto nella bassa modenese.",
+  "categoria": "Scegliere il professionista",
+  "inBreve": "Prima di affidare un incarico verifica quattro cose: che l’architetto sia **iscritto all’Ordine** (l’albo è pubblico), che abbia già seguito **interventi simili al tuo**, che ti consegni un **preventivo scritto** con fasi e costi e che abbia un’**assicurazione professionale**. Nella bassa modenese conta anche conoscere gli uffici tecnici dei comuni e le regole nate con la ricostruzione dopo il sisma del 2012.",
+  "punti": [
+    "L’iscrizione all’Ordine degli Architetti si verifica online sull’albo dell’Ordine provinciale.",
+    "Il preventivo scritto è obbligatorio per legge prima di conferire l’incarico.",
+    "Dal 2013 ogni professionista deve avere un’assicurazione per la responsabilità civile e comunicarne gli estremi al cliente.",
+    "Un solo referente dal progetto al collaudo riduce errori, passaggi e tempi.",
+    "Guarda i progetti realizzati: luoghi, tipologie e foto dicono più di qualsiasi slogan."
+  ],
+  "sezioni": [
+    {
+      "h2": "Le sei cose da verificare",
+      "steps": [
+        {
+          "t": "Iscrizione all’Ordine",
+          "d": "Solo un architetto iscritto può firmare progetti e pratiche. L’albo dell’Ordine degli Architetti della Provincia di Modena è consultabile sul sito dell’Ordine."
+        },
+        {
+          "t": "Esperienza su interventi simili",
+          "d": "Chiedi esempi concreti: una ristrutturazione di casa, una pratica di sanatoria, un’opera pubblica o un evento richiedono competenze diverse. I progetti dello studio sono pubblicati con luogo e anno nella pagina [Progetti](/progetti/)."
+        },
+        {
+          "t": "Preventivo scritto",
+          "d": "La legge obbliga il professionista a indicare per iscritto la misura del compenso prima dell’incarico (art. 9 del DL 1/2012). Un preventivo chiaro separa progetto, pratiche, direzione lavori e spese."
+        },
+        {
+          "t": "Assicurazione professionale",
+          "d": "Il DPR 137/2012 impone a ogni professionista una polizza di responsabilità civile e la comunicazione dei suoi estremi al cliente al momento dell’incarico."
+        },
+        {
+          "t": "Competenze collegate",
+          "d": "Acustica, certificazione energetica, sicurezza del cantiere e bonus fiscali spesso servono nello stesso intervento. Se le segue la stessa persona, eviti di coordinare più tecnici."
+        },
+        {
+          "t": "Conoscenza del territorio",
+          "d": "Nella bassa modenese contano la zona sismica, le regole e gli sportelli edilizi dei singoli comuni e l’esperienza sulla ricostruzione dopo il sisma del 2012."
+        }
+      ]
+    },
+    {
+      "h2": "Domande da fare al primo incontro",
+      "list": [
+        "Quali pratiche servono per il mio intervento e in che tempi?",
+        "Chi segue il cantiere e quante volte viene fatto il sopralluogo?",
+        "Cosa comprende il preventivo e cosa resta escluso (oneri comunali, catasto, APE, sicurezza)?",
+        "Il mio immobile ha documenti in regola? Serve una verifica dello stato legittimo prima di iniziare?",
+        "Posso accedere a detrazioni fiscali e cosa serve per non perderle?"
+      ]
+    },
+    {
+      "h2": "Perché conta conoscere la bassa modenese",
+      "paras": [
+        "Mirandola, San Felice sul Panaro, Medolla, Cavezzo, San Possidonio, Concordia e Finale Emilia hanno vissuto il terremoto del 2012. Molti edifici hanno pratiche di ricostruzione, interventi strutturali e documenti che vanno letti insieme prima di progettare. Conoscere questa storia evita sorprese al momento della pratica o del rogito.",
+        "L’Arch. Matteo Casari è nato a Mirandola nel 1978, è iscritto all’Ordine di Modena dal 2004 e ha aperto lo studio nel 2008 a San Felice sul Panaro, dal 2015 a Mirandola. Dal 2016 è direttore di cantiere nei cantieri della ricostruzione post-sisma della bassa modenese e dal 2025 è consigliere dell’Ordine degli Architetti di Modena."
+      ]
+    },
+    {
+      "h2": "Come lavora lo studio Matteo Casari",
+      "paras": [
+        "Ogni incarico segue quattro fasi: studi preliminari (sopralluogo, verifiche urbanistiche, vincoli e bonus), progettazione, direzione dei lavori e completamento con collaudi, certificazioni e pratiche di agibilità. Lo stesso referente segue tutte le fasi.",
+        "Lo studio unisce la progettazione architettonica a competenze tecniche abilitate: tecnico competente in acustica dal 2008, certificatore energetico dal 2016, coordinatore della sicurezza nei cantieri e CTU presso il Tribunale di Modena. Trovi l’elenco completo nella pagina [Chi sono](/chi-sono/)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Come verifico se un architetto è iscritto all’Ordine?",
+      "a": "Consultando l’albo pubblicato sul sito dell’Ordine degli Architetti della provincia in cui è iscritto: per Mirandola è l’Ordine di Modena. La ricerca si fa per nome e cognome."
+    },
+    {
+      "q": "L’architetto deve avere un’assicurazione?",
+      "a": "Sì. Dal 2013 il DPR 137/2012 obbliga ogni professionista ad avere una polizza di responsabilità civile professionale e a comunicarne gli estremi al cliente quando accetta l’incarico."
+    },
+    {
+      "q": "Meglio un architetto vicino o uno di città?",
+      "a": "Conta l’esperienza sul tipo di intervento. Un professionista della zona conosce però uffici, regolamenti e storia degli edifici del territorio, e raggiunge il cantiere più spesso."
+    }
+  ],
+  "fonti": [
+    {
+      "t": "Ordine degli Architetti PPC della Provincia di Modena: albo e Consiglio",
+      "url": "https://www.ordinearchitetti.mo.it/"
+    },
+    {
+      "t": "DL 24 gennaio 2012 n. 1, art. 9 (preventivo e compensi)",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2012-01-24;1"
+    },
+    {
+      "t": "DPR 7 agosto 2012 n. 137, art. 5 (assicurazione professionale)",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2012-08-07;137"
+    }
+  ],
+  "servizi": [
+    "progettazione-direzione-lavori-e-collaudo"
+  ],
+  "progetti": [
+    "villa-molza-bomporto",
+    "cimitero-san-possidonio",
+    "villetta-unifamiliare-x-lam-mirandola"
+  ],
+  "img": "/media/progetti/villette-bassa-modenese/render-03-1100.webp",
+  "pubblicata": "2026-10-27",
+  "aggiornata": "2026-10-27"
+}

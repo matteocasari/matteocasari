@@ -4,7 +4,7 @@ seoTitle: "Ricostruzione post-sisma 2012: scadenze 2026 e lezioni dai cantieri"
 description: "Il bilancio della ricostruzione nella bassa modenese a maggio 2026, la fine dello stato di emergenza, le scadenze del 31 marzo e del 31 dicembre 2026 e tre lezioni dai cantieri."
 date: 2026-11-09T12:03:00+01:00
 updated: 2026-11-09T12:03:00+01:00
-cover: blog/ricostruzione-post-sisma-2012
+cover: /media/blog/ricostruzione-post-sisma-2012-1380.webp
 category: Ricostruzione
 video:
   file: /video/blog-ricostruzione-post-sisma-2012.mp4

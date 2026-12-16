@@ -1,0 +1,145 @@
+{
+  "ordine": 20,
+  "slug": "quanto-costa-un-architetto",
+  "domanda": "Quanto costa un architetto a Mirandola?",
+  "breve": "Quanto costa un architetto",
+  "seoTitle": "Quanto costa un architetto a Mirandola | Arch. Casari",
+  "description": "Compensi liberi, preventivo scritto obbligatorio, voci di costo e spese escluse: come si forma il costo di un architetto per una ristrutturazione o un progetto nella bassa modenese.",
+  "categoria": "Scegliere il professionista",
+  "inBreve": "Non esiste una tariffa fissa: dal 2012 i compensi degli architetti sono liberi e si concordano caso per caso. Il costo dipende dal tipo di intervento, dalla superficie, dalla complessità e dalle pratiche collegate (APE, sicurezza, catasto, bonus). Prima dell’incarico l’architetto deve consegnarti un **preventivo scritto**: chiedilo con le voci separate, così puoi confrontare offerte diverse.",
+  "punti": [
+    "Le tariffe minime non esistono più: il compenso è libero e si concorda.",
+    "Il preventivo scritto è obbligatorio (art. 9 del DL 1/2012).",
+    "Il compenso del professionista non comprende oneri e diritti comunali né le imposte catastali.",
+    "In fattura si aggiungono il contributo previdenziale del 4% e l’IVA.",
+    "Per stimare il costo servono un sopralluogo o almeno le planimetrie dell’immobile."
+  ],
+  "sezioni": [
+    {
+      "h2": "Da cosa dipende il compenso",
+      "table": {
+        "head": [
+          "Voce",
+          "Cosa comprende",
+          "Perché cambia il costo"
+        ],
+        "rows": [
+          {
+            "celle": [
+              "Rilievo",
+              "Misure dell’immobile e restituzione grafica",
+              "Dimensioni e complessità dell’edificio"
+            ]
+          },
+          {
+            "celle": [
+              "Progetto",
+              "Soluzioni, disegni, scelte di materiali",
+              "Numero di ambienti, varianti, livello di dettaglio"
+            ]
+          },
+          {
+            "celle": [
+              "Pratica edilizia",
+              "CILA, SCIA o permesso di costruire, sanatorie",
+              "Tipo di titolo e documenti da recuperare"
+            ]
+          },
+          {
+            "celle": [
+              "Direzione lavori",
+              "Controllo del cantiere fino alla fine lavori",
+              "Durata del cantiere e numero di sopralluoghi"
+            ]
+          },
+          {
+            "celle": [
+              "Sicurezza",
+              "Coordinatore per la progettazione e l’esecuzione",
+              "Necessaria se in cantiere lavora più di un’impresa"
+            ]
+          },
+          {
+            "celle": [
+              "Pratiche collegate",
+              "APE, catasto, agibilità, bonus fiscali",
+              "Dipendono dall’intervento e dalle detrazioni richieste"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "h2": "Cosa non è compreso nel compenso",
+      "list": [
+        "Oneri e diritti di segreteria del Comune, e il contributo di costruzione quando è dovuto.",
+        "Imposte e tributi per le pratiche catastali.",
+        "Il contributo previdenziale del 4% (Inarcassa) e l’IVA, che si aggiungono in fattura.",
+        "Eventuali consulenze specialistiche esterne, per esempio il calcolo strutturale o le indagini geologiche."
+      ]
+    },
+    {
+      "h2": "Come si legge un preventivo",
+      "paras": [
+        "Un buon preventivo separa le voci e indica cosa comprende ogni fase: è il modo più semplice per confrontare due professionisti. Diffida delle cifre a corpo senza descrizione, perché le voci escluse emergono di solito durante il cantiere.",
+        "Per le opere pubbliche esiste un riferimento ufficiale per calcolare i compensi (il DM 17 giugno 2016 sui parametri), che molti professionisti usano anche come base nei rapporti con i privati. Con i privati, però, il compenso resta libero."
+      ]
+    },
+    {
+      "h2": "Come chiedere un preventivo allo studio",
+      "steps": [
+        {
+          "t": "Contatto",
+          "d": "Una telefonata al +39 328 022 5705 o il [modulo di contatto](/contatti/#richiesta), con una breve descrizione dell’intervento e del comune."
+        },
+        {
+          "t": "Documenti",
+          "d": "Planimetrie, eventuali titoli edilizi e foto aiutano a stimare tempi e pratiche."
+        },
+        {
+          "t": "Sopralluogo",
+          "d": "Lo studio verifica lo stato dell’immobile e le pratiche necessarie."
+        },
+        {
+          "t": "Preventivo scritto",
+          "d": "Con le fasi del lavoro, le voci separate e le spese escluse."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Il preventivo dell’architetto è obbligatorio?",
+      "a": "Sì. L’art. 9 del DL 1/2012, come modificato dalla legge 124/2017, obbliga il professionista a comunicare per iscritto al cliente la misura del compenso prima dell’incarico, con le voci di costo."
+    },
+    {
+      "q": "L’equo compenso vale anche per i privati?",
+      "a": "No. La legge 49/2023 sull’equo compenso si applica ai rapporti con committenti come pubbliche amministrazioni, banche, assicurazioni e grandi imprese, non ai privati cittadini."
+    },
+    {
+      "q": "Il preventivo comprende gli oneri comunali?",
+      "a": "Di solito no: diritti di segreteria, contributo di costruzione e imposte catastali sono costi separati, che lo studio indica a parte."
+    }
+  ],
+  "fonti": [
+    {
+      "t": "DL 24 gennaio 2012 n. 1, art. 9 (abrogazione delle tariffe e preventivo)",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2012-01-24;1"
+    },
+    {
+      "t": "Legge 4 agosto 2017 n. 124 (obbligo di preventivo scritto)",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2017-08-04;124"
+    },
+    {
+      "t": "Legge 21 aprile 2023 n. 49 (equo compenso)",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2023-04-21;49"
+    }
+  ],
+  "servizi": [
+    "progettazione-direzione-lavori-e-collaudo",
+    "architettura-dinterni"
+  ],
+  "img": "/media/interni/living-1-1067.webp",
+  "pubblicata": "2026-10-27",
+  "aggiornata": "2026-10-27"
+}

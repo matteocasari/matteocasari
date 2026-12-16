@@ -1,0 +1,179 @@
+{
+  "ordine": 40,
+  "slug": "bonus-edilizi",
+  "nav": "Sisma Bonus e bonus edilizi",
+  "name": "Sisma Bonus e bonus edilizi",
+  "serviceType": "Pratiche per Sisma Bonus e detrazioni fiscali edilizie",
+  "h1": "Sisma Bonus e *bonus edilizi*: le pratiche per ottenerli",
+  "seoTitle": "Sisma Bonus e bonus edilizi a Mirandola | Arch. Matteo Casari",
+  "description": "Pratiche per il Sisma Bonus e le detrazioni edilizie: analisi di fattibilità, progetto degli interventi antisismici, asseverazioni tecniche e gestione burocratica. Studio Arch. Matteo Casari, Mirandola (MO).",
+  "hero": "/media/bonus/sismabonus-766.webp",
+  "heroSplit": true,
+  "card": "/media/bonus/rischio-sismico-991.webp",
+  "cardContain": true,
+  "short": "Fattibilità, progetto degli interventi antisismici, asseverazioni e gestione burocratica per accedere al Sisma Bonus e alle detrazioni edilizie.",
+  "lead": "Il **Sisma Bonus** è un’agevolazione fiscale introdotta per incentivare la **messa in sicurezza degli edifici contro il rischio sismico**: consente di detrarre dalle imposte una parte delle spese per interventi che migliorano la resistenza sismica di un edificio esistente. Per le spese pagate nel **2026** la detrazione è del **50%** sull’abitazione principale e del **36%** sugli altri immobili, in 10 rate annuali.",
+  "tags": [
+    "Sisma Bonus",
+    "Classe di rischio sismico",
+    "Asseverazioni",
+    "Detrazioni fiscali"
+  ],
+  "blocks": [
+    {
+      "type": "cards",
+      "eyebrow": "Obiettivi",
+      "title": "Perché esiste il Sisma Bonus",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Aumentare la sicurezza strutturale",
+          "text": "Rendere gli edifici più resilienti agli eventi sismici, proteggendo gli occupanti e preservando il valore dell’immobile."
+        },
+        {
+          "title": "Incentivare gli investimenti",
+          "text": "La detrazione rende economicamente più vantaggiosi interventi che altrimenti sarebbero molto onerosi."
+        },
+        {
+          "title": "Valorizzare il patrimonio",
+          "text": "Un edificio sismicamente sicuro acquista maggiore valore e maggiore appetibilità sul mercato."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "eyebrow": "Classificazione",
+      "title": "Otto classi di rischio, dalla A+ alla G",
+      "paras": [
+        "Con il Decreto del Ministero delle Infrastrutture e dei Trasporti n. 25 del 28/02/2017 (“Linee guida per la classificazione del rischio sismico delle costruzioni”) è partito il Sisma Bonus per abitazioni, unità produttive e parti condominiali nelle zone sismiche.",
+        "Le Linee guida hanno introdotto per la prima volta in Italia la **classificazione del rischio sismico** delle costruzioni esistenti: **8 classi**, dalla **A+** (meno rischio) alla **G** (più rischio), espresse con un unico parametro che tiene conto sia della sicurezza sia degli aspetti economici."
+      ],
+      "img": "/media/bonus/rischio-sismico-991.webp",
+      "contain": true
+    },
+    {
+      "type": "checklist",
+      "title": "Chi può beneficiarne",
+      "intro": [
+        "Il Sisma Bonus è rivolto sia a persone fisiche sia a soggetti IRES. Possono beneficiarne:"
+      ],
+      "items": [
+        "proprietari o nudi proprietari di immobili;",
+        "titolari di un diritto reale di godimento (usufrutto, uso, abitazione, superficie);",
+        "locatari o comodatari;",
+        "soci di cooperative divise e indivise;",
+        "imprenditori individuali, per gli immobili adibiti ad attività produttive;",
+        "soggetti che producono redditi in forma associata (società semplici, in nome collettivo, in accomandita semplice, imprese familiari);",
+        "familiari conviventi, coniuge separato assegnatario, componente dell’unione civile;",
+        "Istituti autonomi per le case popolari (IACP)."
+      ],
+      "outro": [
+        "**Requisito fondamentale:** l’immobile deve trovarsi nelle **zone sismiche 1, 2 e 3** (OPCM n. 3274 del 20 marzo 2003 e successive modifiche); sono esclusi gli immobili in zona 4."
+      ],
+      "img": "/media/bonus/sismabonus-766.webp",
+      "contain": true
+    },
+    {
+      "type": "cards",
+      "eyebrow": "Interventi ammessi",
+      "title": "Quali lavori rientrano nel Sisma Bonus",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Messa in sicurezza statica",
+          "text": "Interventi sulle parti strutturali: consolidamento delle fondazioni, rafforzamento di murature e solai, catene e tiranti, miglioramento dei collegamenti tra gli elementi."
+        },
+        {
+          "title": "Demolizione e ricostruzione",
+          "text": "Può rientrare tra gli interventi agevolabili quando migliora la sicurezza sismica dell’edificio: lo studio verifica caso per caso i requisiti e i titoli edilizi necessari."
+        },
+        {
+          "title": "Valutazione della classe di rischio",
+          "text": "La classificazione da A+ a G resta lo strumento tecnico per misurare il rischio e il miglioramento ottenuto, anche se dal 2025 non cambia più la percentuale di detrazione."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "eyebrow": "Aliquote aggiornate al 27 ottobre 2026",
+      "title": "Percentuali di detrazione e massimali",
+      "intro": "Dal 2025 il Sisma Bonus segue le stesse aliquote del bonus ristrutturazioni (legge 207/2024 e legge di bilancio 2026): limite di 96.000 euro per unità immobiliare, 48.000 dal 2028, detrazione in 10 rate annuali. Le maggiorazioni del 70-85% legate al salto di classe di rischio non valgono più per le spese successive al 2024. Fonte: Agenzia delle Entrate, guida febbraio 2026.",
+      "head": [
+        "Anno di spesa",
+        "Abitazione principale",
+        "Altri immobili"
+      ],
+      "rows": [
+        {
+          "celle": [
+            "2025 e 2026",
+            "50%",
+            "36%"
+          ]
+        },
+        {
+          "celle": [
+            "2027 (legge in vigore oggi)",
+            "36%",
+            "30%"
+          ]
+        },
+        {
+          "celle": [
+            "Dal 2028 al 2033",
+            "30%",
+            "30%"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "eyebrow": "Attenzione",
+      "title": "Le regole cambiano: serve un tecnico aggiornato",
+      "paras": [
+        "Aliquote e modalità cambiano con ogni legge di bilancio: il **Super Sisma Bonus al 110%** e le aliquote legate alle classi di rischio non esistono più, e **sconto in fattura e cessione del credito** sono vietati salvo poche eccezioni, che non riguardano i comuni del sisma Emilia 2012. La Legge di Bilancio 2027 è in preparazione: questa pagina è aggiornata al 27 ottobre 2026. Approfondisci nella [guida ai bonus edilizi 2026](/guide/bonus-edilizi-2026/)."
+      ]
+    },
+    {
+      "type": "phases",
+      "title": "Il ruolo dello studio nella pratica Sisma Bonus",
+      "intro": [
+        "La redazione delle pratiche richiede competenze tecniche specifiche e una conoscenza profonda delle normative. Affidarsi a professionisti esperti è essenziale per massimizzare i benefici e garantire che tutti gli adempimenti siano corretti."
+      ],
+      "items": [
+        {
+          "title": "Analisi di fattibilità",
+          "text": "Valutiamo la possibilità di accedere al bonus per il tuo immobile e stimiamo il potenziale miglioramento della classe sismica."
+        },
+        {
+          "title": "Progettazione degli interventi",
+          "text": "Definiamo le soluzioni tecniche più adatte per il consolidamento e l’adeguamento sismico, nel rispetto delle normative."
+        },
+        {
+          "title": "Asseverazioni tecniche",
+          "text": "Redigiamo e presentiamo le asseverazioni che certificano la rispondenza degli interventi e la congruità delle spese."
+        },
+        {
+          "title": "Gestione burocratica",
+          "text": "Ti assistiamo nell’intero iter: permessi, comunicazioni agli enti e documentazione per la detrazione fiscale."
+        }
+      ]
+    }
+  ],
+  "cta": "Vuoi sapere se il tuo immobile può accedere al Sisma Bonus?",
+  "faq": [
+    {
+      "q": "Il mio immobile può accedere al Sisma Bonus?",
+      "a": "Deve trovarsi nelle zone sismiche 1, 2 o 3 e l’intervento deve riguardare misure antisismiche sulle parti strutturali. Lo studio ne verifica la fattibilità, progetta gli interventi e valuta il miglioramento ottenibile."
+    },
+    {
+      "q": "Quanto si può detrarre nel 2026?",
+      "a": "Per le spese pagate nel 2026 il 50% sull’abitazione principale (proprietario o titolare di un diritto reale all’inizio dei lavori) e il 36% sugli altri immobili, su un limite di 96.000 euro per unità e in 10 rate annuali. Con la legge in vigore oggi, nel 2027 le aliquote scenderebbero al 36% e al 30%."
+    },
+    {
+      "q": "Cosa fa lo studio nella pratica?",
+      "a": "Analisi di fattibilità, progetto degli interventi, asseverazioni tecniche e gestione di tutto l’iter burocratico fino alla documentazione per la detrazione."
+    }
+  ]
+}

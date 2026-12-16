@@ -1,0 +1,120 @@
+{
+  "ordine": 100,
+  "slug": "impatto-acustico-quando-serve",
+  "domanda": "Quando serve la valutazione di impatto acustico?",
+  "breve": "Impatto acustico",
+  "seoTitle": "Quando serve la valutazione di impatto acustico | Arch. Casari",
+  "description": "Locali con musica, attività produttive, palestre, eventi e cantieri: quando la legge chiede la documentazione di impatto acustico, quando basta un’autocertificazione e chi può firmarla.",
+  "categoria": "Acustica",
+  "inBreve": "La documentazione di **impatto acustico** serve quando un’attività può disturbare con il rumore: nuovi impianti produttivi, sportivi, ricreativi e commerciali, discoteche, circoli e pubblici esercizi con impianti rumorosi (art. 8 della legge 447/1995). Bar, ristoranti e pizzerie senza musica sono attività a bassa rumorosità: se rispettano i limiti basta una dichiarazione sostitutiva (DPR 227/2011). Con impianti di diffusione sonora o serate musicali serve la valutazione di un **tecnico competente in acustica**.",
+  "punti": [
+    "L’impatto acustico riguarda chi produce rumore; il clima acustico riguarda edifici sensibili come scuole, ospedali e case di riposo.",
+    "Ristoranti, bar, palestre e attività ricreative con musica o impianti audio non sono esonerati.",
+    "In Emilia-Romagna i lavori rumorosi in cantiere sono ammessi dalle 8 alle 13 e dalle 15 alle 19, con un limite di 70 dB(A) in facciata.",
+    "Per un evento che supera i limiti di rumore la deroga va chiesta almeno 45 giorni prima.",
+    "Solo un tecnico iscritto all’elenco nazionale ENTECA può firmare le valutazioni acustiche."
+  ],
+  "sezioni": [
+    {
+      "h2": "Impatto acustico e clima acustico",
+      "table": {
+        "head": [
+          "Documento",
+          "Quando serve",
+          "Esempi"
+        ],
+        "rows": [
+          {
+            "celle": [
+              "Impatto acustico (art. 8, commi 2 e 4)",
+              "Attività e opere che producono rumore",
+              "Discoteche, circoli, palestre con musica, laboratori, impianti sportivi e ricreativi, nuovi insediamenti produttivi"
+            ]
+          },
+          {
+            "celle": [
+              "Clima acustico (art. 8, comma 3)",
+              "Edifici da proteggere dal rumore",
+              "Scuole e asili nido, ospedali, case di cura e di riposo, parchi, nuove abitazioni vicino a strade o impianti rumorosi"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "h2": "Bar, ristoranti e locali",
+      "paras": [
+        "Il DPR 227/2011 ha semplificato gli adempimenti per le attività a bassa rumorosità: se rispettano i limiti di zona presentano una dichiarazione sostitutiva al posto della relazione. L’esonero però non vale per ristoranti, pizzerie, bar, mense, palestre, sale giochi e attività ricreative e di spettacolo **quando usano impianti di diffusione sonora o organizzano eventi con musica**.",
+        "Se i limiti non sono rispettati, serve la documentazione redatta da un tecnico competente in acustica, con misure e, se necessario, interventi di mitigazione."
+      ]
+    },
+    {
+      "h2": "Cantieri ed eventi: le deroghe in Emilia-Romagna",
+      "paras": [
+        "La delibera regionale 1197/2020 regola le attività rumorose temporanee. Nei cantieri le attività sono ammesse dalle 7 alle 20 e le lavorazioni più rumorose solo dalle 8 alle 13 e dalle 15 alle 19, con un limite di 70 dB(A) misurato in facciata.",
+        "Per le manifestazioni i limiti sono fissati dai regolamenti comunali; per la tutela del pubblico il limite è 108 dB(A). Se l’evento rispetta limiti e orari basta una comunicazione al SUAP; se li supera serve un’autorizzazione in deroga, da chiedere almeno 45 giorni prima con la valutazione di un tecnico competente e il parere di ARPAE. Vedi anche la guida sulla [sicurezza di eventi e sagre](/guide/sicurezza-eventi-manifestazioni/)."
+      ]
+    },
+    {
+      "h2": "Rumore tra vicini: il criterio differenziale",
+      "paras": [
+        "Dentro un’abitazione il rumore di un’attività non può superare il rumore di fondo di più di 5 dB di giorno e 3 dB di notte (DPCM 14/11/1997). Il criterio non si applica quando il rumore è trascurabile, per esempio sotto i 50 dB(A) di giorno a finestre aperte, e non vale per strade e ferrovie.",
+        "Per accertarlo serve una perizia fonometrica con misure eseguite secondo la norma. Con la relazione si può tentare un accordo o agire in sede civile (art. 844 del Codice civile) o penale (art. 659 del Codice penale); lo studio interviene anche come consulente tecnico di parte."
+      ]
+    },
+    {
+      "h2": "L’esperienza dello studio",
+      "paras": [
+        "L’Arch. Matteo Casari è tecnico competente in acustica dal 2008. Ha seguito, tra gli altri, lo studio di impatto acustico degli spettacoli “Zelig vs Colorado” al [Palasport di Mirandola](/progetti/studio-acustico-palasport-mirandola/) (8-15 aprile 2018), le [misurazioni fonometriche al Pattaya](/progetti/misurazioni-fonometriche-pattaya-camposanto/) di Camposanto e la rilevazione del [rumore degli aeromobili](/progetti/impatto-acustico-aeromobili-calderara-di-reno/) in cinque località di Calderara di Reno per il Comune."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Chi può firmare una valutazione di impatto acustico?",
+      "a": "Solo un tecnico competente in acustica iscritto all’elenco nazionale ENTECA, istituito dal D.Lgs. 42/2017. L’Arch. Matteo Casari è tecnico competente in acustica dal 2008."
+    },
+    {
+      "q": "Una palestra deve fare la valutazione di impatto acustico?",
+      "a": "Se usa impianti di diffusione sonora o organizza attività con musica sì: per le palestre l’esonero del DPR 227/2011 non vale in quei casi. Senza musica e nei limiti basta una dichiarazione sostitutiva."
+    },
+    {
+      "q": "Cosa sono i requisiti acustici passivi?",
+      "a": "Sono i livelli minimi di isolamento acustico degli edifici fissati dal DPCM 5/12/1997: facciate, pareti e solai tra unità, calpestio e impianti. Si verificano con il collaudo acustico in opera."
+    }
+  ],
+  "fonti": [
+    {
+      "t": "Legge 26 ottobre 1995 n. 447, art. 8",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1995-10-26;447~art8"
+    },
+    {
+      "t": "DPR 19 ottobre 2011 n. 227, art. 4 (semplificazione per le attività a bassa rumorosità)",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2011-10-19;227~art4"
+    },
+    {
+      "t": "DPCM 14 novembre 1997 (valori limite e criterio differenziale), testo pubblicato da ISPRA",
+      "url": "https://www.isprambiente.gov.it/contentfiles/00005500/5534-dpcm-14-11-97.pdf"
+    },
+    {
+      "t": "Regione Emilia-Romagna, DGR 1197/2020 sulle attività rumorose temporanee (BURERT)",
+      "url": "https://bur.regione.emilia-romagna.it/area-bollettini/bollettini-in-lavorazione/ottobre-periodico-parte-seconda-1a-quindicina.2020-10-13.2936981532/criteri-per-la-disciplina-delle-attivita-rumorose-temporanee-in-deroga-ai-limiti-acustici-normativi-ai-sensi-dellart-11-comma-1-della-l-r-9-maggio-2001-n-15/allegato_1"
+    },
+    {
+      "t": "D.Lgs. 17 febbraio 2017 n. 42 (elenco nazionale ENTECA)",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2017-02-17;42"
+    }
+  ],
+  "servizi": [
+    "acustica",
+    "manifestazioni-di-pubblico-spettacolo"
+  ],
+  "progetti": [
+    "studio-acustico-palasport-mirandola",
+    "misurazioni-fonometriche-pattaya-camposanto",
+    "impatto-acustico-aeromobili-calderara-di-reno"
+  ],
+  "img": "/media/progetti/pattaya-camposanto/foto-01-1100.webp",
+  "pubblicata": "2026-10-27",
+  "aggiornata": "2026-10-27"
+}

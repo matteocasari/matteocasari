@@ -1,4 +1,5 @@
 ---
+import pagine from "../data/contenuti/pagine.json";
 import Base from "../layouts/Base.astro";
 import ContactForm from "../components/ContactForm.astro";
 import Img from "../components/Img.astro";
@@ -9,8 +10,8 @@ const osm = `https://www.openstreetmap.org/?mlat=${site.geo.lat}&mlon=${site.geo
 ---
 
 <Base
-  title="Contatti e dove siamo: studio a Mirandola | Arch. Matteo Casari"
-  description="Studio di architettura Matteo Casari, Via La Marchesa 25, 41037 Mirandola (MO). Tel. +39 328 022 5705, matteocasariarchitetto@gmail.com. Lun–ven 9–18, sabato 9–12."
+  title={pagine.contatti.seo.titolo}
+  description={pagine.contatti.seo.descrizione}
   image="progetti/uffici-medolla/render-01"
   crumbs={crumbs}
   pageType="ContactPage"

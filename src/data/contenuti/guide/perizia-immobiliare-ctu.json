@@ -1,0 +1,112 @@
+{
+  "ordine": 50,
+  "slug": "perizia-immobiliare-ctu",
+  "domanda": "Perizia immobiliare: a cosa serve e che differenza c’è tra CTU e CTP?",
+  "breve": "Perizia immobiliare e CTU",
+  "seoTitle": "Perizia immobiliare a Mirandola: CTU e CTP | Arch. Casari",
+  "description": "Quando serve una perizia di stima, cos’è la perizia giurata, chi è il CTU del tribunale e chi il consulente di parte, con gli standard di valutazione usati dallo studio.",
+  "categoria": "Perizie e valutazioni",
+  "inBreve": "Una perizia di stima documenta il **valore di mercato** di un immobile con un metodo dichiarato: serve per successioni, divisioni, separazioni, mutui, compravendite e cause. Il **CTU** è il consulente nominato dal giudice e liquidato dal tribunale; il **CTP** è il consulente scelto da una delle parti per difenderne le ragioni tecniche. L’Arch. Matteo Casari è iscritto come CTU presso il Tribunale di Modena.",
+  "punti": [
+    "La perizia di un tecnico è un documento firmato, con metodo e confronti di mercato dichiarati.",
+    "Gli standard di riferimento sono gli International Valuation Standards (IVS), il Codice delle valutazioni immobiliari e la norma UNI 11612.",
+    "La perizia giurata è confermata con un giuramento davanti al cancelliere del tribunale o a un notaio.",
+    "Il compenso del CTU è liquidato dal giudice secondo le tabelle di legge.",
+    "Prima di un rogito conviene verificare anche la conformità urbanistica e catastale."
+  ],
+  "sezioni": [
+    {
+      "h2": "Quando serve una perizia di stima",
+      "list": [
+        "Successioni e divisioni tra eredi, per attribuire il valore dei beni.",
+        "Separazioni e divorzi, quando c’è un immobile da dividere.",
+        "Mutui e finanziamenti, quando la banca richiede una valutazione.",
+        "Compravendite, per conoscere il valore prima di trattare.",
+        "Cause civili, danni e contenziosi tra privati o con imprese."
+      ]
+    },
+    {
+      "h2": "CTU e CTP: due ruoli diversi",
+      "table": {
+        "head": [
+          "",
+          "CTU",
+          "CTP"
+        ],
+        "rows": [
+          {
+            "celle": [
+              "Chi lo nomina",
+              "Il giudice",
+              "Una delle parti in causa"
+            ]
+          },
+          {
+            "celle": [
+              "A chi risponde",
+              "Al tribunale, in modo imparziale",
+              "Alla parte che lo ha incaricato"
+            ]
+          },
+          {
+            "celle": [
+              "Chi lo paga",
+              "Le parti, secondo la liquidazione del giudice",
+              "La parte che lo ha scelto"
+            ]
+          },
+          {
+            "celle": [
+              "Cosa fa",
+              "Risponde ai quesiti tecnici del giudice",
+              "Segue le operazioni del CTU e presenta osservazioni"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "h2": "Perizia giurata e stima d’agenzia",
+      "paras": [
+        "La perizia giurata (o asseverata) è una perizia che il tecnico conferma con un giuramento davanti al cancelliere del tribunale o a un notaio: ha più valore formale e viene richiesta in alcune successioni, divisioni o pratiche con enti pubblici.",
+        "La valutazione gratuita di un’agenzia immobiliare è una stima commerciale per mettere in vendita l’immobile. Una perizia tecnica dichiara metodo, comparabili e stato dell’immobile e si può usare con banche, eredi, giudici e controparti."
+      ]
+    },
+    {
+      "h2": "Come valuta lo studio",
+      "paras": [
+        "Lo studio stima gli immobili secondo gli International Valuation Standards, il Codice delle valutazioni immobiliari di Tecnoborsa e le linee guida ABI, e verifica la conformità urbanistica e catastale per rogiti e mutui. Matteo Casari è iscritto come CTU presso il Tribunale di Modena e svolge anche consulenze di parte, per esempio per cause di immissioni di rumore. Approfondisci nella pagina [Valutazioni immobiliari](/valutazioni-immobiliari/)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Chi può fare una perizia immobiliare?",
+      "a": "Un tecnico abilitato iscritto al proprio albo, come architetto, ingegnere o geometra, con competenza nella valutazione immobiliare. Per le banche spesso si richiedono valutatori con requisiti specifici."
+    },
+    {
+      "q": "Quanto viene pagato un CTU?",
+      "a": "Il compenso del CTU è liquidato dal giudice secondo il DPR 115/2002 e le tabelle ministeriali, in base al valore della causa e all’attività svolta."
+    },
+    {
+      "q": "Il CTP può contestare la perizia del CTU?",
+      "a": "Sì. Il consulente di parte partecipa alle operazioni peritali e può presentare osservazioni scritte alla bozza del CTU, che il giudice valuta."
+    }
+  ],
+  "fonti": [
+    {
+      "t": "DPR 30 maggio 2002 n. 115 (spese di giustizia, compensi degli ausiliari)",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2002-05-30;115"
+    },
+    {
+      "t": "Tribunale di Modena",
+      "url": "https://tribunale-modena.giustizia.it/"
+    }
+  ],
+  "servizi": [
+    "valutazioni-immobiliari"
+  ],
+  "img": "/media/valutazioni/stima-1100.webp",
+  "pubblicata": "2026-10-27",
+  "aggiornata": "2026-10-27"
+}

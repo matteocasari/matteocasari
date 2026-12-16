@@ -1,4 +1,5 @@
 ---
+import { articoli } from "../lib/blog";
 import Base from "../layouts/Base.astro";
 import Img from "../components/Img.astro";
 import HeroHome from "../components/HeroHome.astro";
@@ -14,44 +15,39 @@ import { qualifiche } from "../data/site";
 import { faqGenerali } from "../data/faq";
 import { faqPage } from "../lib/schema";
 import { getCollection } from "astro:content";
+import pagine from "../data/contenuti/pagine.json";
+import { md } from "../lib/md";
+
+const T = pagine.home;
 
 const faqHome = [0, 2, 3].map((i) => faqGenerali[i]);
 const inEvidenza = progetti.filter((p) => p.home).slice(0, 3);
 // blog in home: un mix, come chiesto dal cliente: i due video-articoli più recenti e l'ultimo articolo su Skypass
-const tutti = (await getCollection("blog")).sort((a, b) => +b.data.date - +a.data.date);
+const tutti = (await articoli()).sort((a, b) => +b.data.date - +a.data.date);
 const posts = [...tutti.filter((p) => p.data.video).slice(0, 2), ...tutti.filter((p) => p.data.category === "Skypass").slice(0, 1)];
 const fmt = (d: Date) => d.toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric" });
 // Carosello ad arco dei servizi (max 8 immagini): solo foto dello studio, in B/N come il resto della home,
 // a colori quella in primo piano. Titolo e dettaglio compaiono accanto alla card distesa.
-const serviziCarosello = [
-  { img: "progettazione/cantiere-tramonto", title: "Progettazione e direzione lavori", meta: "Pratiche edilizie, cantiere e collaudo" },
-  { img: "interni/sala-da-pranzo", title: "Architettura d’interni", meta: "Arredi su misura, servizio chiavi in mano" },
-  { img: "progetti/villette-bassa-modenese/render-08", title: "Rendering architettonici", meta: "Immagini fotorealistiche e modellazione 3D" },
-  { img: "acustica/fonometro", title: "Acustica", meta: "Impatto, clima e requisiti passivi" },
-  { img: "sicurezza/casco", title: "Sicurezza nei cantieri", meta: "Coordinamento in progettazione ed esecuzione" },
-  { img: "giardini/percorso", title: "Giardini e garden design", meta: "Dal concept alla direzione lavori" },
-  { img: "valutazioni/edifici", title: "Valutazioni immobiliari", meta: "Stime di mercato e conformità" },
-  { img: "eventi/piazza-concerto", title: "Pubblico spettacolo ed eventi", meta: "Piani di sicurezza per il pubblico" },
-].map((s) => ({ src: media(s.img).src, srcSet: media(s.img).srcset, alt: `${s.title} — Arch. Matteo Casari`, title: s.title, meta: s.meta }));
+const serviziCarosello = T.servizi.carosello.map((s) => ({ src: media(s.immagine).src, srcSet: media(s.immagine).srcset, alt: `${s.titolo}, Arch. Matteo Casari`, title: s.titolo, meta: s.dettaglio }));
 ---
 
 <Base
-  title="Studio di architettura a Mirandola | Arch. Matteo Casari"
-  description="Studio di architettura a Mirandola (MO) dell'Arch. Matteo Casari: progettazione e direzione lavori, interni, rendering, acustica, Sisma Bonus, APE, sicurezza cantieri, giardini e valutazioni immobiliari."
+  title={T.seo.titolo}
+  description={T.seo.descrizione}
   image="home/architettura"
   overlay
   schema={[faqPage("/", faqHome)]}
 >
-  <HeroHome />
+  <HeroHome testi={T.hero} />
 
   <!-- SERVIZI -->
   <section class="container-site py-12 md:py-16" aria-labelledby="servizi-title">
     <div class="grid items-end gap-6 lg:grid-cols-[1.2fr_1fr]">
       <div class="reveal">
-        <p class="eyebrow mb-4">Servizi</p>
-        <h2 id="servizi-title" class="text-h2">Un unico studio, <em>dal progetto al collaudo</em></h2>
+        <p class="eyebrow mb-4">{T.servizi.etichetta}</p>
+        <h2 id="servizi-title" class="text-h2" set:html={md(T.servizi.titolo)} />
       </div>
-      <p class="reveal leading-relaxed text-stone">Lo studio opera in ambiti diversi ma collegati: chi progetta conosce anche l’acustica, l’energia, la sicurezza del cantiere e le pratiche per i bonus. Per il cliente significa un solo interlocutore.</p>
+      <p class="reveal leading-relaxed text-stone" set:html={md(T.servizi.testo)} />
     </div>
   </section>
 
@@ -63,7 +59,7 @@ const serviziCarosello = [
     <ArcCardCarousel client:visible={{ rootMargin: "900px" }} items={serviziCarosello} scrollPerCard={0.3} scrollPerCardMobile={0.2} loop={false} ariaLabel="I servizi dello studio" />
   </div>
   <div class="container-site py-12 md:py-16">
-    <MoreButton href="/servizi/" count={servizi.length - 3} question="Acustica, Sisma Bonus, APE, sicurezza, giardini…" label="Vedi tutti i servizi" />
+    <MoreButton href="/servizi/" count={servizi.length - 3} question={T.servizi.domanda} label={T.servizi.bottone} />
   </div>
 
   <!-- PROGETTI -->
@@ -71,8 +67,8 @@ const serviziCarosello = [
     <div class="container-site relative">
       <div class="flex flex-wrap items-end justify-between gap-6">
         <div class="reveal max-w-2xl">
-          <p class="eyebrow mb-4">Progetti</p>
-          <h2 id="progetti-title" class="text-h2">Restauri, opere pubbliche e <em>nuove architetture</em></h2>
+          <p class="eyebrow mb-4">{T.progetti.etichetta}</p>
+          <h2 id="progetti-title" class="text-h2" set:html={md(T.progetti.titolo)} />
         </div>
         <a href="/progetti/" class="link-arrow reveal">Tutti i {progetti.length} progetti <span aria-hidden="true">→</span></a>
       </div>
@@ -94,7 +90,7 @@ const serviziCarosello = [
           );
         })}
       </div>
-      <MoreButton href="/progetti/" count={progetti.length - inEvidenza.length} question="Villa Molza, concorsi, eventi, cantieri post-sisma…" label="Esplora il portfolio" />
+      <MoreButton href="/progetti/" count={progetti.length - inEvidenza.length} question={T.progetti.domanda} label={T.progetti.bottone} />
     </div>
   </section>
 
@@ -109,16 +105,16 @@ const serviziCarosello = [
   <section class="container-site py-14 md:py-20" aria-labelledby="studio-title">
     <div class="grid items-center gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
       <div class="reveal relative mx-auto w-full max-w-sm">
-        <div class="img-r aspect-[4/5] bg-sand"><Img id="chi-sono/ritratto" sizes="(min-width:1024px) 24rem, 80vw" class="size-full object-cover object-top" /></div>
+        <div class="img-r aspect-[4/5] bg-sand"><Img id={T.chiSono.foto} sizes="(min-width:1024px) 24rem, 80vw" class="size-full object-cover object-top" /></div>
       </div>
       <div class="reveal">
-        <p class="eyebrow mb-4">Chi sono</p>
-        <h2 id="studio-title" class="text-h2">Architetto, nato e cresciuto <em>nella bassa modenese</em></h2>
-        <p class="prose-mc mt-6">Mi chiamo <strong>Matteo Casari</strong>, sono nato a Mirandola nel 1978 e mi sono laureato in Architettura a Firenze nel 2004. Nel 2008 ho aperto il mio studio a San Felice sul Panaro; dal 2015 la sede è a <strong>Mirandola</strong>. Dal 2025 sono <strong>consigliere dell’Ordine degli Architetti della Provincia di Modena</strong>.</p>
+        <p class="eyebrow mb-4">{T.chiSono.etichetta}</p>
+        <h2 id="studio-title" class="text-h2" set:html={md(T.chiSono.titolo)} />
+        <p class="prose-mc mt-6" set:html={md(T.chiSono.testo)} />
         <ul class="mt-6 flex flex-wrap gap-2">
           {qualifiche.slice(1).map((q) => <li class="rounded-full border border-line px-3.5 py-1.5 text-xs font-medium text-ink/80">{q}</li>)}
         </ul>
-        <a href="/chi-sono/" class="btn btn-primary mt-8">Conosci lo studio</a>
+        <a href="/chi-sono/" class="btn btn-primary mt-8">{T.chiSono.bottone}</a>
       </div>
     </div>
   </section>
@@ -127,18 +123,18 @@ const serviziCarosello = [
   <section class="on-dark bg-ink-2 py-14 text-white md:py-20" aria-labelledby="sistemi-title">
     <div class="container-site grid items-center gap-10 lg:grid-cols-[1fr_1.4fr] lg:gap-16">
       <div class="reveal">
-        <p class="eyebrow mb-4">Sistemi costruttivi</p>
-        <h2 id="sistemi-title" class="text-h2">Light Steel Frame e Isotex: <em>costruire meglio</em></h2>
-        <p class="mt-5 leading-relaxed text-white/70">Strutture leggere in acciaio zincato e pareti monolitiche in blocchi cassero di legno cemento: tempi di cantiere più brevi, isolamento continuo e ottima risposta sismica.</p>
-        <a href="/sistemi-costruttivi/" class="link-arrow mt-7">Scopri i sistemi <span aria-hidden="true">→</span></a>
+        <p class="eyebrow mb-4">{T.sistemi.etichetta}</p>
+        <h2 id="sistemi-title" class="text-h2" set:html={md(T.sistemi.titolo)} />
+        <p class="mt-5 leading-relaxed text-white/70" set:html={md(T.sistemi.testo)} />
+        <a href="/sistemi-costruttivi/" class="link-arrow mt-7">{T.sistemi.bottone} <span aria-hidden="true">→</span></a>
       </div>
       <div class="grid grid-cols-2 gap-4">
         <a href="/sistemi-costruttivi/#lsf" class="reveal group block">
-          <div class="img-r aspect-[4/3] bg-ink-3"><Img id="sistemi/lsf-01" sizes="(min-width:1024px) 28vw, 50vw" class="gray-img size-full object-cover" /></div>
+          <div class="img-r aspect-[4/3] bg-ink-3"><Img id={T.sistemi.fotoLsf} sizes="(min-width:1024px) 28vw, 50vw" class="gray-img size-full object-cover" /></div>
           <p class="meta-row mt-3 font-semibold tracking-[-0.02em] transition-colors group-hover:text-accent-bright">Light Steel Frame <span class="mono shrink-0">LSF</span></p>
         </a>
         <a href="/sistemi-costruttivi/#isotex" class="reveal group block">
-          <div class="img-r aspect-[4/3] bg-ink-3"><Img id="sistemi/isotex-01" sizes="(min-width:1024px) 28vw, 50vw" class="gray-img size-full object-cover" /></div>
+          <div class="img-r aspect-[4/3] bg-ink-3"><Img id={T.sistemi.fotoIsotex} sizes="(min-width:1024px) 28vw, 50vw" class="gray-img size-full object-cover" /></div>
           <p class="meta-row mt-3 font-semibold tracking-[-0.02em] transition-colors group-hover:text-accent-bright">Isotex <span class="mono shrink-0">LC</span></p>
         </a>
       </div>
@@ -150,8 +146,8 @@ const serviziCarosello = [
     <div class="container-site">
       <div class="flex flex-wrap items-end justify-between gap-6">
         <div class="reveal max-w-2xl">
-          <p class="eyebrow mb-4">Blog</p>
-          <h2 id="blog-title" class="text-h2">Approfondimenti e <em>Skypass,</em> il primo romanzo</h2>
+          <p class="eyebrow mb-4">{T.blog.etichetta}</p>
+          <h2 id="blog-title" class="text-h2" set:html={md(T.blog.titolo)} />
         </div>
         <a href="/blog/" class="link-arrow reveal">Tutti gli articoli <span aria-hidden="true">→</span></a>
       </div>
@@ -180,7 +176,7 @@ const serviziCarosello = [
 
   <Faq items={faqHome}>
     <div class="container-site">
-      <MoreButton href="/chi-sono/#faq" count={faqGenerali.length - faqHome.length} question="Preventivi, sede dello studio, qualifiche…" label="Leggi tutte le domande" />
+      <MoreButton href="/chi-sono/#faq" count={faqGenerali.length - faqHome.length} question={T.faq.domanda} label={T.faq.bottone} />
     </div>
   </Faq>
 </Base>

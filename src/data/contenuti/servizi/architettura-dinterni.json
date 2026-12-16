@@ -1,0 +1,62 @@
+{
+  "ordine": 20,
+  "slug": "architettura-dinterni",
+  "nav": "Architettura d’interni",
+  "name": "Architettura d’interni",
+  "serviceType": "Architettura d'interni e interior design",
+  "h1": "Architettura d’interni e *interior design*",
+  "seoTitle": "Interior design e interni a Mirandola | Arch. Matteo Casari",
+  "description": "Interior design per case, appartamenti e uffici nella bassa modenese: progetto di cucine, bagni, zona giorno e notte, arredi su misura e servizio chiavi in mano con un unico interlocutore.",
+  "hero": "/media/interni/living-2-1067.webp",
+  "card": "/media/interni/sala-da-pranzo-1100.webp",
+  "short": "Interior design per case, appartamenti e uffici: arredi su misura, disegni esecutivi e servizio chiavi in mano con un unico interlocutore.",
+  "lead": "Lo studio si occupa di **interior design**, architettura di interni, decorazione e arredamento per **case, appartamenti e uffici**: progetta e realizza cucine, camere, bagni, salotti, armadi, tendaggi e tessuti per la zona giorno e la zona notte.",
+  "tags": [
+    "Case e appartamenti",
+    "Uffici",
+    "Arredi su misura",
+    "Chiavi in mano"
+  ],
+  "blocks": [
+    {
+      "type": "split",
+      "eyebrow": "Il progetto",
+      "title": "Funzionalità, design e prezzo accessibile",
+      "paras": [
+        "I nostri progetti si caratterizzano per il giusto mix di **funzionalità, praticità, design, eco-sostenibilità e prezzo accessibile**. I servizi sono creati e gestiti per garantire la massima efficacia ed efficienza in termini di qualità, tempi e costi di realizzazione.",
+        "Prima della fase produttiva ogni progetto viene sviluppato nei **disegni esecutivi**: ogni componente di arredo è analizzato in tutti i suoi particolari tecnici ed estetici. L’ingegnerizzazione di ogni componente garantisce elevati standard qualitativi e soluzioni produttive più convenienti."
+      ],
+      "img": "/media/interni/sala-da-pranzo-1100.webp"
+    },
+    {
+      "type": "split",
+      "eyebrow": "Chiavi in mano",
+      "title": "Un unico interlocutore, dall’idea all’opera finita",
+      "paras": [
+        "Siamo in grado di offrire il **servizio chiavi in mano**, affiancando il cliente in ogni fase: dallo studio di fattibilità allo sviluppo del progetto, dalla definizione degli aspetti tecnici, finanziari, legislativi e amministrativi alla scelta dei materiali, fino all’esecuzione dell’opera."
+      ],
+      "img": "/media/interni/living-1-1067.webp",
+      "reverse": true
+    }
+  ],
+  "cta": "Vuoi ripensare gli spazi della tua casa o del tuo ufficio?",
+  "faq": [
+    {
+      "q": "Per quali ambienti progettate gli interni?",
+      "a": "Case, appartamenti e uffici: cucine, camere, bagni, salotti, zona giorno e zona notte, con arredi, tendaggi e tessuti su misura."
+    },
+    {
+      "q": "Offrite un servizio chiavi in mano?",
+      "a": "Sì: lo studio affianca il cliente dalla fattibilità alla scelta dei materiali fino all’esecuzione, con un unico interlocutore anche per gli aspetti tecnici, amministrativi e finanziari."
+    },
+    {
+      "q": "Gli arredi vengono disegnati su misura?",
+      "a": "Sì. Prima della produzione ogni componente viene sviluppato nei disegni esecutivi e ingegnerizzato, per garantire qualità e soluzioni produttive più convenienti."
+    }
+  ],
+  "progetti": [
+    "tim-academy-bologna",
+    "tim-academy-ancona",
+    "dehor-chiosco-kakao-san-felice-sul-panaro"
+  ]
+}

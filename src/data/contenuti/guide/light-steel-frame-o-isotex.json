@@ -1,0 +1,118 @@
+{
+  "ordine": 60,
+  "slug": "light-steel-frame-o-isotex",
+  "domanda": "Light Steel Frame o Isotex: quale sistema costruttivo scegliere?",
+  "breve": "Light Steel Frame o Isotex",
+  "seoTitle": "Light Steel Frame o Isotex: quale scegliere | Arch. Casari",
+  "description": "Come funzionano il Light Steel Frame e i blocchi cassero Isotex, pregi e punti da curare, e come scegliere il sistema giusto per una casa in zona sismica.",
+  "categoria": "Sistemi costruttivi",
+  "inBreve": "Il **Light Steel Frame** usa una struttura leggera di profili in acciaio zincato montati a secco: punta su leggerezza e velocità di cantiere. **Isotex** usa blocchi cassero in legno mineralizzato e cemento riempiti di calcestruzzo armato: punta sulla massa della parete, utile per l’inerzia termica e l’acustica. Entrambi sono adatti a zone sismiche se progettati secondo le Norme Tecniche per le Costruzioni; la scelta dipende dal progetto, dal terreno e dal budget.",
+  "punti": [
+    "Light Steel Frame: struttura leggera, montaggio a secco, tempi di cantiere brevi.",
+    "Isotex: parete monolitica in calcestruzzo armato con isolamento integrato.",
+    "Una struttura leggera riduce la massa e quindi le forze sismiche sull’edificio.",
+    "Nel Light Steel Frame vanno curati con attenzione i ponti termici e l’acustica.",
+    "La scelta va fatta sul progetto concreto, confrontando costi, tempi e prestazioni."
+  ],
+  "sezioni": [
+    {
+      "h2": "Come funziona il Light Steel Frame",
+      "paras": [
+        "La struttura è fatta di profili sottili in acciaio zincato formati a freddo, assemblati a secco con viti e connettori. Le pareti si completano con isolanti e lastre. Il risultato è un edificio leggero, preciso e veloce da montare, con meno acqua e meno attese in cantiere.",
+        "I punti da curare sono la continuità dell’isolamento (l’acciaio conduce il calore) e l’isolamento acustico, perché pareti leggere hanno poca massa.",
+        "La struttura si progetta secondo le Norme Tecniche per le Costruzioni 2018 per le strutture in acciaio e la norma UNI EN 1993-1-3 per i profili sottili formati a freddo. Le prestazioni termiche, acustiche e al fuoco dipendono dalla stratigrafia scelta e vanno documentate con le prove del produttore."
+      ]
+    },
+    {
+      "h2": "Come funziona Isotex",
+      "paras": [
+        "I blocchi cassero Isotex, prodotti a Poviglio (Reggio Emilia), sono fatti di legno di abete mineralizzato e cemento. Si posano a secco, poi si riempiono di calcestruzzo armato: si ottiene una parete portante monolitica, con l’isolante già inserito nel blocco.",
+        "La massa del calcestruzzo aiuta l’inerzia termica estiva e l’isolamento acustico. I tempi sono più vicini a quelli di una costruzione tradizionale rispetto al Light Steel Frame.",
+        "Secondo le schede del produttore, i blocchi hanno marcatura CE secondo la norma EN 15498 e resistenza al fuoco REI 120 anche senza intonaco. Sono dati dichiarati da Isotex: in progetto vanno verificati sulla stratigrafia scelta."
+      ]
+    },
+    {
+      "h2": "Il confronto",
+      "table": {
+        "head": [
+          "Aspetto",
+          "Light Steel Frame",
+          "Isotex"
+        ],
+        "rows": [
+          {
+            "celle": [
+              "Struttura",
+              "Telaio in acciaio zincato",
+              "Pareti in calcestruzzo armato dentro blocchi cassero"
+            ]
+          },
+          {
+            "celle": [
+              "Peso",
+              "Molto leggero",
+              "Pesante, ad alta massa"
+            ]
+          },
+          {
+            "celle": [
+              "Cantiere",
+              "A secco, molto rapido",
+              "Posa a secco e getto di calcestruzzo"
+            ]
+          },
+          {
+            "celle": [
+              "Comportamento sismico",
+              "Masse ridotte, struttura duttile",
+              "Pareti portanti monolitiche"
+            ]
+          },
+          {
+            "celle": [
+              "Da curare",
+              "Ponti termici e acustica",
+              "Tempi del getto e dettagli dei nodi"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "h2": "Come scegliere",
+      "paras": [
+        "Lo studio confronta i due sistemi sul progetto reale: terreno, forma dell’edificio, prestazioni energetiche e acustiche richieste, tempi e costi. Approfondimenti tecnici, fasi di cantiere e documentazione sono nella pagina [Sistemi costruttivi](/sistemi-costruttivi/)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Una casa in Light Steel Frame resiste ai terremoti?",
+      "a": "La struttura leggera riduce la massa e quindi le forze che il sisma trasmette all’edificio. Come ogni costruzione, va progettata e calcolata secondo le Norme Tecniche per le Costruzioni vigenti."
+    },
+    {
+      "q": "Isotex è una casa prefabbricata?",
+      "a": "No. I blocchi sono elementi di cassero posati in cantiere e riempiti di calcestruzzo armato: il risultato è una struttura in calcestruzzo gettata in opera."
+    },
+    {
+      "q": "Quale sistema costa meno?",
+      "a": "Dipende dal progetto, dalle finiture e dalle prestazioni richieste. Lo studio prepara un confronto sul caso specifico prima di scegliere."
+    }
+  ],
+  "fonti": [
+    {
+      "t": "Isotex Srl, Poviglio (RE): blocchi cassero in legno cemento, schede e certificati (sito del produttore)",
+      "url": "https://www.blocchiisotex.com/"
+    },
+    {
+      "t": "DM 17 gennaio 2018, Norme tecniche per le costruzioni (Gazzetta Ufficiale)",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2018/02/20/18A00716/sg"
+    }
+  ],
+  "servizi": [
+    "progettazione-direzione-lavori-e-collaudo"
+  ],
+  "img": "/media/sistemi/lsf-04-1190.webp",
+  "pubblicata": "2026-10-27",
+  "aggiornata": "2026-10-27"
+}

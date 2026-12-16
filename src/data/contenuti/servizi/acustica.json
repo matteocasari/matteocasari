@@ -1,0 +1,87 @@
+{
+  "ordine": 50,
+  "slug": "acustica",
+  "nav": "Acustica ambientale ed edilizia",
+  "name": "Acustica ambientale ed edilizia",
+  "serviceType": "Consulenza acustica, valutazioni di impatto acustico e collaudi acustici",
+  "h1": "Acustica ambientale, edilizia e *collaudi acustici*",
+  "seoTitle": "Tecnico competente in acustica a Mirandola | Arch. Matteo Casari",
+  "description": "Tecnico competente in acustica ambientale (Provincia di Modena): impatto acustico, clima acustico, requisiti acustici passivi, collaudi in opera, correzione acustica, rumore nei luoghi di lavoro e deroghe per eventi e cantieri.",
+  "hero": "/media/acustica/spettro-rumore-1050.webp",
+  "heroSplit": true,
+  "card": "/media/acustica/fonometro-400.webp",
+  "short": "Impatto e clima acustico, requisiti acustici passivi, collaudi in opera e deroghe per eventi e cantieri, da tecnico competente in acustica ambientale.",
+  "lead": "Lo studio offre le migliori soluzioni per l’**impatto acustico** e per l’adempimento degli obblighi di legge. Le **rilevazioni fonometriche**, l’analisi dei livelli sonori, le progettazioni e le **certificazioni acustiche** sono effettuate con attrezzature e software rispondenti ai requisiti di legge e alle norme di buona tecnica.",
+  "tags": [
+    "Impatto acustico",
+    "Requisiti acustici passivi",
+    "Collaudo acustico",
+    "Rumore e vibrazioni"
+  ],
+  "blocks": [
+    {
+      "type": "cards",
+      "eyebrow": "Cosa facciamo",
+      "title": "Acustica ambientale ed edilizia",
+      "cols": 2,
+      "items": [
+        {
+          "tag": "Acustica ambientale",
+          "title": "Impatto e clima acustico",
+          "text": "Valutazione di impatto acustico di **cantieri edili** e di **attività produttive** (art. 8 c. 4 L. 447/95); studio previsionale di **clima acustico** per insediamenti residenziali (art. 8 c. 3 L. 447/95); valutazione del **rischio rumore e vibrazioni** negli ambienti di lavoro (D.Lgs. 81/2008)."
+        },
+        {
+          "tag": "Acustica edilizia",
+          "title": "Requisiti acustici passivi",
+          "text": "Valutazione previsionale dei **requisiti acustici passivi** degli edifici (D.P.C.M. 5/12/1997) e collaudo in opera: potere fonoisolante apparente, isolamento di facciata, rumore di calpestio dei solai, rumore di servizi e impianti."
+        },
+        {
+          "tag": "Acustica architettonica",
+          "title": "Correzione acustica dei locali",
+          "text": "Progetto a partire dalla misura del **tempo di riverbero**, per migliorare ascolto e comprensione in teatri, uffici, sale conferenze, open space, ristoranti, palestre e piscine."
+        },
+        {
+          "tag": "Luoghi pubblici e lavoro",
+          "title": "Rumore, eventi e deroghe",
+          "text": "Esposizione al rumore dei lavoratori (D.Lgs. 195/2006 e 81/2008), sorgenti sonore nei luoghi di intrattenimento e pubblico spettacolo (D.P.C.M. 215/99), attività temporanee e **richieste di deroga** per manifestazioni e cantieri."
+        }
+      ]
+    },
+    {
+      "type": "credential",
+      "title": "Tecnico competente in acustica ambientale",
+      "text": "Attestato rilasciato dalla **Provincia di Modena** della qualifica di “tecnico competente in acustica ambientale”, ai sensi della Legge quadro sull’inquinamento acustico n. 447/95. Matteo Casari è iscritto nell’elenco dei tecnici competenti (art. 2 L. 447/95) ed è **CTU presso il Tribunale di Modena** per cause civili (ex art. 844) o penali (ex art. 659) di immissione di rumore e per la valutazione dei requisiti acustici passivi.",
+      "img": "/media/acustica/attestato-583.webp"
+    },
+    {
+      "type": "split",
+      "eyebrow": "Collaudo acustico",
+      "title": "Misure in opera, responsabilità precise",
+      "paras": [
+        "Già la Legge 447/1995 individuava come unici autorizzati alle misure di verifica in opera i **professionisti abilitati** iscritti negli albi regionali. La norma **UNI 11367** del 2010 definisce la procedura per la **classificazione acustica degli edifici** e le modalità delle misure fonometriche.",
+        "Il collaudatore acustico verifica in opera i parametri stabiliti dal **D.P.C.M. 5 dicembre 1997**. Il collaudo vale solo per le parti sottoposte a verifica: il tecnico indica con precisione dove ha misurato e il certificato non può essere esteso per analogia ad altre porzioni dell’edificio."
+      ],
+      "img": "/media/acustica/fonometro-400.webp"
+    }
+  ],
+  "cta": "Devi presentare una valutazione acustica o collaudare un edificio?",
+  "faq": [
+    {
+      "q": "Matteo Casari è tecnico competente in acustica?",
+      "a": "Sì, con attestato della Provincia di Modena ai sensi della L. 447/95, ed è iscritto come CTU presso il Tribunale di Modena anche per cause di immissione di rumore."
+    },
+    {
+      "q": "Quando serve una valutazione di impatto acustico?",
+      "a": "Per attività produttive, cantieri edili, pubblici esercizi, locali di intrattenimento e manifestazioni: la L. 447/95 prevede che l’autorizzazione sia rilasciata dopo una documentazione previsionale di impatto acustico."
+    },
+    {
+      "q": "Cosa si misura nel collaudo acustico di un edificio?",
+      "a": "Potere fonoisolante apparente tra ambienti, isolamento acustico di facciata, rumore di calpestio dei solai e rumore di servizi e impianti, secondo il D.P.C.M. 5/12/1997."
+    }
+  ],
+  "progetti": [
+    "impatto-acustico-aeromobili-calderara-di-reno",
+    "misurazioni-fonometriche-pattaya-camposanto",
+    "studio-acustico-palasport-mirandola"
+  ]
+}

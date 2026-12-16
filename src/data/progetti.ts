@@ -1,8 +1,12 @@
-// Progetti pubblicati nella pagina "Progetti" di matteocasariarchitetto.weebly.com: testi originali (refusi corretti),
-// immagini nello stesso ordine del sito. Ogni progetto ha ora una pagina propria in /progetti/<slug>/.
-import mediaManifest from "./media.json";
+// Progetti dello studio: un file Markdown per progetto in src/content/progetti/, modificabile dal pannello (/admin).
+// Qui si leggono e si trasformano nella forma usata dalle pagine (stessa API di prima: progetti, progetto(), tipi).
+import { getCollection } from "astro:content";
+import { categorieProgetti } from "../content.config";
+import { idImmagine } from "../lib/media";
+import { idYoutube } from "../lib/contenuti";
+import iniziativeJson from "./contenuti/iniziative.json";
 
-export type Categoria = "Restauro e opere pubbliche" | "Architettura e urbanistica" | "Studi e render" | "Concorsi" | "Pubblico spettacolo" | "Acustica" | "Cantieri";
+export type Categoria = (typeof categorieProgetti)[number];
 export const categorie: Categoria[] = ["Restauro e opere pubbliche", "Architettura e urbanistica", "Studi e render", "Pubblico spettacolo", "Acustica", "Cantieri", "Concorsi"];
 // pallino neutro delle etichette/filtri (stile editoriale sobrio): un unico accento rosso del marchio
 export const coloreCategoria = (_c: Categoria) => "bg-accento";
@@ -36,6 +40,8 @@ export type Progetto = {
   intro: string;
   paras: string[];
   list?: { title?: string; items: string[] }[];
+  /** testo del progetto nell'ordine in cui è scritto: paragrafi, titoletti ed elenchi */
+  blocchi: Blocco[];
   gallery: string[];
   // gallerie divise per sezioni (se presenti sostituiscono la galleria unica nella pagina)
   gruppi?: { titolo: string; testo: string; ids: string[] }[];
@@ -45,732 +51,75 @@ export type Progetto = {
   home?: boolean;
 };
 
-// tutte le immagini di una serie del manifest (es. "progetti/fluo-moon-run/foto")
-const serie = (prefix: string) => Object.keys(mediaManifest).filter((k) => k.startsWith(prefix + "-")).sort((a, b) => +a.split("-").at(-1)! - +b.split("-").at(-1)!);
+export type Blocco = { tipo: "p"; testo: string } | { tipo: "titolo"; testo: string } | { tipo: "lista"; titolo?: string; voci: string[] };
 
-export const progetti: Progetto[] = [
-  {
-    // Progetto aggiunto dal vecchio sito (ottobre 2026): foto e testo da matteocasariarchitetto.weebly.com.
-    slug: "palio-del-pettine-mirandola",
-    name: "Palio del Pettine di Mirandola",
-    city: "Mirandola",
-    province: "MO",
-    year: "2026",
-    categoria: "Pubblico spettacolo",
-    tipologia: "Piano della sicurezza per manifestazione di pubblico spettacolo",
-    cover: "progetti/palio-pettine-mirandola/foto",
-    intro: "Il piano di sicurezza della 12ª edizione del Palio del Pettine delle Valli Mirandolesi, cinque giorni di gara gastronomica con circa 6.000 presenze.",
-    paras: [
-      "Per la **12ª edizione del Palio del Pettine delle Valli Mirandolesi** (7–11 ottobre 2026) lo studio ha redatto il **piano di sicurezza** della manifestazione, che ha portato a Mirandola circa 6.000 persone in cinque giorni.",
-      "La gara mette a confronto i maccheroni al pettine fatti a mano delle frazioni mirandolesi; l'edizione 2026 si è svolta in un padiglione allestito nel parcheggio dell'ex stazione delle corriere, con circa 1.200 posti a sedere, oltre un migliaio di presenze al giorno e fino a 120 volontari impegnati ogni giornata.",
-    ],
-    gallery: ["progetti/palio-pettine-mirandola/foto"],
-    servizi: ["manifestazioni-di-pubblico-spettacolo"],
-  },
-  {
-    // Progetto aggiunto dal vecchio sito (ottobre 2026): video e testo da matteocasariarchitetto.weebly.com.
-    slug: "thunder-town-san-felice",
-    name: "Thunder Town",
-    city: "San Felice sul Panaro",
-    province: "MO",
-    year: "2026",
-    categoria: "Pubblico spettacolo",
-    tipologia: "Relazione tecnica e piano della sicurezza",
-    cover: "video/thunder-town-san-felice",
-    intro: "La relazione tecnica e il piano della sicurezza della prima edizione di Thunder Town, l'evento ispirato a Mad Max che ha richiamato oltre 8.000 persone nel centro storico.",
-    paras: [
-      "**“Thunder Town. Choose your future”** ha trasformato il centro storico di **San Felice sul Panaro** in un set cine-fotografico a cielo aperto ispirato all'universo di Mad Max, il **10 e 11 ottobre 2026**, con la direzione artistica del fotografo Roberto Gatti: conferenze, workshop fotografici, uno show con oltre 200 figuranti, mostre, un'esposizione di auto e aree food distribuite nel centro.",
-      "Insieme all'**Ing. Francesco Pullè** lo studio ha curato il **piano di sicurezza** dell'evento: analisi dei rischi, gestione dei flussi e delle vie di esodo, presidi di emergenza e coordinamento con le forze dell'ordine e i volontari, per una manifestazione che ha richiamato almeno **8.000 presenze** in due giorni.",
-    ],
-    gallery: [],
-    video: { id: "g-jMwp4Vwbs", thumb: "video/thunder-town-san-felice", title: "Thunder Town a San Felice sul Panaro" },
-    servizi: ["manifestazioni-di-pubblico-spettacolo"],
-  },
-  {
-    slug: "restauro-cippo-tre-martiri-cavezzo",
-    name: "Restauro del Cippo Tre Martiri",
-    city: "Cavezzo",
-    province: "MO",
-    year: "2026",
-    categoria: "Restauro e opere pubbliche",
-    tipologia: "Manutenzione ordinaria e risanamento conservativo",
-    committente: "Comune di Cavezzo",
-    cover: "progetti/cippo-tre-martiri/restaurato",
-    intro: "Un impegno per la memoria collettiva: il complesso monumentale restituito alla comunità per le celebrazioni del 25 aprile 2026.",
-    paras: [
-      "In occasione delle celebrazioni per il **25 aprile 2026**, il Comune di Cavezzo ha portato a termine un importante intervento di **manutenzione ordinaria e risanamento conservativo** del complesso monumentale “Cippo Tre Martiri”, nell’omonima piazza.",
-      "Sotto la **direzione dell’Architetto Matteo Casari** e con l’esecuzione della ditta specializzata RE.CO. srl, i lavori hanno restituito dignità e integrità materica a un bene di rilevante valore storico e civile. L’intervento si è reso necessario per un avanzato stato di degrado chimico-fisico delle superfici metalliche: **ossidazione profonda**, distacchi della vernice e colonizzazione biologica.",
-      "Grazie a un protocollo rigoroso approvato dalla **Soprintendenza (SABAP-MO)**, ogni fase è stata condotta con approccio filologico, dalla pulitura meccanica alla passivazione del metallo con convertitori di ruggine specifici. Particolare attenzione è stata dedicata al ripristino della **policromia originaria**: attraverso indagini stratigrafiche e campionature sono state scelte due tonalità per valorizzare la gerarchia degli elementi.",
-      "Concluso il **24 aprile 2026**, il restauro ha protetto il monumento dagli agenti atmosferici e ripristinato il decoro di un simbolo fondamentale della nostra storia.",
-    ],
-    list: [{ title: "Le due tonalità", items: ["Rosso Rubino (RAL 3003) per i cippi perimetrali", "Rosso Fuoco (RAL 3000) per i cippi commemorativi"] }],
-    gallery: ["progetti/cippo-tre-martiri/restaurato", "progetti/cippo-tre-martiri/piazza", "progetti/cippo-tre-martiri/fine-lavori", "progetti/cippo-tre-martiri/prima-dopo"],
-    servizi: ["progettazione-direzione-lavori-e-collaudo"],
-    home: true,
-  },
-  {
-    slug: "cimitero-motta-cavezzo",
-    name: "Coperture del Cimitero di Motta",
-    city: "Cavezzo",
-    province: "MO",
-    year: "2026",
-    categoria: "Restauro e opere pubbliche",
-    tipologia: "Ripristino di coperture e lattonerie su bene vincolato",
-    committente: "Comune di Cavezzo",
-    cover: "progetti/cimitero-motta/drone-10",
-    intro: "Dopo il furto di tutte le lattonerie in rame, il progetto per rimettere in sicurezza le coperture di un cimitero monumentale del 1920, autorizzato dalla Soprintendenza.",
-    paras: [
-      "Il **Cimitero di Motta**, in via Nuova Molza a Cavezzo, corrisponde in gran parte al progetto del **1920** dell’architetto **Giacomo Masi**: un loggiato chiuso su tre lati in **stile dorico pestano**, con al centro una cappella a **pronao tetrastilo** e trabeazione a triglifi. Muratura in mattoni pieni faccia vista, pilastri quadrati di 50×50 cm, tetti a falde in tegole marsigliesi su orditura in legno. È un bene di interesse storico-artistico, tutelato dagli artt. 10 e 12 del D.Lgs. 42/2004.",
-      "Ad **aprile 2026** ignoti hanno asportato **tutte le lattonerie in rame** della copertura: canali di gronda, scossaline, converse di colmo e pluviali. Lo strappo ha danneggiato il manto in laterizio e le membrane impermeabili. Dopo le forti piogge del **18 maggio 2026** il sopralluogo ha trovato infiltrazioni attive nelle murature, l’intradosso dei portici deteriorato e i giunti di malta della trabeazione degradati: ogni ritardo esponeva il bene a danni irreversibili.",
-      "Incaricato dal **Comune di Cavezzo**, l’Arch. Matteo Casari ha redatto il progetto di ripristino delle coperture e delle lattonerie, **autorizzato dalla Soprintendenza ABAP** di Modena, Reggio Emilia e Ferrara il **3 luglio 2026** (art. 21 del D.Lgs. 42/2004), e ne è il **direttore dei lavori**: su un edificio vincolato la direzione spetta a un architetto, come prevede l’art. 52 del R.D. 2537/1925.",
-    ],
-    list: [
-      { title: "Le prescrizioni della Soprintendenza", items: ["Manto di copertura in **tegole di laterizio**, al posto delle tegole in cemento colorato proposte", "Linee vita **non a paletto** e a basso impatto visivo, con ganci sottotegola e rasocoppo"] },
-      {
-        title: "Gli interventi",
-        items: [
-          "Nuove lattonerie in **acciaio zincato preverniciato color testa di moro**: canali di gronda, scossaline, converse e pluviali",
-          "Rimaneggiamento dell’intera falda, circa **1.050 m²**, e sostituzione delle tegole rotte su circa **260 m²** con marsigliesi in laterizio",
-          "Nuova membrana traspirante sottotegola su circa **155 m²** e stuccatura di colmi e displuvi",
-          "**4 linee vita di tipo C** (UNI EN 795:2012), una per corpo di fabbrica, con ganci in acciaio inox AISI 304",
-          "Ponteggi perimetrali su circa **1.200 m²** e ripristino con malta di calce di intonaci e tinteggiature di portici, cornicioni e trabeazione",
-        ],
-      },
-    ],
-    gallery: [],
-    gruppi: [
-      { titolo: "Il complesso prima del furto", testo: "Lo stato del cimitero documentato nella relazione: copertura integra, lattonerie in rame e portici colonnati.", ids: serie("progetti/cimitero-motta/prima") },
-      { titolo: "I danni dopo il furto", testo: "I sopralluoghi del 7 aprile e del 19 maggio 2026: gronde senza canale, converse asportate, infiltrazioni nei portici.", ids: serie("progetti/cimitero-motta/danni") },
-      { titolo: "Le coperture viste dal drone", testo: "Il rilievo dall’alto delle falde e delle cappelle, base del computo degli interventi.", ids: serie("progetti/cimitero-motta/drone") },
-      { titolo: "Il cantiere", testo: "Il porticato con i ponteggi durante i lavori, ottobre 2026.", ids: serie("progetti/cimitero-motta/cantiere") },
-    ],
-    documento: { href: "/documenti/relazione-tecnica-cimitero-motta-cavezzo.pdf", titolo: "Relazione tecnica di progetto", info: "PDF, 12 pagine, 3,5 MB" },
-    servizi: ["progettazione-direzione-lavori-e-collaudo"],
-  },
-  {
-    slug: "cimitero-san-possidonio",
-    name: "Cimitero comunale di San Possidonio",
-    city: "San Possidonio",
-    province: "MO",
-    year: "2025",
-    categoria: "Restauro e opere pubbliche",
-    tipologia: "Manutenzione straordinaria e ristrutturazione",
-    committente: "Comune di San Possidonio",
-    cover: "progetti/cimitero-san-possidonio/foto-03",
-    intro: "Riqualificazione e valorizzazione del cimitero di via F.lli Cervi: nuovi cinerari e una copertura di 943 mq rifatta da zero.",
-    paras: [
-      "Il progetto di manutenzione straordinaria e ristrutturazione del **cimitero di via F.lli Cervi** nasce dalla duplice necessità di risolvere criticità strutturali della copertura e di rispondere alle nuove esigenze funerarie della cittadinanza.",
-      "**Trasformazione di loculi in cinerari.** Per accogliere la crescente richiesta di nicchie per le ceneri, un’ala del padiglione nord è stata riconvertita: **50 loculi** esistenti diventano **80 nuovi cinerari** (nicchie 70×46×68 cm in muratura con serramenti in alluminio con chiusura a chiave), conciliando tradizione e nuove necessità sociali.",
-      "**Rifacimento della copertura (ambito nord-ovest).** Dopo le ispezioni che hanno rilevato deterioramento e infiltrazioni, il sistema di copertura è stato ridefinito su circa **943 mq**: bonifica con rimozione e smaltimento certificato delle vecchie lastre in **fibrocemento (eternit)** e della guaina bituminosa, e posa di **lastre metalliche grecate** (tipo Tek28) coibentate con poliuretano espanso ad alta densità. Il nuovo manto riduce rumore e condensa, resiste meglio alla grandine e garantisce una perfetta impermeabilizzazione.",
-      "Tutto l’intervento rispetta i **Criteri Ambientali Minimi (CAM)**; dal punto di vista sismico le opere sono classificate prive di rilevanza per la pubblica incolumità (IPRIPI), trattandosi di sostituzione di elementi secondari senza aumento di carico.",
-    ],
-    gallery: serie("progetti/cimitero-san-possidonio/foto"),
-    servizi: ["progettazione-direzione-lavori-e-collaudo", "sicurezza-nei-cantieri"],
-    home: true,
-  },
-  {
-    slug: "dehor-chiosco-kakao-san-felice-sul-panaro",
-    name: "Dehor del chiosco Kakao",
-    city: "San Felice sul Panaro",
-    province: "MO",
-    year: "2023–2025",
-    categoria: "Architettura e urbanistica",
-    tipologia: "Nuovo dehor permanente in acciaio e vetro",
-    cover: "progetti/dehor-kakao/cantiere-23",
-    intro: "Un dehor permanente in acciaio e vetro al posto della tensostruttura post-sisma, per dare al chiosco Kakao uno spazio stabile e la vista sulla Rocca Estense.",
-    paras: [
-      "Permesso di costruire per un **dehor in ampliamento al chiosco Kakao**, attivo da circa trent’anni nel “Giardino della Rocca”, l’area verde comunale del centro storico di San Felice sul Panaro, a 50 m dalla **Rocca Estense**. Il nuovo volume sostituisce la **tensostruttura montata dopo il sisma del 2012** e restituisce al locale, diventato nel tempo un punto di ritrovo, uno spazio stabile e una nuova immagine.",
-      "Un **parallelepipedo vetrato** di **8×14 m** e 2,80 m di altezza interna (**120 mq**), con struttura in acciaio ridotta al minimo per non pesare sul contesto e lasciare la vista sulla Rocca. Telaio verniciato ferro micaceo (pilastri HEB 200, travi IPE 240 su plinti in c.a.), chiusure in vetro stratificato e pannelli coibentati, copertura in pannelli sandwich, pavimento in gres effetto legno; all’interno, il punto ristoro con bancone e sedute.",
-      "Il chiosco esistente viene liberato dalle superfetazioni in legno e ritinteggiato in grigio tortora o nero per **coordinare i colori** con il dehor in ferro micaceo. Lo studio è progettista, direttore dei lavori e coordinatore per la sicurezza: progetto depositato con la richiesta di permesso di costruire a dicembre 2023, **dehor realizzato nel 2025**.",
-    ],
-    gallery: [...serie("progetti/dehor-kakao/cantiere"), ...serie("progetti/dehor-kakao/esistente")],
-    servizi: ["progettazione-direzione-lavori-e-collaudo", "architettura-dinterni"],
-    home: true,
-  },
-  {
-    slug: "rotonda-mirandola",
-    name: "Studio per una rotonda a Mirandola",
-    city: "Mirandola",
-    province: "MO",
-    year: "2025",
-    categoria: "Studi e render",
-    tipologia: "Studio di arredo urbano (non realizzato)",
-    cover: "progetti/rotonda-mirandola/render-05",
-    intro: "Uno studio per la rotatoria sulla Statale Sud, con un segno centrale ispirato al tema del dono del sangue. Studio non realizzato.",
-    paras: [
-      "Studio per la sistemazione della **rotatoria sulla Statale Sud a Mirandola**, all’incrocio con la tangenziale: al centro un elemento monumentale che richiama il **tema della donazione del sangue**, con una parte in vetro.",
-      "L’isola ovale è disegnata da due setti curvi; al centro un’aiuola rialzata a forma di **goccia** con un albero. Sui setti, scritte in rilievo con il nome dell’associazione dei donatori e quello della città; una piazzola pavimentata accessibile da una rampa, bordure a prato, arbusti e fioriture; all’estremità del setto una grande **goccia in vetro rosso**.",
-      "Setti e cordoli in calcestruzzo a vista chiaro, pavimentazione in cubetti di pietra, lettere in rilievo colorate e verde con albero centrale. **Studio non realizzato**, presentato con render fotorealistico.",
-    ],
-    gallery: serie("progetti/rotonda-mirandola/render"),
-    servizi: ["progettazione-dei-giardini-e-garden-design", "rendering-architettonici-esterni-ed-interni"],
-  },
-  {
-    slug: "studi-villette-bassa-modenese",
-    name: "Studi di villette nella bassa modenese",
-    city: "Bassa modenese",
-    province: "MO",
-    year: "2008–2009",
-    categoria: "Studi e render",
-    tipologia: "Case unifamiliari e bifamiliari, villette e villini",
-    cover: "progetti/villette-bassa-modenese/render-03",
-    intro: "Studi di villette per i lotti di un comparto residenziale della bassa modenese, dal laterizio a vista alle linee contemporanee. Studi non realizzati.",
-    paras: [
-      "Studi di **villette di circa 100 mq**, al massimo su due piani, per i lotti del comparto residenziale **“Villaggio Verde”** a San Felice sul Panaro, organizzato attorno a un grande parco interno: tipologie, materiali e rapporto con il verde esplorati con render, sempre con il giardino al centro.",
-      "Lo studio ha curato gli **studi delle singole villette** (sei-sette, in muratura intonacata con tetti a falde) e l’**elaborazione grafica** del cartello di cantiere del comparto; progetto e direzione lavori delle opere di urbanizzazione sono di altri. **Studi non realizzati**.",
-    ],
-    gallery: serie("progetti/villette-bassa-modenese/render"),
-    servizi: ["rendering-architettonici-esterni-ed-interni", "progettazione-direzione-lavori-e-collaudo"],
-    home: true,
-  },
-  {
-    slug: "impatto-acustico-aeromobili-calderara-di-reno",
-    name: "Impatto acustico degli aeromobili a Calderara di Reno",
-    city: "Calderara di Reno",
-    province: "BO",
-    year: "2025",
-    categoria: "Acustica",
-    tipologia: "Rilevazione acustica puntuale",
-    committente: "Comune di Calderara di Reno",
-    cover: "progetti/impatto-acustico-calderara/rilievo",
-    intro: "Sette rilievi in una mattina per documentare quanto il passaggio degli aerei dell’aeroporto di Bologna emerge sul rumore di fondo del territorio comunale.",
-    paras: [
-      "Rilievo acustico **puntuale** commissionato dal **Comune di Calderara di Reno** per misurare, in modo semplice e immediato, di quanto il passaggio degli **aeromobili** diretti o provenienti dall’aeroporto Marconi di Bologna emerge sul rumore di fondo: una base per monitoraggi più approfonditi, non una valutazione dell’impatto acustico aeroportuale.",
-      "**Sette punti** scelti per coprire contesti urbani, rurali e sensibili, da piazza Marconi davanti al Municipio al nido d’infanzia del parco Spinelli a Longara, fino a Castel Campeggi, Tavernelle e Sacerno sotto la rotta di volo. In ogni punto il rumore di fondo in assenza di aerei e il livello massimo al passaggio di un aeromobile, con time-history, percentili e sonogramma.",
-      "Risultato: incrementi di circa **15–34 dB(A)** sul fondo, con picchi da 63,8 dB(A) a Castel Campeggi a 78,7 dB(A) a Sacerno e 71,8 dB(A) al nido di Longara; impatto più marcato nelle zone quiete, con la raccomandazione di un monitoraggio continuo nei punti più esposti. Misure del **1° luglio 2025**, relazione del 5 luglio, a firma di tecnico competente in acustica ambientale (ENTECA n. 10764).",
-    ],
-    gallery: ["progetti/impatto-acustico-calderara/rilievo"],
-    servizi: ["acustica"],
-  },
-  {
-    slug: "uffici-medolla",
-    name: "Studio per uffici a Medolla",
-    city: "Medolla",
-    province: "MO",
-    year: "2022",
-    categoria: "Studi e render",
-    tipologia: "Riqualificazione di edificio per uffici",
-    cover: "progetti/uffici-medolla/render-01",
-    intro: "Lo studio per trasformare una palazzina uffici frazionata in open office, con una nuova immagine esterna. Studio non realizzato.",
-    paras: ["Studio per la **riqualificazione della palazzina uffici** di un’azienda di **Medolla** (MO): all’interno, demolizione delle partizioni e nuova distribuzione in **open space**; all’esterno, prospetti rinnovati con superfici vetrate più ampie. **Studio non realizzato**, verificato con render di esterni e interni."],
-    gallery: serie("progetti/uffici-medolla/render"),
-    servizi: ["rendering-architettonici-esterni-ed-interni"],
-  },
-  {
-    slug: "hotel-per-non-vedenti-san-felice-sul-panaro",
-    name: "Studio per un hotel per non vedenti",
-    city: "San Felice sul Panaro",
-    province: "MO",
-    year: "2007",
-    categoria: "Studi e render",
-    tipologia: "Struttura ricettiva accessibile",
-    cover: "progetti/hotel-non-vedenti/render-04",
-    intro: "Un albergo-residence pensato per essere usato in piena autonomia anche da persone non vedenti assolute. Progetto non realizzato.",
-    paras: [
-      "Studio per un **albergo-residence** in via Perossaro a San Felice sul Panaro, parte di un più ampio centro servizi: un edificio di **4 piani** (alto 13,50 m) con hall, soggiorni e sale comuni al piano terra e, ai piani, **bilocali** con angolo cottura, soggiorno e balcone invece delle solite camere, pensati anche per tecnici e funzionari in trasferta.",
-      "L’**ala ovest è interamente attrezzata per ospiti non vedenti**: percorsi tattili continui da ogni stanza alla sala pranzo, scale e ascensori con maniglioni e indicazioni tattili, balconi protetti; all’esterno, corrimano e strisce a pavimento per raggiungere da soli negozi, uffici e servizi del centro. Soluzioni studiate sulla base dell’esperienza diretta di persone non vedenti.",
-      "**42 unità** in tutto (14 per piano), con tecnologia costruttiva moderna e principi di bioarchitettura. **Progetto non realizzato** (2007), presentato con tavole, assonometrie, viste e plastico; fa parte dello stesso intervento del piano particolareggiato per un centro servizi in via Perossaro.",
-    ],
-    gallery: serie("progetti/hotel-non-vedenti/render"),
-    servizi: ["rendering-architettonici-esterni-ed-interni"],
-  },
-  {
-    slug: "cinevalley-san-felice-sul-panaro",
-    name: "CineValley – Il Villaggio del Cinema",
-    city: "San Felice sul Panaro",
-    province: "MO",
-    year: "2024",
-    categoria: "Pubblico spettacolo",
-    tipologia: "Relazione tecnica e piano della sicurezza",
-    cover: "video/cinevalley",
-    intro: "Tre giorni di cinema nel centro storico, con set ricostruiti e uno show finale con oltre 400 attori e figuranti.",
-    paras: [
-      "Relazione tecnica per la manifestazione **“CineValley – Il Villaggio del Cinema”**, dal **4 al 6 ottobre 2024** nel centro storico di San Felice sul Panaro: mostre fotografiche all’aperto e nel Duomo, anteprime e incontri con attori e registi, concerti, raduni di auto d’epoca, set a tema nelle vie e uno **show con oltre 400 attori e figuranti** nelle scenografie di Roberto Gavioli.",
-      "Centro pedonalizzato con dissuasori agli accessi e percorsi interni larghi almeno **3,50 m** per i Vigili del Fuoco; **due palchi** (piazza Castello e via Mazzini), tribuna e pedane per pubblico e fotografi, villaggio food in piazza Ettore Piva.",
-      "Presidi graduati sull’afflusso, rinforzati la domenica: addetti ai varchi e alle aree spettacolo, ambulanza e punto di primo intervento fisso per tutte le giornate, 12 bagni chimici e protocolli di emergenza conformi alla normativa sul pubblico spettacolo.",
-    ],
-    gallery: [],
-    video: { id: "GKccRABQXpY", thumb: "video/cinevalley", title: "CineValley – Il Villaggio del Cinema" },
-    servizi: ["manifestazioni-di-pubblico-spettacolo"],
-  },
-  {
-    slug: "villaggio-fantozzi-san-felice-sul-panaro",
-    name: "Villaggio Fantozzi",
-    city: "San Felice sul Panaro",
-    province: "MO",
-    year: "2023",
-    categoria: "Pubblico spettacolo",
-    tipologia: "Relazione tecnica e piano della sicurezza",
-    cover: "video/villaggio-fantozzi",
-    intro: "Una giornata di spettacoli itineranti nel centro storico per ricordare Paolo Villaggio e il ragionier Fantozzi.",
-    paras: [
-      "Relazione tecnica per la festa **“Villaggio Fantozzi”**, il **1° ottobre 2023** nel centro storico di San Felice sul Panaro: spettacoli itineranti, corteo di figuranti e set fotografici, la “Coppa Cobram”, la presentazione di un libro con Elisabetta Villaggio, stand gastronomici e area food.",
-      "Un evento diffuso su piazze e vie, reso sicuro senza recinti: area pedonalizzata con dissuasori agli accessi, percorsi interni larghi almeno **3,50 m** per i Vigili del Fuoco, aree di pubblico spettacolo sotto i **200 posti** con tribuna, pedane e palco 4×8 m, villaggio food in piazza Ettore Piva.",
-      "Regole per l’uso del GPL negli stand, collegamenti elettrici dalle colonnine comunali, estintori in ogni area, ambulanza e squadra antincendio presenti per tutta la giornata.",
-    ],
-    gallery: [],
-    video: { id: "Q-Qa_T2o4cM", thumb: "video/villaggio-fantozzi", title: "Villaggio Fantozzi" },
-    servizi: ["manifestazioni-di-pubblico-spettacolo"],
-  },
-  {
-    slug: "supercar-napoli-2024-piazza-del-plebiscito",
-    name: "I° Supercar Napoli 2024",
-    city: "Napoli",
-    province: "NA",
-    year: "2024",
-    categoria: "Pubblico spettacolo",
-    tipologia: "Piano della sicurezza e relazione tecnica",
-    cover: "video/supercar-napoli",
-    intro: "Da 100 a 120 auto esposte in piazza del Plebiscito: un evento a cielo aperto nel cuore di Napoli.",
-    paras: [
-      "Documentazione tecnica per la prima edizione di **“Supercar Napoli”**, **sabato 23 marzo 2024** in **piazza del Plebiscito** a Napoli: esposizione gratuita di **100-120 auto sportive**, con il patrocinio della Polizia di Stato, in una delle piazze più grandi e frequentate d’Italia, da gestire con veicoli in movimento e pubblico libero.",
-      "Auto disposte su più file con **vie di esodo** e due uscite di sicurezza presidiate; piazza sgomberata dal pubblico a ogni movimentazione dei veicoli, ingressi carrabili chiusi da auto spostabili per i mezzi di soccorso. Documentazione completa: relazione tecnica, **piano della sicurezza e gestione delle emergenze** e calcolo del livello di rischio (risultato molto basso) per il servizio 118.",
-    ],
-    gallery: [],
-    video: { id: "x0VnuzdunCw", thumb: "video/supercar-napoli", title: "I° Supercar Napoli 2024" },
-    servizi: ["manifestazioni-di-pubblico-spettacolo"],
-  },
-  {
-    slug: "notti-saponate-revival-mirandola",
-    name: "Notti Saponate Revival",
-    city: "Mirandola",
-    province: "MO",
-    year: "2025",
-    categoria: "Pubblico spettacolo",
-    tipologia: "Relazione tecnica e piano di sicurezza",
-    cover: "progetti/notti-saponate/foto-03",
-    intro: "Otto serate di calcetto saponato e musica in piazza Marconi, dal 9 al 16 luglio 2025.",
-    paras: [
-      "**Relazione tecnica** per la manifestazione di pubblico spettacolo **“Notti Saponate Revival”**, dal **9 al 16 luglio 2025** in **piazza Marconi a Mirandola**: otto serate di torneo di **calcetto saponato** su campo gonfiabile, con palco per musica e premiazioni, area ristoro e cucina.",
-      "La piazza (circa **2.000 mq**) è suddivisa per funzioni: area spettacolo con il palco rivolto verso il **Castello dei Pico** come fondale, campo gonfiabile con tribuna, zona ristoro con cucina in tensostruttura. Via Marconi chiusa al traffico dalle 17, vie di esodo transennate e segnalate, torre faro per l’illuminazione di emergenza; afflusso gestito di **200 persone**, ben sotto la capienza dell’area.",
-      "Palco modulare in acciaio 6×8 m con **LED wall**, campo gonfiabile 29×13,5 m ancorato in sei punti, **tribuna da 100 posti** con collaudo statico, tensostruttura cucina in classe 0 con soli apparecchi elettrici, sette estintori. Presidi: addetti antincendio, primo soccorso, ambulanza per tutta la durata e security in coordinamento con Polizia Locale e Carabinieri.",
-    ],
-    gallery: serie("progetti/notti-saponate/foto"),
-    servizi: ["manifestazioni-di-pubblico-spettacolo"],
-  },
-  {
-    slug: "obiettivo-zero-mirandola",
-    name: "Obiettivo Zero 2025",
-    city: "Mirandola",
-    province: "MO",
-    year: "2025",
-    categoria: "Pubblico spettacolo",
-    tipologia: "Relazione tecnica e piano della sicurezza",
-    cover: "progetti/obiettivo-zero/foto-01",
-    intro: "Due giornate sulla sicurezza stradale in piazza Costituente, con prove dinamiche e simulazioni, il 10 e 11 maggio 2025.",
-    paras: [
-      "**Relazione tecnica** per la prima edizione di **“Obiettivo Zero”**, manifestazione sulla **sicurezza stradale** il **10 e 11 maggio 2025** in piazza Costituente a Mirandola, per studenti delle superiori e cittadinanza, con Forze dell’Ordine, Vigili del Fuoco, 118, Croce Blu, ACI e associazioni. La sfida: far convivere in una piazza aperta prove dinamiche con veicoli in movimento e un’area gioco per bambini.",
-      "Piazza organizzata per zone: gazebo delle Forze dell’Ordine con i mezzi di soccorso, **crash simulato** al centro con balle di fieno e accelerazione contenuta, **prova di frenata** lungo l’asse della piazza con corsie pedonali protette, incidente statico transennato e un **tappeto stradale per bambini** in un’area separata e recintata.",
-      "Nessun palco né spettacolo, alimentazione dalle colonnine di piazza, ambulanza in loco; gazebo e impianti con certificati di corretto montaggio e dichiarazioni di conformità. La relazione rimanda a un piano della sicurezza e gestione delle emergenze separato.",
-    ],
-    gallery: serie("progetti/obiettivo-zero/foto"),
-    servizi: ["manifestazioni-di-pubblico-spettacolo"],
-  },
-  {
-    slug: "muro-di-cinta-via-smerieri-mirandola",
-    name: "Muro di cinta in via Smerieri",
-    city: "Mirandola",
-    province: "MO",
-    year: "2021",
-    categoria: "Restauro e opere pubbliche",
-    tipologia: "Progettazione ed esecuzione del ripristino",
-    committente: "Comune di Mirandola",
-    cover: "progetti/muro-via-smerieri/render-01",
-    intro: "Il ripristino di un muro di cinta diventa l’occasione per riqualificare un piccolo spazio pubblico nel centro storico.",
-    paras: [
-      "Il Comune chiedeva di demolire e ricostruire un **muro di cinta** privato affacciato su una piccola area pubblica in **via Smerieri**, nel centro storico di Mirandola, accanto al portico che collega via Smerieri a piazza Marelli. L’occasione è stata usata per **riqualificare l’area** e restituirla come spazio pubblico.",
-      "La parte verso ponente diventa una **quinta prospettica** che prolunga idealmente la scansione del portico, con l’illusione di un edificio storico più ampio: lesene allineate inquadrano due sedute in nicchia e un’**esedra centrale** per un’opera d’arte. Sul lato a settentrione, mensole e cavi d’acciaio per rampicanti evocano un **giardino segreto**, con tre piccoli parterre contro il muretto del portico.",
-      "Muro intonacato e tinteggiato con i **colori della tradizione pichiana**, pavimentazione con disegni in mattoni a coltello e specchiature in acciottolato, illuminazione integrata per l’uso serale. Lo studio ha curato progetto preliminare ed esecutivo e direzione dei lavori; **opera realizzata**, presentata con modello 3D.",
-    ],
-    gallery: serie("progetti/muro-via-smerieri/render"),
-    video: { id: "ki5fMh2q0UI", thumb: "video/muro-via-smerieri", title: "Muro di cinta in via Smerieri" },
-    servizi: ["progettazione-direzione-lavori-e-collaudo"],
-  },
-  {
-    slug: "feste-estive-mirandola-2018",
-    name: "Tre feste estive a Mirandola",
-    city: "Mirandola",
-    province: "MO",
-    year: "2018",
-    categoria: "Pubblico spettacolo",
-    tipologia: "Relazioni tecniche per manifestazioni",
-    cover: "progetti/feste-mirandola-2018/foto-02",
-    intro: "Festa del Cactus, Pastasciutta Antifascista e Cividale al Pettine: tre feste estive progettate per la sicurezza del pubblico.",
-    paras: [
-      "**Relazioni tecniche** per tre manifestazioni estive di associazioni locali nel comune di Mirandola, a ingresso gratuito e all’aperto, nel luglio 2018: la **Festa del Cactus** a San Martino Spino, la **Pastasciutta Antifascista** in piazza Costituente nel centro storico e **Cividale al Pettine** a Cividale, tra piazzali di frazione e la piazza principale.",
-      "Per ogni evento: area pedonalizzata con dissuasori o mezzi dell’organizzazione, accessi di almeno **3,50 m** per i Vigili del Fuoco, affollamento verificato sulla superficie disponibile, squadra antincendio e volontari, luci di emergenza sulle vie di esodo. Aree spettacolo con **sedie agganciate** a norma, da 100 a 200 posti, pedane modulari certificate e soli apparecchi elettrici in cucina.",
-    ],
-    gallery: serie("progetti/feste-mirandola-2018/foto"),
-    servizi: ["manifestazioni-di-pubblico-spettacolo"],
-  },
-  {
-    slug: "fluo-moon-run-san-felice-sul-panaro",
-    name: "Fluo Moon Run",
-    city: "San Felice sul Panaro",
-    province: "MO",
-    year: "2018",
-    categoria: "Pubblico spettacolo",
-    tipologia: "Relazione tecnica per manifestazione di pubblico spettacolo",
-    cover: "progetti/fluo-moon-run/foto-03",
-    intro: "Una passeggiata serale tra schiuma e vernici colorate per le vie del paese, il 21 luglio 2018.",
-    paras: [
-      "**Relazione tecnico-illustrativa** di sicurezza e prevenzione incendi per la seconda edizione della **Fluo Moon Run** a San Felice sul Panaro, il **21 luglio 2018**: una passeggiata serale non agonistica con tre tappe di lanci di **schiuma e vernice colorata** lavabile e anallergica, e festa finale.",
-      "Percorso su strade aperte al traffico, concordato con la Polizia Municipale: partecipanti divisi in **gruppi da 180-190 persone**, ognuno scortato da addetti e Giacche Verdi, incroci regolati da volontari, partenza e arrivo nel prato dietro la Rocca Estense. Per ogni area di tappa: verifica di superficie, vie di fuga, accesso dei mezzi di soccorso, impianto audio per gli avvisi ed estintore.",
-    ],
-    gallery: serie("progetti/fluo-moon-run/foto"),
-    servizi: ["manifestazioni-di-pubblico-spettacolo"],
-  },
-  {
-    slug: "fiera-di-medolla-2018",
-    name: "Fiera di Medolla 2018",
-    city: "Medolla",
-    province: "MO",
-    year: "2018",
-    categoria: "Pubblico spettacolo",
-    tipologia: "Relazione tecnica e di sicurezza per manifestazione",
-    cover: "progetti/fiera-di-medolla/foto-01",
-    intro: "Cinque serate di spettacoli, food e tradizione per la Fiera di Bruino, nel centro storico di Medolla.",
-    paras: [
-      "**Relazione tecnica e di sicurezza** per la **“Fiera di Bruino dal Lambrusc e dal Balson”**, la festa di paese nel centro storico di Medolla, dal **29 giugno al 3 luglio 2018**: cinque serate all’aperto con spettacoli comici e musicali, area food e bar, torneo di calcetto saponato e la tavolata finale lungo via Roma.",
-      "Centro pedonalizzato con new jersey su tutti gli accessi carrabili e un varco dedicato ai mezzi di soccorso; area spettacolo in piazza del Popolo con una **platea di 300 sedie** agganciate, ingresso controllato con contapersone e tre uscite di sicurezza presidiate. Palco 8×6 m, soli apparecchi elettrici, filodiffusione su gruppo di continuità e luci di emergenza; **circa 6.400 mq** di area pedonalizzata, classificazione del rischio bassa, ambulanza presente per tutta la manifestazione.",
-    ],
-    gallery: serie("progetti/fiera-di-medolla/foto"),
-    servizi: ["manifestazioni-di-pubblico-spettacolo"],
-  },
-  {
-    slug: "misurazioni-fonometriche-pattaya-camposanto",
-    name: "Misurazioni fonometriche al Pattaya",
-    city: "Camposanto",
-    province: "MO",
-    year: "2018",
-    categoria: "Acustica",
-    tipologia: "Previsione di impatto acustico",
-    cover: "progetti/pattaya-camposanto/foto-01",
-    intro: "Una valutazione previsionale di impatto acustico per le serate danzanti all’aperto di un ristorante con piscina.",
-    paras: [
-      "**Previsione di impatto acustico** per l’autorizzazione al pubblico spettacolo del locale **“Pattaya ristorante piscina”** a Camposanto (MO), con serate danzanti all’aperto e impianto audio vicino alla piscina, in area di classe III (limiti 60 dBA diurni, 50 dBA notturni).",
-      "Individuati i due ricettori residenziali più vicini (a 115 e 360 m), misurato il livello a centro pista con l’impianto acceso (**Leq 88,9 dB**) e calcolata la propagazione verso le abitazioni: livelli previsti di **48 e 38 dB**, sotto il limite notturno di 50 dBA, a condizione di contenere il volume dell’impianto, fissato come prescrizione. Fonometro di classe 1 tarato, affollamento massimo 300 persone.",
-    ],
-    gallery: serie("progetti/pattaya-camposanto/foto"),
-    servizi: ["acustica"],
-  },
-  {
-    slug: "studio-acustico-palasport-mirandola",
-    name: "Zelig vs Colorado al Palasport di Mirandola",
-    city: "Mirandola",
-    province: "MO",
-    year: "2018",
-    categoria: "Acustica",
-    tipologia: "Studio di impatto acustico",
-    cover: "progetti/zelig-palasport/fonometro",
-    intro: "Spettacolo comico “Zelig vs Colorado” per circa 1.100 spettatori al Palasport di Mirandola, 7 aprile 2018.",
-    paras: [
-      "**Previsione di impatto acustico** per lo spettacolo comico **“Zelig vs Colorado”** al **palazzetto dello sport di Mirandola**, il 7 aprile 2018, con circa **1.100 spettatori** e impianto audio da concerto: la documentazione necessaria per l’autorizzazione al pubblico spettacolo in area di classe III con abitazioni vicine.",
-      "Misurato il rumore di fondo nel palazzetto, stimato il livello interno durante lo spettacolo (circa 90 dBA) e calcolato l’**isolamento delle pareti** (Rw circa 46 dB) per ricavare il livello trasmesso all’esterno, circa **44 dBA** al ricettore più vicino (130 m), oltre al rumore del traffico indotto. Limiti per le manifestazioni temporanee rispettati, con richiesta di autorizzazione in deroga e impianto spento alle 24.",
-    ],
-    gallery: ["progetti/zelig-palasport/fonometro"],
-    servizi: ["acustica", "manifestazioni-di-pubblico-spettacolo"],
-  },
-  {
-    slug: "direzione-cantiere-post-sisma-emilia-2012",
-    name: "Direzione di cantiere post-sisma Emilia 2012",
-    city: "Bassa modenese",
-    province: "MO",
-    year: "2016–2025",
-    categoria: "Cantieri",
-    tipologia: "Direzione di cantiere e coordinamento della sicurezza",
-    cover: "progetti/direzione-cantiere/foto-19",
-    intro: "Dal 2016 al 2025 direttore di cantiere per imprese edili impegnate nella ricostruzione dopo il terremoto dell’Emilia del 2012.",
-    paras: [
-      "**Direzione di cantiere** nella **ricostruzione post-terremoto Emilia 2012**: dal **2016 al 2025** lo studio ha operato come direttore di cantiere per conto delle **imprese costruttrici** (non come direttore dei lavori per i committenti), su edifici danneggiati dal sisma.",
-      "Un lavoro quotidiano di riparazione, **miglioramento sismico**, demolizione e ricostruzione, con il coordinamento della sicurezza: circa **venti cantieri in nove anni**, a San Felice sul Panaro, Mortizzuolo, Concordia sulla Secchia, Mirandola e Poggio Rusco (in provincia di Mantova). L’archivio fotografico documenta le fasi, dalle fondazioni alle finiture.",
-    ],
-    gallery: serie("progetti/direzione-cantiere/foto"),
-    servizi: ["sicurezza-nei-cantieri", "progettazione-direzione-lavori-e-collaudo"],
-  },
-  {
-    slug: "tim-academy-bologna",
-    name: "TIM Academy Bologna",
-    city: "Bologna",
-    province: "BO",
-    year: "2015",
-    categoria: "Studi e render",
-    tipologia: "Rendering di interni",
-    committente: "TIM S.p.A.",
-    cover: "progetti/tim-academy-bologna/render-02",
-    intro: "I rendering di una sala riunioni e di una sala d’attesa per la sede TIM Academy di Bologna.",
-    paras: ["**Rendering** di una sala riunioni e di una sala d’attesa da realizzare nella sede **TIM Academy di Bologna**, richiesti da TIM S.p.A. Allora collaboratore di uno studio di Mirandola, l’Arch. Matteo Casari ha sviluppato le **immagini fotorealistiche** degli spazi per presentare il progetto al committente."],
-    gallery: serie("progetti/tim-academy-bologna/render"),
-    servizi: ["rendering-architettonici-esterni-ed-interni"],
-  },
-  {
-    slug: "tim-academy-ancona",
-    name: "TIM Academy Ancona",
-    city: "Ancona",
-    province: "AN",
-    year: "2015",
-    categoria: "Studi e render",
-    tipologia: "Rendering di interni",
-    committente: "TIM S.p.A.",
-    cover: "progetti/tim-academy-ancona/render-03",
-    intro: "I rendering delle sale riunioni per la sede TIM Academy di Ancona.",
-    paras: ["**Rendering** delle sale riunioni da realizzare nella sede **TIM Academy di Ancona**, richiesti da TIM S.p.A. Allora collaboratore di uno studio di Mirandola, l’Arch. Matteo Casari ha sviluppato le **immagini fotorealistiche** degli spazi per presentare il progetto al committente."],
-    gallery: serie("progetti/tim-academy-ancona/render"),
-    servizi: ["rendering-architettonici-esterni-ed-interni"],
-  },
-  {
-    // Residenza in via Pilastrello. Testo e numeri dalle tavole 01-03 (novembre 2026); viste V1-V10 = tavola 03.
-    // Non pubblicate: due varianti quasi identiche della V10 e una vista del portico con il mare sullo sfondo.
-    slug: "villa-nonantola",
-    name: "Villa a Nonantola",
-    city: "Nonantola",
-    province: "MO",
-    year: "2026",
-    categoria: "Studi e render",
-    tipologia: "Villa unifamiliare con portici e piscina",
-    cover: "progetti/villa-nonantola/vista-01",
-    intro: "Una residenza a un piano con portici su tre lati, piscina e studio con terrazza, in via Pilastrello a Nonantola.",
-    paras: [
-      "**Edificio residenziale a un piano fuori terra** in via Pilastrello a Nonantola, con **portici su tre lati**, autorimessa, uno **studio con terrazza** al piano primo e due locali interrati. Nel lotto trovano posto la **piscina**, un parcheggio alberato, un edificio accessorio e un’area per l’impianto fotovoltaico a terra.",
-      "**250,8 mq** di ambienti chiusi al piano terra (esclusa l’autorimessa), **136,7 mq** di portici, uno studio di 19,6 mq con 7,4 mq di terrazza al piano primo e **49,2 mq** di locali interrati. Al piano terra due ambienti living con cucina e dispensa, tre camere, quattro bagni e lavanderia; la copertura è a padiglione, articolata sui diversi volumi.",
-      "Il progetto è presentato in **tre tavole** (inquadramento, piante, viste) con **dieci viste fotorealistiche**: sei esterne, dal fronte sul giardino con la piscina alla vista aerea, e quattro interne del soggiorno a doppia altezza con il camino, della zona pranzo e della cucina.",
-    ],
-    gallery: [],
-    gruppi: [
-      { titolo: "Le viste di progetto", testo: "Gli esterni V1-V6 e gli interni V7-V10 della tavola 03.", ids: serie("progetti/villa-nonantola/vista") },
-      { titolo: "Inquadramento e piante", testo: "La planimetria del lotto con i punti di ripresa (tavola 01) e le piante dei tre livelli e delle coperture (tavola 02).", ids: [...serie("progetti/villa-nonantola/tavola"), ...serie("progetti/villa-nonantola/pianta")] },
-      { titolo: "Altri render", testo: "Altre immagini di esterni e interni elaborate per la villa.", ids: [...serie("progetti/villa-nonantola/esterno"), ...serie("progetti/villa-nonantola/render")] },
-    ],
-    servizi: ["rendering-architettonici-esterni-ed-interni", "architettura-dinterni"],
-  },
-  {
-    slug: "villetta-unifamiliare-x-lam-mirandola",
-    name: "Villetta unifamiliare in X-LAM",
-    city: "Medolla",
-    province: "MO",
-    year: "2013–2014",
-    categoria: "Architettura e urbanistica",
-    tipologia: "Nuova costruzione in legno X-LAM, classe energetica A",
-    cover: "progetti/villetta-x-lam-mirandola/foto-02",
-    intro: "Una casa a un piano in via Romana a Medolla, in legno X-LAM e classe energetica A: struttura in pannelli a 5 strati, cappotto in lana di roccia e riscaldamento a pavimento.",
-    paras: [
-      "Villetta unifamiliare per un committente privato in **via Romana a Medolla** (progetto 2013, costruzione 2014): una casa a un solo piano con zona giorno e zona notte sullo stesso livello — soggiorno-pranzo con angolo cottura, camere, bagno e portico — in un volume unico con **tetto a falde** e prospetti intonacati in tinte chiare. Accessibilità secondo la L. 13/1989, con bagno predisposto per sedia a ruote.",
-      "Fondazione a **platea in cemento armato**; pareti portanti in **pannelli X-LAM a 5 strati** da 100 mm con cappotto esterno in lana di roccia, controparete interna isolata e doppia lastra in cartongesso; copertura in **legno lamellare** con perlinato, barriera al vapore, isolante e coppi “Portoghesi”. Serramenti in legno con vetrocamera basso emissivo, **riscaldamento a pavimento** e predisposizione al raffrescamento.",
-      "Lotto di **599 mq**, superficie utile dell’abitazione **72 mq** più un portico di 22,30 mq; **classe energetica A** da APE. Lo studio è progettista, direttore dei lavori e coordinatore per la sicurezza.",
-    ],
-    gallery: [...serie("progetti/villetta-x-lam-mirandola/foto"), ...serie("progetti/villetta-classe-a-medolla/render")],
-    servizi: ["progettazione-direzione-lavori-e-collaudo", "certificazione-energetica"],
-  },
-  {
-    slug: "villa-molza-bomporto",
-    name: "Restauro di Villa Molza",
-    city: "Gorghetto di Bomporto",
-    province: "MO",
-    year: "2006–2011",
-    categoria: "Restauro e opere pubbliche",
-    tipologia: "Restauro e ristrutturazione di villa cinquecentesca",
-    cover: "progetti/villa-molza/foto-01",
-    intro: "Una villa del Cinquecento, dimora dei Molza, restaurata per diventare sede di catering.",
-    paras: [
-      "Restauro e ristrutturazione di un **edificio cinquecentesco** destinato a servizio di catering. La villa fu dimora temporanea della **nobile famiglia Molza**, proprietaria terriera tra Bomporto e Modena; vi soggiornò per anni **Francesco Maria Molza**, scrittore e poeta accreditato presso la corte dei Papi.",
-      "Si trova nel Comune di Bomporto, in zona agricola vicino alla frazione di Solara, a poca distanza dalla Strada Provinciale Panaria Bassa e facilmente raggiungibile da Modena, Mantova, Bologna e Ferrara. L’edificio si sviluppa su tre piani: seminterrato, piano rialzato (piano nobile) e sottotetto.",
-      "Nel **PSC di Bomporto** la villa rientra tra i **principali complessi architettonici storici** del territorio rurale. Le foto del cantiere documentano le sale e le cantine con le **murature in mattoni a vista**, oggi illuminate dal basso per gli eventi, lo **scalone esterno** e le **vasche d’acqua** in laterizio, il muro di cinta e il **viale d’ingresso** con i pilastri rossi del cancello.",
-      "Nella villa è conservato un **plastico in legno dipinto** dell’edificio, che si smonta in più parti: lo studio lo ha fotografato pezzo per pezzo, dalla facciata con l’orologio al torrino d’altana, fino al salone interno con la balaustra circolare.",
-    ],
-    gallery: serie("progetti/villa-molza/foto"),
-    gruppi: [
-      { titolo: "La villa oggi", testo: "La dimora restaurata nelle immagini di villamolza.it: la facciata illuminata, il giardino con la fontana, il viale alberato e la sala con la piscina interrata.", ids: serie("progetti/villa-molza/oggi") },
-      { titolo: "Il progetto", testo: "La facciata cinquecentesca e i render del restauro.", ids: serie("progetti/villa-molza/foto") },
-      { titolo: "Esterni, scalone e vasche", testo: "Il prospetto rosso, lo scalone in mattoni, le vasche, il muro di cinta, i cippi e i frammenti di colonne in pietra del giardino.", ids: serie("progetti/villa-molza/esterni") },
-      { titolo: "Interni e cantine", testo: "Le sale e le cantine in mattoni a vista restaurate per il catering, i bagni in vetro e le demolizioni prima dei lavori.", ids: serie("progetti/villa-molza/interni") },
-      { titolo: "Il viale d’ingresso", testo: "Il viale con il filare di pioppi e i pilastri rossi del cancello, durante i lavori.", ids: serie("progetti/villa-molza/viale") },
-      { titolo: "Il plastico in legno", testo: "Il modello in legno dipinto della villa, fotografato smontato e ricomposto.", ids: serie("progetti/villa-molza/plastico") },
-    ],
-    servizi: ["progettazione-direzione-lavori-e-collaudo"],
-    home: true,
-  },
-  {
-    slug: "centro-servizi-san-felice-sul-panaro",
-    name: "Piano particolareggiato per un centro servizi",
-    city: "San Felice sul Panaro",
-    province: "MO",
-    year: "2007",
-    categoria: "Architettura e urbanistica",
-    tipologia: "Piano particolareggiato",
-    cover: "progetti/centro-servizi-san-felice/render",
-    intro: "Un piano particolareggiato per un centro servizi in via Perossaro: un edificio a corte e un residence accessibile anche a ospiti non vedenti. Progetto non realizzato.",
-    paras: [
-      "**Piano particolareggiato** di iniziativa privata per un’area di circa **13.600 mq** in via Perossaro a San Felice sul Panaro (**6.800 mq** di superficie utile ammessa dal PRG): un centro servizi per tecnici e funzionari d’azienda in trasferta, con uffici, servizi commerciali e una struttura ricettiva di pregio utilizzabile in piena autonomia anche da **persone non vedenti**.",
-      "Due corpi collegati da un passaggio coperto: a sud, arretrato di 40 m dalla strada, un blocco a **“U” con cortile e portico**, a un piano; a nord un **residence su quattro piani** con bilocali, la cui ala ovest è interamente attrezzata con percorsi, corrimano e segnaletica tattili. Tecnologia costruttiva moderna con principi di bioarchitettura; realizzazione possibile per stralci.",
-      "**Progetto non realizzato** (2007); è lo stesso intervento della scheda sull’albergo-residence per non vedenti.",
-    ],
-    gallery: ["progetti/centro-servizi-san-felice/render"],
-    servizi: ["progettazione-direzione-lavori-e-collaudo"],
-  },
-  {
-    slug: "piano-particolareggiato-canaletto-finale-emilia",
-    name: "Piano particolareggiato “Canaletto”",
-    city: "Canaletto di Finale Emilia",
-    province: "MO",
-    year: "2008",
-    categoria: "Architettura e urbanistica",
-    tipologia: "Piano particolareggiato",
-    cover: "progetti/piano-canaletto/render",
-    intro: "Un piano particolareggiato per un comparto residenziale a bassa densità lungo la via per Modena. Realizzato solo in parte.",
-    paras: [
-      "**Piano particolareggiato** di iniziativa privata (n. 19) per un nuovo comparto residenziale a **bassa densità** a Canaletto di Finale Emilia, lungo la via per Modena, su un terreno di circa **7.400 mq**: lotti residenziali serviti da una nuova strada interna con parcheggi e verde pubblico, nel rispetto della tipologia estensiva della pianura modenese.",
-      "Lo studio ha curato il **progetto delle opere di urbanizzazione** (strade, parcheggi a fondo permeabile, verde, illuminazione, fognature separate, reti dei servizi con predisposizione per la fibra) e lo schema di **convenzione** con il Comune, con cessioni di circa 3.400 mq, oltre alla direzione dei lavori delle urbanizzazioni.",
-      "Realizzate **solo le opere di urbanizzazione del primo stralcio**, verso la frazione di Canaletto.",
-    ],
-    gallery: ["progetti/piano-canaletto/render"],
-    servizi: ["progettazione-direzione-lavori-e-collaudo"],
-  },
-  {
-    slug: "palazzina-11-alloggi-via-tassi-san-felice",
-    name: "Studio di lottizzazione La Venezia",
-    city: "San Felice sul Panaro",
-    province: "MO",
-    year: "2006",
-    categoria: "Architettura e urbanistica",
-    tipologia: "Nuova costruzione residenziale",
-    cover: "progetti/palazzina-via-tassi/render-04",
-    intro: "Due corpi uniti da una torre scala in facciavista, con ampi balconi e terrazzi per tutti gli appartamenti. Progetto non realizzato.",
-    paras: [
-      "Un complesso abitativo ideato per un **lotto a L** nella lottizzazione “Via Tassi” (lotto n. 19) a San Felice sul Panaro: edificio esclusivamente residenziale su **3 piani fuori terra e un sottotetto**, sviluppato dallo studio come collaboratore di uno studio di San Felice sul Panaro.",
-      "Tutti gli appartamenti hanno **affacci verso l’esterno**, con ampi balconi e terrazzi che formano un volume articolato, movimentato dall’alternanza di pieni e vuoti. Due corpi di fabbrica sono uniti dal **vano scale centrale a torre in facciavista**.",
-      "**11 appartamenti** con 2 camere da letto, da 70 a 80 mq commerciali; al piano terra i garage, nel sottotetto le cantine e i locali tecnici. **Progetto non realizzato**.",
-    ],
-    gallery: serie("progetti/palazzina-via-tassi/render"),
-    servizi: ["progettazione-direzione-lavori-e-collaudo", "rendering-architettonici-esterni-ed-interni"],
-  },
-  {
-    slug: "palazzina-14-alloggi-concordia",
-    name: "Palazzina di 14 alloggi",
-    city: "Concordia sulla Secchia",
-    province: "MO",
-    year: "2008",
-    categoria: "Architettura e urbanistica",
-    tipologia: "Nuova costruzione residenziale",
-    cover: "progetti/palazzina-concordia/render",
-    intro: "Una palazzina residenziale di 14 alloggi a Concordia sulla Secchia, in classe energetica B.",
-    paras: [
-      "Progetto architettonico di una **palazzina residenziale di 14 alloggi** a Concordia sulla Secchia: alloggi di taglio diverso su **tre piani fuori terra** più una parte mansardata, con autorimesse e spazi comuni, in stile tradizionale e inseriti nel verde.",
-      "Struttura in cemento armato e tamponamenti in laterizio, **classe energetica B** (classificazione regionale 2008). Lo studio ha curato il progetto architettonico; la direzione lavori è di altri.",
-    ],
-    gallery: ["progetti/palazzina-concordia/render"],
-    servizi: ["progettazione-direzione-lavori-e-collaudo"],
-  },
-  {
-    // Render forniti dallo studio (novembre 2026): eseguiti per il progetto dell'Arch. Alessandra Firrito.
-    slug: "palazzina-14-alloggi-via-isonzo-san-felice",
-    name: "Palazzina di 14 alloggi in via Isonzo",
-    city: "San Felice sul Panaro",
-    province: "MO",
-    year: "—",
-    categoria: "Studi e render",
-    tipologia: "Rendering per progetto residenziale (non realizzato)",
-    cover: "progetti/palazzina-via-isonzo/render-01",
-    intro: "I render di una palazzina residenziale di 14 alloggi in via Isonzo. Progetto non realizzato.",
-    paras: [
-      "**Rendering** per il progetto di una **palazzina di 14 alloggi** in via Isonzo a San Felice sul Panaro, dell’Arch. Alessandra Firrito.",
-      "Lo studio ha curato le **immagini fotorealistiche** dell’edificio — volumi in laterizio a vista e intonaco, con una porzione in rosso e la torre scala vetrata ad archi — nel suo contesto di giardino e parcheggi. **Progetto non realizzato**.",
-    ],
-    gallery: serie("progetti/palazzina-via-isonzo/render"),
-    servizi: ["rendering-architettonici-esterni-ed-interni"],
-  },
-  {
-    slug: "chiosco-dolce-vita-san-felice-sul-panaro",
-    name: "Chiosco Dolce Vita",
-    city: "San Felice sul Panaro",
-    province: "MO",
-    year: "2011–2012",
-    categoria: "Architettura e urbanistica",
-    tipologia: "Chiusura e completamento di un chiosco esistente",
-    cover: "progetti/chiosco-dolce-vita/render",
-    intro: "La chiusura e il completamento di un chiosco prefabbricato in piazza Ettore Piva, per renderlo utilizzabile tutto l’anno.",
-    paras: ["**Chiusura e completamento** di un chiosco prefabbricato esistente in **piazza Ettore Piva** a San Felice sul Panaro, su area comunale, per renderlo utilizzabile tutto l’anno (SCIA, 2011): chiusura perimetrale con serramenti in alluminio (porte, finestre e uscite di sicurezza), nuova pavimentazione in ceramica e impianto di riscaldamento a ventilconvettori, su un chiosco di **80 mq**. Lo studio è progettista, direttore dei lavori e coordinatore per la sicurezza; lavori terminati nel 2012."],
-    gallery: ["progetti/chiosco-dolce-vita/render"],
-    servizi: ["progettazione-direzione-lavori-e-collaudo"],
-  },
-  {
-    slug: "concorso-piazza-brunelleschi-firenze",
-    name: "Concorso per piazza Brunelleschi",
-    city: "Firenze",
-    province: "FI",
-    year: "2004–2005",
-    categoria: "Concorsi",
-    tipologia: "Concorso d’idee",
-    cover: "progetti/concorso-piazza-brunelleschi/vista-01",
-    intro: "“Le Pietre della civiltà”: una nuova Biblioteca Umanistica, un parcheggio interrato e la pedonalizzazione della piazza, nel rispetto della Rotonda del Brunelleschi.",
-    paras: [
-      "Concorso di idee bandito nel dicembre 2004 da Università e Comune di Firenze per riorganizzare **piazza Brunelleschi**: un **parcheggio interrato**, la pedonalizzazione e una nuova **Biblioteca Umanistica** (oltre 1,5 milioni di volumi) nell’ex monastero di Santa Maria degli Angeli, nel rispetto della **Rotonda del Brunelleschi** e dei vincoli storici.",
-      "La proposta **“Le Pietre della civiltà”** affida a un nuovo edificio **“Ponte”** il ruolo di porta monumentale della biblioteca e di collegamento con il parcheggio; pochi volumi a livello della piazza per non disturbare la Rotonda, due torri librarie come nuovo modello di archiviazione, il restauro conservativo del monastero e una piazza pedonale in **pietra serena**. Facciata tripartita in pietra serena, arenaria e marmo di Carrara.",
-      "Parcheggio interrato di **8.997 mq** su tre livelli (300 posti) e un edificio Ponte di 3.590 mq; stima dei costi di circa **40 milioni di euro**. **33° classificato su 123 progetti** presentati; progetto sviluppato in gruppo con l’Arch. Davide Calanca.",
-    ],
-    gallery: [...serie("progetti/concorso-piazza-brunelleschi/vista"), ...serie("progetti/concorso-piazza-brunelleschi/tavola")],
-    servizi: ["rendering-architettonici-esterni-ed-interni"],
-  },
-  {
-    slug: "concorso-municipio-calderara-di-reno",
-    name: "Concorso per il municipio di Calderara di Reno",
-    city: "Calderara di Reno",
-    province: "BO",
-    year: "2007",
-    categoria: "Concorsi",
-    tipologia: "Concorso d’idee per l’ampliamento della sede municipale",
-    cover: "progetti/concorso-calderara/render-01",
-    intro: "Un ampliamento in vetro e muratura che dichiara la propria epoca accanto alla palazzina storica, realizzabile per stralci.",
-    paras: [
-      "Concorso di idee del Comune di Calderara di Reno (2007) per l’**ampliamento e la ristrutturazione della sede municipale**, da realizzare per **stralci funzionali** autonomi entro un limite di spesa, con Polizia Municipale e Ufficio tecnico nella nuova parte e obiettivi di economia, risparmio energetico, protezione acustica e piena accessibilità.",
-      "Un corpo moderno accostato alla palazzina principale, con **alternanza di muratura e vetro** per distinguere l’epoca dell’intervento; uffici a spazi delimitati (circa 7 mq per postazione), archivi su ogni piano e scala esterna di sicurezza. Pannelli di facciata prefabbricati antisismici coibentati, serramenti in alluminio con brise-soleil, **fotovoltaico e solare termico**, riscaldamento a pavimento.",
-      "Spesa prevista per l’ampliamento di **999.600 €** in quattro stralci; **7° classificato**. Partecipazione individuale.",
-    ],
-    gallery: serie("progetti/concorso-calderara/render"),
-    servizi: ["rendering-architettonici-esterni-ed-interni"],
-  },
-  {
-    slug: "concorso-villa-della-regina-torino",
-    name: "Concorso per Villa della Regina",
-    city: "Torino",
-    province: "TO",
-    year: "2009–2011",
-    categoria: "Concorsi",
-    tipologia: "Concorso per la nuova manica accoglienza",
-    cover: "progetti/concorso-villa-della-regina/vista-01",
-    intro: "“Torino Green Terrace 297”: una nuova manica con tetto-giardino belvedere nel compendio seicentesco di Villa della Regina.",
-    paras: [
-      "Concorso internazionale di idee del Ministero per i Beni e le Attività Culturali per una **nuova manica** nel compendio storico seicentesco di **Villa della Regina**, ai piedi della collina torinese: servizi di accoglienza ai visitatori, un Centro di Documentazione e i locali di custodia, inseriti in modo armonico nel complesso tutelato.",
-      "La proposta **“Torino Green Terrace 297”** nasce sul sito dell’antica citroniera: il fronte soleggiato si apre sul parterre all’italiana, la copertura diventa una **terrazza verde** a quota 297 m s.l.m., belvedere su Torino, e al posto della citroniera un **giardino verticale** reinterpreta il giardino formale. Percorsi in rampa accessibili a tutti; materiali Cor-ten, travertino e gres e comportamento bioclimatico passivo dell’edificio.",
-      "Progetto sviluppato in gruppo con l’Arch. Davide Calanca; concorso bandito nel 2009, esito 2011. Le immagini qui sotto vengono dalle **tre tavole A3** del concorso; la foto aerea, i ritratti storici e le fotografie di riferimento delle tavole, immagini di terzi, non sono riprodotti.",
-    ],
-    // Tavole del concorso (TAV 01-03): render e disegni ritagliati, escluse foto aerea e ritratti storici (immagini di terzi).
-    gallery: [],
-    gruppi: [
-      { titolo: "Il progetto nel compendio", testo: "Fotoinserimenti e viste esterne: la terrazza verde a quota 297, il giardino verticale, il nuovo edificio visto dalla villa, l’accesso e gli studi di illuminazione notturna.", ids: serie("progetti/concorso-villa-della-regina/vista") },
-      { titolo: "Gli interni", testo: "Reception, front office, bookshop, corridoio espositivo, bar-ristorante e giardino interno.", ids: [...serie("progetti/concorso-villa-della-regina/interno"), ...serie("progetti/concorso-villa-della-regina/render")] },
-      { titolo: "Piante, prospetti, sezioni e particolari", testo: "Piante del piano terra e della terrazza, prospetti, sezioni, schemi funzionali e bioclimatici e particolari costruttivi dalle tavole 2 e 3.", ids: serie("progetti/concorso-villa-della-regina/disegno") },
-    ],
-    servizi: ["rendering-architettonici-esterni-ed-interni"],
-  },
-];
+// Testo del progetto (Markdown semplice del pannello) -> blocchi: paragrafi, titoletti (### ...) ed elenchi puntati.
+export function blocchi(md: string): Blocco[] {
+  const out: Blocco[] = [];
+  let para: string[] = [];
+  let lista: { tipo: "lista"; titolo?: string; voci: string[] } | null = null;
+  let titolo: string | undefined;
+  const chiudiPara = () => {
+    if (para.length) out.push({ tipo: "p", testo: para.join(" ") });
+    para = [];
+  };
+  const chiudiTitolo = () => {
+    if (titolo) out.push({ tipo: "titolo", testo: titolo });
+    titolo = undefined;
+  };
+  for (const riga of md.replace(/\r\n?/g, "\n").split("\n")) {
+    const r = riga.trim();
+    const voce = r.match(/^(?:[-*+]|\d+[.)])\s+(.*)$/);
+    const tit = r.match(/^#{1,6}\s+(.*)$/);
+    if (!r) { chiudiPara(); continue; }
+    if (tit) { chiudiPara(); lista = null; chiudiTitolo(); titolo = tit[1].trim(); continue; }
+    if (voce) {
+      chiudiPara();
+      if (!lista) { lista = { tipo: "lista", ...(titolo ? { titolo } : {}), voci: [] }; titolo = undefined; out.push(lista); }
+      lista.voci.push(voce[1].trim());
+      continue;
+    }
+    if (lista && /^\s{2,}/.test(riga) && lista.voci.length) { lista.voci[lista.voci.length - 1] += " " + r; continue; }
+    lista = null;
+    chiudiTitolo();
+    para.push(r);
+  }
+  chiudiPara();
+  chiudiTitolo();
+  return out;
+}
 
-// Iniziative senza immagini sul sito originale: restano come testo nella pagina Progetti
-export const iniziative = [
-  {
-    title: "Costruire Benessere: la scommessa del cubo di ghiaccio",
-    place: "San Felice sul Panaro (MO)",
-    year: "2009",
-    text: "Un cubo di ghiaccio di 878 kg protetto per 14 giorni da una casetta costruita con i parametri CasaClima Oro: il 28 giugno 2009, in piazza della Rocca, ne restavano 758 kg, l’86% del peso iniziale, mentre quello lasciato all’aperto si era sciolto in tre giorni. L’esperimento dell’Associazione Costruire Benessere, con il patrocinio dell’Agenzia CasaClima di Bolzano, ha dimostrato quanto un buon isolamento faccia risparmiare energia, fino al 70–80%.",
-  },
-  {
-    title: "Manifestazioni di pubblico spettacolo fino a 200 persone",
-    place: "Provincia di Modena",
-    year: "",
-    text: "Relazioni tecniche e piani di sicurezza per manifestazioni all’aperto con aree di pubblico spettacolo fino a 200 persone.",
-  },
-];
+const voci = (await getCollection("progetti", (e) => !e.data.bozza)).sort((a, b) => a.data.ordine - b.data.ordine || a.data.titolo.localeCompare(b.data.titolo, "it"));
 
-// con le gallerie divise per sezioni, la galleria completa (conteggi, schema, sitemap immagini) è la loro somma
-for (const p of progetti) if (p.gruppi) p.gallery = p.gruppi.flatMap((g) => g.ids);
+export const progetti: Progetto[] = voci.map((e) => {
+  const d = e.data;
+  const testo = blocchi(e.body ?? "");
+  const gruppi = d.sezioni.length ? d.sezioni.map((s) => ({ titolo: s.titolo, testo: s.testo, ids: s.foto.map(idImmagine) })) : undefined;
+  return {
+    slug: e.id,
+    name: d.titolo,
+    city: d.luogo,
+    province: d.provincia,
+    year: d.anno || "—",
+    categoria: d.categoria,
+    tipologia: d.tipologia,
+    ...(d.committente ? { committente: d.committente } : {}),
+    cover: idImmagine(d.copertina),
+    intro: d.intro,
+    blocchi: testo,
+    paras: testo.flatMap((b) => (b.tipo === "p" ? [b.testo] : [])),
+    ...(testo.some((b) => b.tipo === "lista") ? { list: testo.flatMap((b) => (b.tipo === "lista" ? [{ ...(b.titolo ? { title: b.titolo } : {}), items: b.voci }] : [])) } : {}),
+    // con le gallerie divise per sezioni, la galleria completa (conteggi, schema, sitemap immagini) è la loro somma
+    gallery: gruppi ? gruppi.flatMap((g) => g.ids) : d.galleria.map(idImmagine),
+    ...(gruppi ? { gruppi } : {}),
+    ...(d.documento ? { documento: { href: d.documento.file, titolo: d.documento.titolo, info: d.documento.info } } : {}),
+    ...(d.video ? { video: { id: idYoutube(d.video.youtube), thumb: idImmagine(d.video.anteprima), title: d.video.titolo } } : {}),
+    servizi: d.servizi,
+    home: d.inEvidenza,
+  };
+});
+
+// Iniziative senza immagini: restano come testo nella pagina Progetti (src/data/contenuti/iniziative.json, dal pannello)
+export const iniziative: { title: string; place: string; year: string; text: string }[] = iniziativeJson.iniziative ?? [];
 
 export const progetto = (slug: string) => progetti.find((p) => p.slug === slug);

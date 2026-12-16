@@ -1,4 +1,6 @@
 ---
+import pagine from "../data/contenuti/pagine.json";
+import { articoli } from "../lib/blog";
 import Base from "../layouts/Base.astro";
 import Blocks from "../components/Blocks.astro";
 import Img from "../components/Img.astro";
@@ -12,13 +14,13 @@ const sistemi = [
   { id: "lsf", name: "Light Steel Frame", claim: "Meno peso, più precisione: la struttura che sostituisce muratura e cemento armato.", img: "sistemi/lsf-01", pdf: "https://matteocasariarchitetto.weebly.com/uploads/1/0/1/5/10152267/brochure_light_steel_frame_anonima.pdf", blocks: lsf },
   { id: "isotex", name: "Isotex", claim: "Dalla posa a secco al getto armato: una parete monolitica in un solo sistema.", img: "sistemi/isotex-01", pdf: "", blocks: isotex },
 ];
-const blogSistemi = (await getCollection("blog")).filter((x) => x.data.correlati?.some((c) => c.href.split("#")[0] === "/sistemi-costruttivi/")).sort((a, b) => +b.data.date - +a.data.date).slice(0, 3);
+const blogSistemi = (await articoli()).filter((x) => x.data.correlati?.some((c) => c.href.split("#")[0] === "/sistemi-costruttivi/")).sort((a, b) => +b.data.date - +a.data.date).slice(0, 3);
 
 ---
 
 <Base footerCta={false}
-  title="Light Steel Frame e Isotex a Mirandola | Arch. Matteo Casari"
-  description="Progettare in Light Steel Frame (LSF) e con i blocchi cassero Isotex in legno cemento: definizione, prestazioni, fasi di cantiere e confronto con muratura e cemento armato. Studio Arch. Matteo Casari, Mirandola."
+  title={pagine.sistemi.seo.titolo}
+  description={pagine.sistemi.seo.descrizione}
   image="sistemi/lsf-01"
   overlay
   crumbs={crumbs}

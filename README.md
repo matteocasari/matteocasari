@@ -15,12 +15,25 @@ npm run fetch-media  # rigenera le immagini WebP e le anteprime social
 
 ## Struttura
 
-- `src/data/` – contenuti: studio, qualifiche e metodo (`site.ts`), servizi, progetti, sistemi costruttivi, FAQ
+- `src/content/progetti/` – un file Markdown per progetto (dati in testa, testo nel corpo)
 - `src/content/blog/` – articoli del blog (Markdown)
+- `src/data/contenuti/` – tutti gli altri contenuti in JSON: servizi, guide, FAQ, sistemi costruttivi, intervista,
+  studio (contatti, bio, qualifiche, metodo, collaborazioni), iniziative, testi e SEO delle pagine (`pagine.json`)
+- `src/data/*.ts` – leggono i file sopra e li passano alle pagine con la stessa forma di prima (lo stile resta nel codice)
 - `src/pages/` – pagine; i servizi mantengono gli URL del vecchio sito (senza `.html`), ogni progetto ha la sua pagina in `/progetti/`
-- `public/media/` – 503 immagini WebP generate dagli originali di matteocasariarchitetto.weebly.com
+- `public/media/` – immagini WebP/AVIF in più larghezze, elencate in `src/data/media.json`
 - `public/_redirects` – redirect dai vecchi URL `.html` di Weebly
 - `llms.txt`, `llms-full.txt`, `sitemap-images.xml`, `robots.txt` – SEO e GEO
+
+## Pannello di controllo
+
+Sveltia CMS su `/admin/` (`public/admin/config.yml`, guida per il cliente in `public/admin/guida.html`).
+Accesso con GitHub tramite il provider OAuth di Netlify (OAuth App GitHub con callback `https://api.netlify.com/auth/done`).
+Se il repository cambia proprietario, aggiornare `backend.repo` in `config.yml`.
+
+Le foto caricate dal pannello finiscono in `public/media/originali/`; prima di ogni build `scripts/media-caricate.mjs`
+ne genera le larghezze in `public/media/caricate/` e `src/data/media-caricate.json` (entrambi ignorati da git).
+Nei file di contenuto le immagini sono percorsi `/media/...`: `idImmagine()` in `src/lib/media.ts` li risolve.
 
 ## Palette
 

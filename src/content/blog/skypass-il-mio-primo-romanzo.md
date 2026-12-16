@@ -3,7 +3,7 @@ title: "Skypass, il mio primo romanzo"
 description: "Val Gardena, 1994: Matteo, diciassettenne introverso, incontra Marta. La trama di Skypass, il romanzo d'esordio dell'architetto Matteo Casari."
 date: 2025-11-08
 updated: 2025-11-08
-cover: blog/skypass
+cover: /media/blog/skypass-494.webp
 category: Skypass
 ---
 

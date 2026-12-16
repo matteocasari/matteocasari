@@ -1,0 +1,282 @@
+{
+  "generali": [
+    {
+      "q": "Di cosa si occupa lo studio di architettura Matteo Casari?",
+      "a": "Lo studio di Mirandola opera in progettazione urbanistica e architettonica, architettura del paesaggio e garden design, architettura d’interni, rendering, acustica ambientale ed edilizia, direzione lavori e coordinamento della sicurezza nei cantieri, certificazione energetica, Sisma Bonus, valutazioni immobiliari e piani di sicurezza per manifestazioni di pubblico spettacolo."
+    },
+    {
+      "q": "Dove si trova lo studio?",
+      "a": "In Via La Marchesa 25, 41037 Mirandola (MO). Lo studio è nato nel 2008 a San Felice sul Panaro, dal 2015 ha sede a Mirandola e lavora in tutta la bassa modenese e in provincia di Modena; tra gli incarichi ci sono anche progetti a Bologna, Firenze, Torino, Ancona e Napoli."
+    },
+    {
+      "q": "Quali sono le qualifiche dell’Arch. Matteo Casari?",
+      "a": "Architetto laureato a Firenze nel 2004 e iscritto all’Ordine di Modena, di cui è consigliere dal 2025; tecnico competente in acustica ambientale, coordinatore della sicurezza in progettazione ed esecuzione, garden designer, certificatore energetico e CTU presso il Tribunale di Modena."
+    },
+    {
+      "q": "Lo studio segue anche la ricostruzione post-sisma e il Sisma Bonus?",
+      "a": "Sì. Dal 2016 Matteo Casari è direttore di cantiere per un’impresa della bassa modenese nei cantieri post-terremoto Emilia 2012, e lo studio segue le pratiche per il Sisma Bonus: fattibilità, progetto degli interventi, asseverazioni e gestione burocratica."
+    },
+    {
+      "q": "Come si richiede un preventivo?",
+      "a": "Compilando il modulo nella pagina Contatti, telefonando al +39 328 022 5705 o scrivendo a matteocasariarchitetto@gmail.com: lo studio ricontatta al più presto per capire insieme il progetto."
+    }
+  ],
+  "aree": [
+    {
+      "area": "Lo studio e i costi",
+      "pagina": "/chi-sono/",
+      "items": [
+        {
+          "q": "Quanto costa un architetto a Mirandola?",
+          "a": "Non esiste un tariffario fisso: dal 2012 le tariffe minime sono state abolite e il compenso dipende dal tipo di intervento, dalla complessità e dai servizi richiesti (progetto, pratiche, direzione lavori, sicurezza, APE). Per legge il professionista deve consegnare un preventivo scritto prima di iniziare, ed è quello che faccio sempre dopo un primo sopralluogo. Così il cliente sa da subito cosa è compreso e quanto spenderà, senza sorprese."
+        },
+        {
+          "q": "Per ristrutturare casa è meglio un architetto o un geometra?",
+          "a": "Dipende dall'intervento. Per pratiche semplici anche un geometra è una scelta valida; un architetto però ha competenze più ampie, che diventano importanti quando la ristrutturazione tocca la distribuzione degli spazi, le strutture, edifici storici o vincolati, il risparmio energetico e l'acustica. Il mio lavoro è tenere insieme il progetto, le pratiche, il cantiere e i bonus fiscali, con un unico referente dall'idea alla fine lavori."
+        },
+        {
+          "q": "Lo studio Matteo Casari di Mirandola è lo stesso di \"Matteo Casari Architetti\" di Bergamo?",
+          "a": "No, è solo un caso di omonimia. Il mio studio è a Mirandola, in provincia di Modena, e non ha alcun legame con lo studio \"Matteo Casari Architetti\" di Bergamo. Sono iscritto all'Ordine degli Architetti della Provincia di Modena dal 2004."
+        },
+        {
+          "q": "In quali comuni lavora lo studio?",
+          "a": "Lavoro soprattutto nella Bassa modenese: Mirandola, San Felice sul Panaro, Medolla, Cavezzo, San Possidonio, Concordia sulla Secchia, Finale Emilia, Camposanto e i comuni vicini, fino a Modena e Bologna. Per alcuni servizi, come i piani di sicurezza per eventi, le valutazioni acustiche e le perizie, seguo anche incarichi fuori regione."
+        },
+        {
+          "q": "Come si svolge il primo incontro con lo studio?",
+          "a": "Di solito si parte con una telefonata o una mail in cui mi racconti cosa hai in mente. Poi ci vediamo in studio o direttamente sull'immobile: ascolto le esigenze, guardo lo stato dei luoghi e, se li hai, i documenti (atto di provenienza, planimetrie catastali, vecchie pratiche edilizie). Dopo il sopralluogo ti invio un preventivo scritto con le attività, i tempi indicativi e i costi."
+        }
+      ]
+    },
+    {
+      "area": "Pratiche edilizie e sanatorie",
+      "pagina": "/progettazione-direzione-lavori-e-collaudo/",
+      "items": [
+        {
+          "q": "Che differenza c'è tra CILA, SCIA e permesso di costruire?",
+          "a": "Sono i tre titoli edilizi principali, scelti in base al peso dell'intervento. La CILA serve per i lavori di manutenzione straordinaria che non toccano le strutture (ad esempio spostare tramezzi o rifare gli impianti); la SCIA per interventi più importanti, come quelli strutturali o le ristrutturazioni; il permesso di costruire per le nuove costruzioni, gli ampliamenti e le ristrutturazioni più pesanti. In Emilia-Romagna la disciplina è la legge regionale 15/2013, e la scelta del titolo giusto è il primo passo per evitare problemi in futuro."
+        },
+        {
+          "q": "Quanto tempo serve per una pratica edilizia?",
+          "a": "Con CILA e SCIA i lavori possono di norma iniziare da subito dopo la presentazione, se la pratica è completa; il permesso di costruire richiede invece un'istruttoria del Comune che in genere dura almeno due o tre mesi. A questi tempi va aggiunto quello per preparare il progetto, i rilievi e gli eventuali pareri (strutturali, paesaggistici, ASL), che dipende molto dall'intervento. Nel preventivo indico sempre una tempistica realistica."
+        },
+        {
+          "q": "La mia casa non corrisponde al progetto approvato: si può sanare?",
+          "a": "Nella maggior parte dei casi sì. Prima verifico le pratiche depositate in Comune e lo stato reale dell'immobile, poi valuto se le differenze rientrano nelle tolleranze ammesse (ampliate dal Decreto Salva Casa del 2024) o se serve una sanatoria con accertamento di conformità. Quando un abuso non è sanabile, va rimosso o ricondotto a quanto autorizzato: per questo conviene affrontarlo prima di vendere o di avviare nuovi lavori."
+        },
+        {
+          "q": "Si può vendere una casa con difformità edilizie?",
+          "a": "Le piccole difformità di solito non bloccano la vendita, ma possono creare problemi seri con il notaio, la banca dell'acquirente o in futuro, quando il nuovo proprietario vorrà fare dei lavori o accedere ai bonus. Gli abusi gravi, come opere costruite senza titolo, possono invece rendere l'immobile non commerciabile. Il consiglio è far verificare la conformità urbanistica e catastale prima di mettere in vendita la casa, così da sistemare in anticipo quello che serve."
+        },
+        {
+          "q": "Come si ottiene l'agibilità in Emilia-Romagna?",
+          "a": "In Emilia-Romagna l'agibilità si attesta con la SCEA, la Segnalazione certificata di conformità edilizia e di agibilità prevista dalla legge regionale 15/2013. La presenta il tecnico entro 15 giorni dalla comunicazione di fine lavori, allegando le certificazioni degli impianti, il collaudo strutturale quando serve, l'aggiornamento catastale e gli altri documenti richiesti. Serve per le nuove costruzioni e per gli interventi che incidono su sicurezza, igiene, risparmio energetico o accessibilità."
+        }
+      ]
+    },
+    {
+      "area": "Sisma Bonus e bonus edilizi",
+      "pagina": "/bonus-edilizi/",
+      "items": [
+        {
+          "q": "Quanto si detrae nel 2026 per ristrutturare casa?",
+          "a": "Nel 2026 il bonus ristrutturazioni è al 50% per l'abitazione principale e al 36% per gli altri immobili, su una spesa massima di 96.000 euro per unità immobiliare, da recuperare in 10 anni. Le stesse aliquote valgono per l'Ecobonus e il Sismabonus, ed è confermato anche il bonus mobili. Per sapere cosa spetta nel tuo caso bisogna guardare tipo di lavori, immobile e situazione fiscale, anche con il commercialista."
+        },
+        {
+          "q": "Il Sisma Bonus esiste ancora nel 2026?",
+          "a": "Sì, il Sismabonus è stato confermato anche per il 2026, con aliquota al 50% per l'abitazione principale e al 36% per gli altri immobili, nel limite di 96.000 euro. Riguarda gli interventi di miglioramento antisismico negli edifici in zona sismica 1, 2 e 3, come tutta la Bassa modenese. Esiste anche il Sismabonus acquisti, per chi compra una casa in un edificio demolito e ricostruito da un'impresa."
+        },
+        {
+          "q": "Si può ancora avere lo sconto in fattura o cedere il credito?",
+          "a": "Di regola no. Dal febbraio 2023 sconto in fattura e cessione del credito sono stati bloccati per i nuovi interventi e oggi restano solo poche eccezioni legate a situazioni già avviate o a casi specifici. Per chi fa i lavori adesso il beneficio è quasi sempre la detrazione in dichiarazione dei redditi, quindi bisogna avere abbastanza imposte (\"capienza fiscale\") per recuperarla."
+        },
+        {
+          "q": "Cosa cambia per chi fa i lavori nel 2027?",
+          "a": "Con le regole attuali, dal 2027 le detrazioni scenderebbero al 36% per l'abitazione principale e al 30% per gli altri immobili. Il Governo ha però annunciato nella Legge di Bilancio 2027 la proroga delle aliquote del 50% e del 36% anche per il prossimo anno: finché la legge non sarà approvata, a fine anno, conviene considerarla solo una possibilità. Se stai pianificando dei lavori, ne parliamo per capire se convenga partire entro il 2026."
+        },
+        {
+          "q": "Cosa fa il tecnico per ottenere le detrazioni?",
+          "a": "Il tecnico è una figura chiave: prepara il titolo edilizio, segue la direzione lavori e redige le asseverazioni previste. Per il Sismabonus attesta l'intervento antisismico, per l'Ecobonus redige gli APE prima e dopo i lavori e invia la comunicazione all'ENEA entro 90 giorni dalla fine lavori. Inoltre verifica che le spese siano congrue e che la documentazione sia completa, per evitare che la detrazione venga contestata."
+        },
+        {
+          "q": "Lo studio segue ancora la ricostruzione post-sisma 2012?",
+          "a": "Sì, dal 2016 seguo come direttore dei lavori cantieri di ricostruzione legati al terremoto dell'Emilia del 2012 nella Bassa modenese. Conosco bene le procedure e i problemi tipici di questi interventi: se hai una pratica ancora aperta o un immobile da recuperare, possiamo valutarla insieme."
+        }
+      ]
+    },
+    {
+      "area": "APE e certificazione energetica",
+      "pagina": "/certificazione-energetica/",
+      "items": [
+        {
+          "q": "Quando è obbligatorio l'APE?",
+          "a": "L'APE è obbligatorio quando si vende o si affitta un immobile, per le nuove costruzioni e dopo le ristrutturazioni importanti. La classe energetica va inoltre indicata negli annunci immobiliari, quindi conviene farlo prima di mettere la casa sul mercato. Serve anche per accedere ad alcune detrazioni, come l'Ecobonus."
+        },
+        {
+          "q": "Quanto dura l'APE?",
+          "a": "L'APE vale 10 anni, ma solo se nel frattempo vengono fatti regolarmente i controlli di efficienza energetica sugli impianti di riscaldamento e raffrescamento. Se questi controlli mancano, o se si fanno lavori che cambiano la prestazione energetica dell'edificio (cappotto, nuovi serramenti, nuova caldaia), l'attestato va aggiornato."
+        },
+        {
+          "q": "Chi può redigere l'APE in Emilia-Romagna?",
+          "a": "In Emilia-Romagna l'APE può essere redatto solo da un certificatore energetico accreditato presso la Regione e iscritto nell'apposito elenco regionale, che deve essere indipendente rispetto all'immobile e a chi lo ha progettato o costruito. Gli attestati vengono poi registrati nel sistema regionale. Io sono certificatore energetico e mi occupo di APE per vendite, affitti e bonus."
+        },
+        {
+          "q": "Quanto costa l'APE?",
+          "a": "Il costo dipende dal tipo di immobile, dalla superficie, dagli impianti e dalla documentazione disponibile: un appartamento con planimetrie e libretto dell'impianto in ordine richiede meno lavoro di un edificio grande o senza documenti. In ogni caso serve un sopralluogo, che non si può saltare. Ti faccio un preventivo preciso dopo una breve telefonata con i dati principali dell'immobile."
+        },
+        {
+          "q": "Con la direttiva europea \"case green\" cambia l'APE?",
+          "a": "La nuova direttiva europea sulla prestazione energetica degli edifici (EPBD, la cosiddetta \"case green\") prevede un APE più uniforme in tutta Europa, con classi dalla A alla G e nuove informazioni come le emissioni. L'Italia però, a fine 2026, non l'ha ancora recepita: per ora restano in vigore le regole attuali e gli APE già fatti restano validi. Quando arriverà la nuova normativa sarà mia cura aggiornare clienti e attestati."
+        }
+      ]
+    },
+    {
+      "area": "Acustica",
+      "pagina": "/acustica/",
+      "items": [
+        {
+          "q": "Quando è obbligatoria la valutazione di impatto acustico?",
+          "a": "La valutazione di impatto acustico serve quando si avvia o si modifica un'attività che può produrre rumore verso l'esterno: attività produttive, commerciali e artigianali, locali pubblici, discoteche, impianti sportivi, infrastrutture. La prevede la legge quadro 447/1995 e di solito viene richiesta dal Comune insieme alla pratica edilizia o alla SCIA per l'apertura dell'attività. Per le attività a basso impatto la legge consente in certi casi una dichiarazione semplificata."
+        },
+        {
+          "q": "Un bar o un ristorante deve fare la valutazione di impatto acustico?",
+          "a": "Dipende. Un bar o un ristorante senza musica e senza impianti rumorosi, che rispetta i limiti, può spesso cavarsela con una dichiarazione sostitutiva. Se invece ci sono diffusione musicale, intrattenimento, dehors affollati o impianti esterni (condizionatori, cappe), serve una vera valutazione di impatto acustico firmata da un tecnico competente. Valutarlo prima di aprire evita contestazioni e lamentele dei vicini."
+        },
+        {
+          "q": "Cosa sono i requisiti acustici passivi di un edificio?",
+          "a": "Sono le prestazioni minime di isolamento acustico che un edificio deve garantire, fissate dal DPCM 5 dicembre 1997: isolamento delle facciate dai rumori esterni, isolamento tra un appartamento e l'altro, rumore da calpestio dei solai e rumore degli impianti. Vanno rispettati nelle nuove costruzioni e negli interventi che li riguardano. Si progettano prima e si verificano con collaudi fonometrici a fine lavori."
+        },
+        {
+          "q": "Chi è il tecnico competente in acustica?",
+          "a": "È il professionista abilitato a fare misure e valutazioni acustiche con valore di legge, iscritto nell'elenco nazionale dei tecnici competenti in acustica (ENTECA). Solo lui può firmare valutazioni di impatto acustico, clima acustico, collaudi dei requisiti passivi e perizie sul rumore. Io sono tecnico competente in acustica e lavoro anche come consulente in cause per rumore."
+        },
+        {
+          "q": "Il rumore del vicino è insopportabile: cosa si può fare?",
+          "a": "Il primo passo è provare a parlarne con il vicino o con l'amministratore, perché spesso si risolve così. Se non basta, si possono fare misure fonometriche per capire se il rumore supera la \"normale tollerabilità\" prevista dall'articolo 844 del Codice civile; nei casi più gravi c'è anche il reato di disturbo del riposo delle persone (art. 659 del Codice penale). Come consulente tecnico, sia del Tribunale che di parte, eseguo le misure e redigo la perizia utile per una trattativa o per una causa."
+        },
+        {
+          "q": "Un cantiere o un evento rumoroso ha bisogno di una deroga?",
+          "a": "Sì, spesso. I cantieri, i concerti, le feste e le altre attività rumorose temporanee possono superare i limiti di legge solo se il Comune rilascia un'autorizzazione in deroga, secondo le regole regionali e il regolamento comunale. In molti casi basta una comunicazione, nei casi più impegnativi serve una relazione di un tecnico competente in acustica. Va chiesta con anticipo, prima dell'inizio dell'attività."
+        }
+      ]
+    },
+    {
+      "area": "Sicurezza nei cantieri",
+      "pagina": "/sicurezza-nei-cantieri/",
+      "items": [
+        {
+          "q": "Quando è obbligatorio il coordinatore della sicurezza?",
+          "a": "Il coordinatore della sicurezza è obbligatorio quando in cantiere lavorano più imprese, anche non contemporaneamente, e vale anche se il committente è un privato. Il committente deve nominare il coordinatore in fase di progettazione (CSP), che redige il piano di sicurezza, e quello in fase di esecuzione (CSE), che controlla il cantiere. Le regole sono quelle del D.Lgs. 81/2008."
+        },
+        {
+          "q": "Cos'è la notifica preliminare e quando serve?",
+          "a": "La notifica preliminare è la comunicazione con cui il committente avvisa ASL e Ispettorato del Lavoro che sta aprendo un cantiere; in Emilia-Romagna si invia online. Serve quando ci sono più imprese, anche non contemporanee, oppure con un'unica impresa se il cantiere supera i 200 uomini-giorno. Va inviata prima dell'inizio lavori ed esposta in cantiere, e di solito la prepara il coordinatore o il tecnico."
+        },
+        {
+          "q": "Che differenza c'è tra PSC e POS?",
+          "a": "Il PSC (Piano di Sicurezza e Coordinamento) lo redige il coordinatore e riguarda l'intero cantiere: organizza le lavorazioni, le interferenze tra imprese e i costi della sicurezza. Il POS (Piano Operativo di Sicurezza) lo redige invece ogni impresa per descrivere come lavorerà nel cantiere, con i propri lavoratori e le proprie attrezzature. Il POS deve essere coerente con il PSC, e il coordinatore ne verifica l'idoneità."
+        },
+        {
+          "q": "Cosa rischia il committente senza coordinatore?",
+          "a": "Rischia sanzioni penali (arresto o ammenda) e, se manca il piano di sicurezza o la notifica quando sono dovuti, il titolo edilizio è sospeso e i lavori non possono proseguire. Ma soprattutto, in caso di infortunio, il committente può essere chiamato a risponderne in prima persona. Nominare un coordinatore serve a proteggere chi lavora e anche chi commissiona i lavori."
+        }
+      ]
+    },
+    {
+      "area": "Perizie, valutazioni e CTU",
+      "pagina": "/valutazioni-immobiliari/",
+      "items": [
+        {
+          "q": "A cosa serve una perizia di stima di un immobile?",
+          "a": "La perizia di stima determina in modo oggettivo e documentato il valore di mercato di un immobile. Serve nelle compravendite, nelle successioni e divisioni tra eredi, nelle separazioni, per mutui e garanzie, nei contenziosi e nelle valutazioni aziendali. Le redigo seguendo gli standard internazionali di valutazione (IVS), il Codice delle valutazioni immobiliari di Tecnoborsa e le linee guida ABI."
+        },
+        {
+          "q": "Che differenza c'è tra CTU e consulente di parte?",
+          "a": "Il CTU (Consulente Tecnico d'Ufficio) è nominato dal giudice e deve dare una valutazione imparziale per aiutarlo a decidere. Il CTP (Consulente Tecnico di Parte) è invece scelto da una delle parti e ne tutela gli interessi tecnici, seguendo le operazioni del CTU e presentando le proprie osservazioni. Sono iscritto all'albo dei CTU del Tribunale di Modena e svolgo entrambi i ruoli, soprattutto in materia di acustica e di edilizia."
+        },
+        {
+          "q": "Cos'è una perizia giurata?",
+          "a": "È una perizia che il tecnico conferma con giuramento davanti a un funzionario del Tribunale, del Giudice di Pace o a un notaio, assumendosi la responsabilità anche penale di quanto dichiarato. Si usa quando serve dare al documento un valore ufficiale, ad esempio per procedure giudiziarie, enti pubblici, banche o rivalutazioni di terreni e partecipazioni."
+        },
+        {
+          "q": "Perché controllare la conformità urbanistica prima del rogito?",
+          "a": "Perché la responsabilità della conformità dell'immobile è del venditore, non del notaio, e un problema scoperto dopo può bloccare un mutuo, una ristrutturazione o una futura vendita, o portare a contestazioni dall'acquirente. Con un controllo preventivo confronto lo stato reale con le pratiche edilizie e la planimetria catastale, e se serve sistemo le difformità prima del rogito. Nel nostro territorio è una verifica ormai richiesta di frequente da notai e banche, e conviene sia a chi vende che a chi compra."
+        },
+        {
+          "q": "Che differenza c'è con la valutazione gratuita di un'agenzia?",
+          "a": "La valutazione di un'agenzia è una stima commerciale, utile per capire il prezzo a cui mettere in vendita la casa. La perizia di un tecnico è invece un documento firmato, basato su metodi riconosciuti, misure, verifica della documentazione e analisi di mercato, che si può usare con banche, eredi, giudici o in una trattativa. Inoltre il tecnico può individuare difformità e problemi che incidono sul valore."
+        }
+      ]
+    },
+    {
+      "area": "Eventi e pubblico spettacolo",
+      "pagina": "/manifestazioni-di-pubblico-spettacolo/",
+      "items": [
+        {
+          "q": "Quando serve la commissione di vigilanza per un evento?",
+          "a": "Quando un evento aperto al pubblico si svolge in un luogo di pubblico spettacolo (un locale, un'area attrezzata con palco, tribune o impianti) con capienza oltre le 200 persone, serve il parere della Commissione di vigilanza sui locali di pubblico spettacolo, comunale o provinciale. La Commissione esamina il progetto e spesso fa un sopralluogo prima dell'evento. Per eventi grandi si aggiungono anche le valutazioni di safety e security richieste da Prefettura e Questura."
+        },
+        {
+          "q": "Per un evento con meno di 200 persone cosa serve?",
+          "a": "Sotto le 200 persone, il parere della Commissione è sostituito da una relazione tecnica firmata da un professionista iscritto all'albo, che attesta la rispondenza del luogo alle regole tecniche di sicurezza. Restano comunque necessari la licenza o SCIA al Comune, le certificazioni di strutture e impianti e le misure antincendio e di primo soccorso adeguate."
+        },
+        {
+          "q": "Cosa contiene un piano di sicurezza per una manifestazione?",
+          "a": "Contiene la planimetria dell'area con capienza e flussi, le vie di esodo e le uscite, la posizione di palchi, strutture e impianti, i mezzi antincendio, i presidi sanitari e gli accessi per i mezzi di soccorso. Definisce inoltre il personale addetto (steward, antincendio, primo soccorso) e le procedure per gestire le emergenze. Ho redatto piani di sicurezza per molte manifestazioni, dal Palio del Pettine di Mirandola a eventi in Piazza del Plebiscito a Napoli."
+        },
+        {
+          "q": "Con quanto anticipo bisogna preparare la documentazione?",
+          "a": "Prima si comincia meglio è. Per eventi piccoli bastano in genere alcune settimane, mentre per manifestazioni che passano dalla Commissione di vigilanza o dalla Prefettura conviene partire almeno due mesi prima, perché le riunioni hanno un calendario e possono chiedere integrazioni. Contattarmi appena si definiscono luogo e data permette di progettare l'evento già in sicurezza ed evitare modifiche all'ultimo."
+        }
+      ]
+    },
+    {
+      "area": "Interni, rendering e giardini",
+      "pagina": "/architettura-dinterni/",
+      "items": [
+        {
+          "q": "Che differenza c'è tra un architetto e un interior designer?",
+          "a": "L'architetto è un professionista laureato e iscritto all'Ordine, che oltre all'arredo e all'estetica può progettare modifiche agli spazi, agli impianti e alle strutture, firmare le pratiche edilizie e dirigere i lavori. L'interior designer si concentra su arredo, materiali e allestimento, ma non può firmare pratiche. Con l'architetto hai un unico professionista che segue sia la parte creativa che quella tecnica e burocratica."
+        },
+        {
+          "q": "Quanto costa progettare gli interni di una casa?",
+          "a": "Dipende dalle dimensioni della casa, da quanto è dettagliato il progetto (solo layout e concept, oppure anche arredi su misura, materiali, illuminazione, rendering) e se serve anche la direzione lavori. Per questo preparo un preventivo su misura, dopo aver capito le esigenze e visto gli spazi. Un buon progetto d'interni di solito si ripaga evitando errori e acquisti sbagliati."
+        },
+        {
+          "q": "A cosa serve un rendering prima di costruire?",
+          "a": "Il rendering permette di vedere in modo realistico come sarà un edificio, una stanza o un giardino prima di costruirlo. Aiuta a scegliere materiali, colori e arredi, a confrontare soluzioni diverse e a evitare ripensamenti in cantiere, che costano. È anche uno strumento efficace per vendere un immobile sulla carta o presentare un progetto. Con i miei collaboratori realizzo render fotorealistici, modelli 3D e viste a 360°."
+        },
+        {
+          "q": "Serve un permesso per rifare il giardino?",
+          "a": "Per rifare prato, aiuole o piantumazioni di solito non serve alcun permesso. Servono invece le pratiche quando si costruiscono muri, pergolati o tettoie di una certa dimensione, piscine, nuove pavimentazioni impermeabili, o quando l'immobile è in zona vincolata. Attenzione anche agli alberi: in molti comuni l'abbattimento degli alberi più grandi richiede un'autorizzazione secondo il regolamento del verde."
+        },
+        {
+          "q": "Qual è il periodo migliore per fare un giardino?",
+          "a": "Per alberi e arbusti il periodo migliore è l'autunno, da ottobre a inizio dicembre, quando le piante sono a riposo e il terreno è ancora lavorabile; va bene anche la fine dell'inverno, prima della ripresa vegetativa. Il prato si semina preferibilmente a fine estate, a settembre, o in primavera. La progettazione invece si può fare in qualsiasi momento, anzi conviene iniziarla qualche mese prima."
+        }
+      ]
+    },
+    {
+      "area": "Sistemi costruttivi",
+      "pagina": "/sistemi-costruttivi/",
+      "items": [
+        {
+          "q": "Che cos'è il Light Steel Frame?",
+          "a": "Il Light Steel Frame è un sistema costruttivo a secco con una struttura di profili leggeri in acciaio zincato, sagomati a freddo, che sostituisce la muratura e il cemento armato. Pareti e solai vengono completati con pannelli e isolanti negli spazi tra i profili. I vantaggi sono la leggerezza, la precisione dei componenti fatti in officina, i tempi di cantiere brevi e le ottime prestazioni energetiche."
+        },
+        {
+          "q": "Una casa in Light Steel Frame resiste ai terremoti?",
+          "a": "Sì, ed è uno dei suoi punti di forza. Essendo molto leggera, la struttura subisce forze sismiche minori, e l'acciaio è un materiale duttile che si deforma senza rompersi di colpo. Come ogni edificio, va progettata e verificata da un ingegnere strutturista secondo le Norme Tecniche per le Costruzioni, ma è una soluzione molto adatta alle zone sismiche come la nostra."
+        },
+        {
+          "q": "Cos'è il sistema Isotex?",
+          "a": "Isotex è un sistema di blocchi cassero in legno-cemento con isolante già integrato. I blocchi si posano a secco, poi vengono riempiti di calcestruzzo armato, formando pareti portanti monolitiche. Il risultato è un edificio antisismico, con buon isolamento termico e acustico e una buona inerzia termica, adatto sia alle case unifamiliari sia ai condomini."
+        },
+        {
+          "q": "Light Steel Frame o Isotex: quale scegliere?",
+          "a": "Non esiste una scelta migliore in assoluto. Il Light Steel Frame è ideale quando si cercano leggerezza, velocità di cantiere e precisione, ad esempio per sopraelevazioni, ampliamenti o case su terreni difficili. Isotex offre pareti massive in calcestruzzo armato, con più inerzia termica e una sensazione costruttiva più tradizionale. Ne parliamo insieme valutando progetto, terreno, budget e tempi."
+        }
+      ]
+    }
+  ]
+}

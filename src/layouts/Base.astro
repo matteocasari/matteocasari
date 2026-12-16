@@ -34,7 +34,7 @@ const description = full.length <= 160 ? full : full.slice(0, full.lastIndexOf("
 const canonical = abs(path);
 const ogImg = media(image);
 // anteprima social 1200x630: generata solo per le immagini di copertina (og: true), altrimenti quella della home
-const og = abs(`/og/${ogImg.og ? image : "home/architettura"}.jpg`);
+const og = abs(`/og/${ogImg.og ? ogImg.id : "home/architettura"}.jpg`);
 
 const graph = {
   "@context": "https://schema.org",

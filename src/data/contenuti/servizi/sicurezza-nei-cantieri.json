@@ -1,0 +1,64 @@
+{
+  "ordine": 80,
+  "slug": "sicurezza-nei-cantieri",
+  "nav": "Sicurezza nei cantieri",
+  "name": "Sicurezza nei cantieri",
+  "serviceType": "Coordinamento della sicurezza nei cantieri (D.Lgs. 81/2008)",
+  "h1": "Coordinamento della *sicurezza nei cantieri*",
+  "seoTitle": "Coordinatore sicurezza cantieri a Mirandola | Arch. Casari",
+  "description": "Coordinatore per la sicurezza in fase di progettazione ed esecuzione (D.Lgs. 81/2008): PSC, POS, PIMUS, notifiche preliminari, sopralluoghi e riunioni di coordinamento in cantieri pubblici e privati.",
+  "hero": "/media/sicurezza/ruolo-studio-1100.webp",
+  "heroSplit": true,
+  "card": "/media/sicurezza/banner-540.webp",
+  "short": "Coordinamento della sicurezza in progettazione ed esecuzione (D.Lgs. 81/2008): PSC, POS, PIMUS, notifiche e controlli periodici.",
+  "lead": "Lo studio **Matteo Casari Architetto** di Mirandola è specializzato nella **sicurezza nei cantieri pubblici e privati** (D.Lgs. 81/2008) e nel coordinamento in fase di progettazione ed esecuzione: piani di sicurezza, controlli periodici, verbali, notifiche preliminari, controllo della documentazione delle imprese e delle attrezzature.",
+  "tags": [
+    "CSP e CSE",
+    "PSC",
+    "POS",
+    "PIMUS"
+  ],
+  "blocks": [
+    {
+      "type": "split",
+      "eyebrow": "Come lavoriamo",
+      "title": "Piani condivisi con le imprese, sopralluoghi costanti",
+      "paras": [
+        "I piani di sicurezza vengono redatti dopo **riunioni di coordinamento** con l’impresa affidataria e i principali subappaltatori, durante le quali si concordano i dettagli e si preparano gli elaborati grafici necessari.",
+        "Durante il cantiere vengono effettuati **sopralluoghi periodici** e riunioni di coordinamento, e vengono tenuti i rapporti con gli enti competenti."
+      ],
+      "list": [
+        "Stesura dei Piani di Sicurezza e Coordinamento (PSC)",
+        "Coordinatore per la sicurezza in fase progettuale ed esecutiva",
+        "Piani Operativi di Sicurezza (POS) per le imprese",
+        "Piani di montaggio, uso e smontaggio dei ponteggi (PIMUS) ai sensi del D.Lgs. 81/2008"
+      ],
+      "img": "/media/sicurezza/casco-300.webp"
+    },
+    {
+      "type": "credential",
+      "title": "Coordinatore per la progettazione e l’esecuzione dei lavori",
+      "text": "Attestato di coordinatore per la progettazione e per l’esecuzione dei lavori (D.Lgs. 494/96) rilasciato dalla **Scuola Edile di Modena** il 23/04/2008, n. 5955. Matteo Casari è membro della Commissione tecnica “Coordinamento Sicurezza in fase di Progettazione e in fase di Esecuzione” del **CNAPPC**.",
+      "img": "/media/sicurezza/attestato-581.webp"
+    }
+  ],
+  "cta": "Hai bisogno di un coordinatore per la sicurezza?",
+  "faq": [
+    {
+      "q": "Lo studio svolge il ruolo di CSP e CSE?",
+      "a": "Sì: coordinatore per la sicurezza in fase di progettazione e di esecuzione, con attestato rilasciato nel 2008 ai sensi del D.Lgs. 494/96 (oggi D.Lgs. 81/2008)."
+    },
+    {
+      "q": "Quali documenti redigete?",
+      "a": "Piani di Sicurezza e Coordinamento (PSC), Piani Operativi di Sicurezza (POS) per le imprese, PIMUS per i ponteggi, notifiche preliminari e verbali di coordinamento."
+    },
+    {
+      "q": "Lavorate in cantieri pubblici?",
+      "a": "Sì, in cantieri pubblici e privati, con sopralluoghi periodici e rapporti con gli enti competenti."
+    }
+  ],
+  "progetti": [
+    "direzione-cantiere-post-sisma-emilia-2012",
+    "cimitero-san-possidonio"
+  ]
+}

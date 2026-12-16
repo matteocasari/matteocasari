@@ -1,0 +1,772 @@
+# Pannello del sito Matteo Casari Architetto (Sveltia CMS 5), all'indirizzo /admin/.
+# Matteo può cambiare tutti i contenuti (progetti, articoli, servizi, guide, domande, testi delle pagine,
+# contatti, biografia) ma non lo stile: colori, caratteri e impaginazione restano nel codice.
+# Ogni salvataggio crea un commit su GitHub e Netlify ripubblica il sito in 1-2 minuti.
+app_title: Pannello del sito · Matteo Casari Architetto
+logo:
+  src: /apple-touch-icon.png
+  show_in_header: true
+
+backend:
+  name: github
+  # DA AGGIORNARE quando il repository passa all'account GitHub di Matteo (es. NomeUtenteMatteo/matteocasari)
+  repo: bdmediamain-maker/matteocasari
+  branch: main
+  # accesso con GitHub tramite il provider OAuth di Netlify
+  # (OAuth App su GitHub con callback https://api.netlify.com/auth/done, client ID e secret inseriti su Netlify)
+  base_url: https://api.netlify.com
+  auth_methods: [oauth]
+  commit_messages:
+    create: 'Nuovo dal pannello: {{slug}}'
+    update: 'Aggiornato dal pannello: {{slug}}'
+    delete: 'Eliminato dal pannello: {{slug}}'
+    uploadMedia: 'Caricato file {{path}}'
+    deleteMedia: 'Eliminato file {{path}}'
+
+# non scrivere nel file i campi facoltativi lasciati vuoti
+output:
+  omit_empty_optional_fields: true
+
+site_url: https://matteocasari.netlify.app
+display_url: https://matteocasari.netlify.app
+
+# una sola colonna: il modulo da compilare, senza l'anteprima a destra
+editor:
+  preview: false
+
+# nomi dei file senza accenti né spazi
+slug:
+  encoding: ascii
+  clean_accents: true
+
+# Tutte le immagini del sito stanno in public/media (così il pannello mostra l'anteprima di quelle esistenti).
+# Le foto e i file caricati dal pannello finiscono in public/media/originali: a ogni pubblicazione il sito
+# ne prepara da solo le versioni per telefono, tablet e schermo grande.
+media_folder: public/media
+public_folder: /media
+
+# le immagini caricate vengono ridotte (lato lungo max 2000 px) e convertite in WebP prima dell'invio
+media_libraries:
+  default:
+    config:
+      max_file_size: 60000000
+      slugify_filename: true
+      transformations:
+        raster_image:
+          format: webp
+          quality: 85
+          width: 2000
+          height: 2000
+
+collections:
+  # ---------------------------------------------------------------- PROGETTI
+  - name: progetti
+    label: Progetti
+    label_singular: progetto
+    icon: photo_library
+    description: "Premi «Nuovo progetto» per aggiungerne uno. Le foto caricate qui vengono alleggerite e preparate per ogni schermo in automatico."
+    folder: src/content/progetti
+    extension: md
+    format: frontmatter
+    media_folder: /public/media/originali
+    public_folder: /media/originali
+    create: true
+    delete: true
+    slug: '{{titolo}}'
+    identifier_field: titolo
+    summary: '{{titolo}} · {{luogo}} · {{anno}}'
+    sortable_fields:
+      fields: [ordine, titolo, anno]
+      default:
+        field: ordine
+        direction: ascending
+    view_groups:
+      - { label: Categoria, field: categoria }
+    fields:
+      - { label: Nome del progetto, name: titolo, widget: string, hint: "Es. Restauro di Villa Molza. Il comune si aggiunge da solo dove serve." }
+      - { label: Comune, name: luogo, widget: string, hint: "Es. Mirandola" }
+      - { label: Provincia (sigla), name: provincia, widget: string, default: MO, required: false }
+      - { label: Anno, name: anno, widget: string, required: false, hint: "Es. 2025, oppure 2024-2025" }
+      - label: Categoria
+        name: categoria
+        widget: select
+        default: Architettura e urbanistica
+        options: ["Restauro e opere pubbliche", "Architettura e urbanistica", "Studi e render", "Concorsi", "Pubblico spettacolo", "Acustica", "Cantieri"]
+      - { label: Tipo di intervento, name: tipologia, widget: string, required: false, hint: "Es. Restauro e ristrutturazione di villa cinquecentesca" }
+      - { label: Committente, name: committente, widget: string, required: false, hint: "Solo se si può citare." }
+      - { label: Frase di presentazione, name: intro, widget: text, hint: "Una o due frasi: compaiono in apertura, nelle schede e su Google." }
+      - { label: Copertina, name: copertina, widget: image, hint: "Foto orizzontale, la più rappresentativa." }
+      - label: Testo del progetto
+        name: body
+        widget: markdown
+        required: false
+        modes: [rich_text, raw]
+        buttons: [bold, italic, link, heading-three, bulleted-list, numbered-list]
+        editor_components: []
+        hint: "Problema di partenza, soluzione, materiali, tempi, numeri. Paragrafi separati da una riga vuota; i titoletti diventano piccoli titoli nella pagina."
+      - { label: Foto del progetto, name: galleria, widget: image, multiple: true, required: false, hint: "Trascina qui tutte le foto insieme; poi puoi riordinarle. Se usi le sezioni qui sotto, questa galleria non si vede." }
+      - label: Foto divise in sezioni (facoltativo)
+        name: sezioni
+        widget: list
+        label_singular: sezione
+        required: false
+        collapsed: true
+        summary: '{{titolo}}'
+        hint: "Per i progetti con molte foto: ogni sezione ha titolo, due righe di testo e le sue foto (es. Esterni, Interni, Cantiere)."
+        fields:
+          - { label: Titolo della sezione, name: titolo, widget: string }
+          - { label: Testo breve, name: testo, widget: text, required: false }
+          - { label: Foto, name: foto, widget: image, multiple: true }
+      - { label: In evidenza in home, name: inEvidenza, widget: boolean, default: false, required: false, hint: "La home mostra i primi 3 progetti in evidenza, nell'ordine dell'elenco." }
+      - label: Servizi coinvolti
+        name: servizi
+        widget: relation
+        collection: servizi
+        value_field: slug
+        search_fields: [nav]
+        display_fields: [nav]
+        multiple: true
+        required: false
+      - label: Documento PDF (facoltativo)
+        name: documento
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+          - { label: File PDF, name: file, widget: file }
+          - { label: Titolo, name: titolo, widget: string }
+          - { label: Descrizione breve, name: info, widget: string, required: false, hint: "Es. Relazione tecnica, 12 pagine" }
+      - label: Video YouTube (facoltativo)
+        name: video
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+          - { label: Link del video YouTube, name: youtube, widget: string, hint: "Incolla il link del video (o solo il codice dopo v=). Il video si carica solo quando il visitatore preme play." }
+          - { label: Immagine di anteprima, name: anteprima, widget: image }
+          - { label: Titolo del video, name: titolo, widget: string }
+      - { label: Posizione nell'elenco, name: ordine, widget: number, value_type: int, default: 0, required: false, hint: "Numero più basso = più in alto nella pagina Progetti. I progetti nuovi partono da 0, quindi in cima." }
+      - { label: Bozza (non pubblicato), name: bozza, widget: boolean, default: false, required: false, hint: "Spuntato: il progetto resta salvato ma non compare sul sito." }
+
+  # ---------------------------------------------------------------- BLOG
+  - name: blog
+    label: Blog
+    label_singular: articolo
+    icon: article
+    description: "Articoli e video-articoli del blog."
+    folder: src/content/blog
+    extension: md
+    format: frontmatter
+    media_folder: /public/media/originali
+    public_folder: /media/originali
+    create: true
+    delete: true
+    slug: '{{title}}'
+    identifier_field: title
+    summary: '{{title}} · {{date | date(''DD/MM/YYYY'')}}'
+    sortable_fields:
+      fields: [date, title]
+      default:
+        field: date
+        direction: descending
+    fields:
+      - { label: Titolo, name: title, widget: string }
+      - { label: Descrizione (compare nelle schede e su Google), name: description, widget: text }
+      - { label: Data di pubblicazione, name: date, widget: datetime, date_format: DD/MM/YYYY, time_format: HH:mm }
+      - { label: Data di aggiornamento, name: updated, widget: datetime, date_format: DD/MM/YYYY, time_format: HH:mm, required: false }
+      - { label: Copertina, name: cover, widget: image }
+      - { label: Categoria, name: category, widget: string, default: Blog, hint: "Es. Sisma Bonus, Acustica, Energia, Ricostruzione, Sistemi costruttivi, Interviste, Skypass" }
+      - label: Testo
+        name: body
+        widget: markdown
+        modes: [rich_text, raw]
+        buttons: [bold, italic, link, heading-two, heading-three, bulleted-list, numbered-list, quote]
+        editor_components: [image]
+      - label: Video dell'articolo (facoltativo)
+        name: video
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+          - { label: File video (MP4), name: file, widget: file }
+          - { label: Durata, name: durata, widget: string, hint: "Es. 3:02" }
+      - label: Collegamenti a fianco dell'articolo
+        name: correlati
+        widget: list
+        label_singular: collegamento
+        required: false
+        collapsed: true
+        summary: '{{t}}'
+        fields:
+          - { label: Testo, name: t, widget: string }
+          - { label: Indirizzo, name: href, widget: string, hint: "Es. /certificazione-energetica/ oppure /guide/ape-quando-serve/" }
+      - { label: Titolo per Google (facoltativo), name: seoTitle, widget: string, required: false }
+      - { label: Bozza (non pubblicato), name: bozza, widget: boolean, default: false, required: false }
+
+  - divider: true
+
+  # ---------------------------------------------------------------- SERVIZI
+  - name: servizi
+    label: Servizi
+    label_singular: servizio
+    icon: design_services
+    description: "Le pagine dei servizi dello studio. Si possono modificare testi, foto e sezioni; l'indirizzo della pagina resta quello di sempre."
+    folder: src/data/contenuti/servizi
+    extension: json
+    format: json
+    media_folder: /public/media/originali
+    public_folder: /media/originali
+    create: false
+    delete: false
+    identifier_field: nav
+    summary: '{{nav}}'
+    sortable_fields:
+      fields: [ordine, nav]
+      default:
+        field: ordine
+        direction: ascending
+    fields:
+      - { label: Indirizzo della pagina, name: slug, widget: hidden }
+      - { label: Nome nel menu, name: nav, widget: string }
+      - { label: Nome completo, name: name, widget: string }
+      - { label: Titolo della pagina, name: h1, widget: string, hint: "La parte tra *asterischi* compare in corsivo." }
+      - { label: Testo di apertura, name: lead, widget: text }
+      - { label: Descrizione breve (schede dei servizi), name: short, widget: text }
+      - { label: Parole chiave, name: tags, widget: list, required: false }
+      - { label: Foto di apertura, name: hero, widget: image }
+      - { label: Foto della scheda, name: card, widget: image }
+      - &blocchi
+        label: Sezioni della pagina
+        name: blocks
+        widget: list
+        label_singular: sezione
+        collapsed: true
+        summary: '{{fields.title}}'
+        hint: "Le sezioni compaiono nella pagina in quest'ordine: trascinale per spostarle. Ogni tipo di sezione ha il suo impaginato già pronto."
+        types:
+          - label: Testo e foto affiancati
+            name: split
+            widget: object
+            summary: '{{title}}'
+            fields:
+              - { label: Etichetta sopra il titolo, name: eyebrow, widget: string, required: false }
+              - { label: Titolo, name: title, widget: string }
+              - &paragrafi
+                label: Paragrafi
+                name: paras
+                widget: list
+                label_singular: paragrafo
+                required: false
+                field: { label: Paragrafo, name: p, widget: text, hint: "**grassetto** tra due asterischi doppi, [testo del link](/indirizzo/) per un collegamento" }
+              - { label: Elenco puntato, name: list, widget: list, required: false, field: { label: Voce, name: v, widget: text } }
+              - { label: Foto, name: img, widget: image }
+              - { label: Foto a sinistra, name: reverse, widget: boolean, required: false, default: false }
+              - { label: Foto intera (senza ritaglio), name: contain, widget: boolean, required: false, default: false }
+          - label: Schede
+            name: cards
+            widget: object
+            summary: '{{title}}'
+            fields:
+              - { label: Etichetta sopra il titolo, name: eyebrow, widget: string, required: false }
+              - { label: Titolo, name: title, widget: string }
+              - { label: Introduzione, name: intro, widget: list, required: false, field: { label: Paragrafo, name: p, widget: text } }
+              - label: Schede
+                name: items
+                widget: list
+                label_singular: scheda
+                summary: '{{title}}'
+                fields:
+                  - { label: Titolo, name: title, widget: string }
+                  - { label: Testo, name: text, widget: text }
+                  - { label: Etichetta, name: tag, widget: string, required: false }
+              - { label: Colonne, name: cols, widget: select, required: false, options: [2, 3, 4] }
+          - label: Elenco di controllo
+            name: checklist
+            widget: object
+            summary: '{{title}}'
+            fields:
+              - { label: Titolo, name: title, widget: string }
+              - { label: Introduzione, name: intro, widget: list, required: false, field: { label: Paragrafo, name: p, widget: text } }
+              - { label: Voci, name: items, widget: list, field: { label: Voce, name: v, widget: text } }
+              - { label: Chiusura, name: outro, widget: list, required: false, field: { label: Paragrafo, name: p, widget: text } }
+              - { label: Foto, name: img, widget: image, required: false }
+              - { label: Foto intera (senza ritaglio), name: contain, widget: boolean, required: false, default: false }
+          - label: Fasi di lavoro
+            name: phases
+            widget: object
+            summary: '{{title}}'
+            fields:
+              - { label: Titolo, name: title, widget: string }
+              - { label: Introduzione, name: intro, widget: list, required: false, field: { label: Paragrafo, name: p, widget: text } }
+              - label: Fasi
+                name: items
+                widget: list
+                label_singular: fase
+                summary: '{{title}}'
+                fields:
+                  - { label: Titolo, name: title, widget: string }
+                  - { label: Testo, name: text, widget: text }
+                  - { label: Foto, name: img, widget: image, required: false }
+                  - { label: Etichetta, name: tag, widget: string, required: false }
+          - label: Galleria di foto
+            name: gallery
+            widget: object
+            summary: '{{title}}'
+            fields:
+              - { label: Titolo, name: title, widget: string, required: false }
+              - { label: Didascalia, name: caption, widget: text, required: false }
+              - { label: Foto, name: images, widget: image, multiple: true }
+              - label: Impaginazione
+                name: layout
+                widget: select
+                required: false
+                options:
+                  - { label: Tre foto affiancate, value: triptych }
+                  - { label: Due foto affiancate, value: pair }
+                  - { label: Griglia, value: grid }
+              - { label: Foto intere (senza ritaglio), name: contain, widget: boolean, required: false, default: false }
+          - label: Fascia scura con testo
+            name: band
+            widget: object
+            summary: '{{title}}'
+            fields:
+              - { label: Etichetta sopra il titolo, name: eyebrow, widget: string, required: false }
+              - { label: Titolo, name: title, widget: string }
+              - *paragrafi
+          - label: Solo testo
+            name: text
+            widget: object
+            summary: '{{title}}'
+            fields:
+              - { label: Titolo, name: title, widget: string }
+              - *paragrafi
+              - { label: Elenco puntato, name: list, widget: list, required: false, field: { label: Voce, name: v, widget: text } }
+          - label: Tabella a tre colonne
+            name: table
+            widget: object
+            summary: '{{title}}'
+            fields:
+              - { label: Etichetta sopra il titolo, name: eyebrow, widget: string, required: false }
+              - { label: Titolo, name: title, widget: string }
+              - { label: Introduzione, name: intro, widget: text, required: false }
+              - { label: Intestazioni delle tre colonne, name: head, widget: list, min: 3, max: 3, field: { label: Intestazione, name: h, widget: string } }
+              - label: Righe
+                name: rows
+                widget: list
+                label_singular: riga
+                summary: '{{celle}}'
+                fields:
+                  - { label: Celle (una per colonna), name: celle, widget: list, min: 3, max: 3, field: { label: Cella, name: c, widget: text } }
+          - label: Scheda tecnica
+            name: specs
+            widget: object
+            summary: '{{title}}'
+            fields:
+              - { label: Etichetta sopra il titolo, name: eyebrow, widget: string, required: false }
+              - { label: Titolo, name: title, widget: string }
+              - { label: Introduzione, name: intro, widget: text, required: false }
+              - *paragrafi
+              - label: Voci tecniche
+                name: specs
+                widget: list
+                label_singular: voce
+                summary: '{{voce}}: {{valore}}'
+                fields:
+                  - { label: Voce, name: voce, widget: string }
+                  - { label: Valore, name: valore, widget: string }
+              - { label: Foto, name: img, widget: image, required: false }
+          - label: Video YouTube
+            name: videos
+            widget: object
+            summary: '{{title}}'
+            fields:
+              - { label: Titolo, name: title, widget: string, required: false }
+              - { label: Introduzione, name: intro, widget: text, required: false }
+              - label: Video
+                name: items
+                widget: list
+                label_singular: video
+                summary: '{{title}}'
+                fields:
+                  - { label: Codice del video YouTube, name: id, widget: string, hint: "Le lettere dopo v= nel link. Es. per https://www.youtube.com/watch?v=AbC123xyz scrivi AbC123xyz" }
+                  - { label: Immagine di anteprima, name: thumb, widget: image }
+                  - { label: Titolo, name: title, widget: string }
+          - label: Attestato o riconoscimento
+            name: credential
+            widget: object
+            summary: '{{title}}'
+            fields:
+              - { label: Titolo, name: title, widget: string }
+              - { label: Testo, name: text, widget: text }
+              - { label: Immagine, name: img, widget: image }
+      - { label: Invito finale, name: cta, widget: text, required: false }
+      - &domande
+        label: Domande frequenti
+        name: faq
+        required: false
+        widget: list
+        label_singular: domanda
+        collapsed: true
+        summary: '{{q}}'
+        fields:
+          - { label: Domanda, name: q, widget: string }
+          - { label: Risposta, name: a, widget: text }
+      - label: Progetti collegati
+        name: progetti
+        widget: relation
+        collection: progetti
+        value_field: '{{slug}}'
+        search_fields: [titolo]
+        display_fields: [titolo]
+        multiple: true
+        required: false
+      - { label: Titolo per Google (massimo 65 caratteri), name: seoTitle, widget: string }
+      - { label: Descrizione per Google (massimo 155 caratteri), name: description, widget: text }
+      - { label: Tipo di servizio (per Google), name: serviceType, widget: string, required: false }
+      - { label: Foto di apertura affiancata al testo, name: heroSplit, widget: boolean, required: false, default: false }
+      - { label: Foto della scheda intera (senza ritaglio), name: cardContain, widget: boolean, required: false, default: false }
+      - { label: Punto di messa a fuoco della foto di apertura, name: heroPosition, widget: string, required: false, hint: "Avanzato. Es. 50% 30%" }
+      - { label: Posizione nell'elenco, name: ordine, widget: number, value_type: int, required: false }
+
+  # ---------------------------------------------------------------- GUIDE
+  - name: guide
+    label: Guide
+    label_singular: guida
+    icon: school
+    description: "Guide domanda e risposta (pratiche, bonus, APE, acustica...). Ricordati di aggiornare la data quando cambi una guida."
+    folder: src/data/contenuti/guide
+    extension: json
+    format: json
+    media_folder: /public/media/originali
+    public_folder: /media/originali
+    create: true
+    delete: true
+    slug: '{{breve}}'
+    identifier_field: domanda
+    summary: '{{breve}}'
+    sortable_fields:
+      fields: [ordine, breve]
+      default:
+        field: ordine
+        direction: ascending
+    fields:
+      - { label: Indirizzo della pagina, name: slug, widget: hidden }
+      - { label: La domanda (titolo della guida), name: domanda, widget: string, hint: "Come la scriverebbe una persona su Google. Es. Quanto costa un architetto?" }
+      - { label: Titolo breve, name: breve, widget: string, hint: "Per menu e schede. Es. Quanto costa un architetto" }
+      - { label: Argomento, name: categoria, widget: string, hint: "Es. Pratiche edilizie, Bonus e detrazioni, Energia, Acustica, Sicurezza" }
+      - { label: In breve (la risposta diretta), name: inBreve, widget: text, hint: "40-80 parole: è il testo che Google e gli assistenti AI riprendono." }
+      - { label: Punti chiave, name: punti, widget: list, required: false, field: { label: Punto, name: p, widget: text } }
+      - label: Sezioni
+        name: sezioni
+        widget: list
+        label_singular: sezione
+        collapsed: true
+        summary: '{{h2}}'
+        fields:
+          - { label: Titolo della sezione, name: h2, widget: string }
+          - *paragrafi
+          - { label: Elenco puntato, name: list, widget: list, required: false, field: { label: Voce, name: v, widget: text } }
+          - label: Passaggi numerati
+            name: steps
+            widget: list
+            required: false
+            label_singular: passaggio
+            summary: '{{t}}'
+            fields:
+              - { label: Passaggio, name: t, widget: string }
+              - { label: Spiegazione, name: d, widget: text }
+          - label: Tabella
+            name: table
+            widget: object
+            required: false
+            collapsed: true
+            fields:
+              - { label: Intestazioni, name: head, widget: list, field: { label: Intestazione, name: h, widget: string } }
+              - label: Righe
+                name: rows
+                widget: list
+                label_singular: riga
+                fields:
+                  - { label: Celle, name: celle, widget: list, field: { label: Cella, name: c, widget: text } }
+      - { <<: *domande, label: Domande frequenti, name: faq, required: false }
+      - label: Fonti
+        name: fonti
+        widget: list
+        label_singular: fonte
+        required: false
+        collapsed: true
+        summary: '{{t}}'
+        fields:
+          - { label: Nome della fonte, name: t, widget: string }
+          - { label: Link, name: url, widget: string }
+      - label: Servizi collegati
+        name: servizi
+        widget: relation
+        collection: servizi
+        value_field: slug
+        search_fields: [nav]
+        display_fields: [nav]
+        multiple: true
+        required: false
+      - label: Progetti collegati
+        name: progetti
+        widget: relation
+        collection: progetti
+        value_field: '{{slug}}'
+        search_fields: [titolo]
+        display_fields: [titolo]
+        multiple: true
+        required: false
+      - { label: Foto, name: img, widget: image }
+      - { label: Data di pubblicazione, name: pubblicata, widget: datetime, time_format: false, format: YYYY-MM-DD, date_format: DD/MM/YYYY }
+      - { label: Data di aggiornamento, name: aggiornata, widget: datetime, time_format: false, format: YYYY-MM-DD, date_format: DD/MM/YYYY }
+      - { label: Avviso sui dati che cambiano spesso, name: volatile, widget: text, required: false, hint: "Es. Le aliquote dei bonus cambiano con la legge di bilancio: verificare a ogni aggiornamento." }
+      - { label: Titolo per Google (massimo 65 caratteri), name: seoTitle, widget: string }
+      - { label: Descrizione per Google (massimo 155 caratteri), name: description, widget: text }
+      - { label: Posizione nell'elenco, name: ordine, widget: number, value_type: int, default: 0, required: false }
+
+  # ---------------------------------------------------------------- DOMANDE FREQUENTI
+  - name: domande
+    label: Domande frequenti
+    icon: help
+    files:
+      - name: faq
+        label: Domande frequenti
+        file: src/data/contenuti/faq.json
+        fields:
+          - { <<: *domande, label: 'Domande sullo studio (home, Chi sono e pagina Domande frequenti)', name: generali }
+          - label: Domande per argomento (pagina Domande frequenti)
+            name: aree
+            widget: list
+            label_singular: argomento
+            collapsed: true
+            summary: '{{area}}'
+            fields:
+              - { label: Argomento, name: area, widget: string }
+              - { label: Pagina collegata, name: pagina, widget: string, hint: "Es. /acustica/" }
+              - { <<: *domande, label: Domande, name: items }
+
+  - divider: true
+
+  # ---------------------------------------------------------------- TESTI DELLE PAGINE
+  - name: pagine
+    label: Testi delle pagine
+    icon: web
+    media_folder: /public/media/originali
+    public_folder: /media/originali
+    files:
+      - name: pagine
+        label: Testi delle pagine
+        file: src/data/contenuti/pagine.json
+        fields:
+          - label: Home
+            name: home
+            widget: object
+            collapsed: true
+            fields:
+              - &seo
+                label: Google (titolo e descrizione nei risultati di ricerca)
+                name: seo
+                widget: object
+                collapsed: true
+                fields:
+                  - { label: Titolo per Google (massimo 65 caratteri), name: titolo, widget: string }
+                  - { label: Descrizione per Google (massimo 155 caratteri), name: descrizione, widget: text }
+              - label: Apertura
+                name: hero
+                widget: object
+                collapsed: true
+                fields:
+                  - { label: 'Titolo, riga 1', name: riga1, widget: string }
+                  - { label: 'Titolo, riga 2', name: riga2, widget: string }
+                  - { label: Testo, name: testo, widget: text }
+                  - { label: Pulsante, name: bottone, widget: string }
+                  - { label: Frase che compare scorrendo, name: frase, widget: text, hint: "La parola tra *asterischi* resta più chiara." }
+              - label: Servizi
+                name: servizi
+                widget: object
+                collapsed: true
+                fields:
+                  - { label: Etichetta, name: etichetta, widget: string }
+                  - { label: Titolo, name: titolo, widget: string, hint: "La parte tra *asterischi* compare in corsivo." }
+                  - { label: Testo, name: testo, widget: text }
+                  - label: Foto che scorrono (massimo 8)
+                    name: carosello
+                    widget: list
+                    max: 8
+                    collapsed: true
+                    summary: '{{titolo}}'
+                    fields:
+                      - { label: Foto, name: immagine, widget: image }
+                      - { label: Titolo, name: titolo, widget: string }
+                      - { label: Dettaglio, name: dettaglio, widget: string }
+                  - { label: Domanda sopra il pulsante, name: domanda, widget: string }
+                  - { label: Pulsante, name: bottone, widget: string }
+              - label: Progetti
+                name: progetti
+                widget: object
+                collapsed: true
+                hint: "I progetti mostrati sono i primi 3 con la spunta «In evidenza in home»."
+                fields:
+                  - { label: Etichetta, name: etichetta, widget: string }
+                  - { label: Titolo, name: titolo, widget: string }
+                  - { label: Domanda sopra il pulsante, name: domanda, widget: string }
+                  - { label: Pulsante, name: bottone, widget: string }
+              - label: Chi sono
+                name: chiSono
+                widget: object
+                collapsed: true
+                fields:
+                  - { label: Etichetta, name: etichetta, widget: string }
+                  - { label: Titolo, name: titolo, widget: string }
+                  - { label: Testo, name: testo, widget: text, hint: "**grassetto** tra due asterischi doppi." }
+                  - { label: Foto, name: foto, widget: image }
+                  - { label: Pulsante, name: bottone, widget: string }
+              - label: Sistemi costruttivi
+                name: sistemi
+                widget: object
+                collapsed: true
+                fields:
+                  - { label: Etichetta, name: etichetta, widget: string }
+                  - { label: Titolo, name: titolo, widget: string }
+                  - { label: Testo, name: testo, widget: text }
+                  - { label: Collegamento, name: bottone, widget: string }
+                  - { label: Foto Light Steel Frame, name: fotoLsf, widget: image }
+                  - { label: Foto Isotex, name: fotoIsotex, widget: image }
+              - label: Blog
+                name: blog
+                widget: object
+                collapsed: true
+                fields:
+                  - { label: Etichetta, name: etichetta, widget: string }
+                  - { label: Titolo, name: titolo, widget: string }
+              - label: Domande frequenti
+                name: faq
+                widget: object
+                collapsed: true
+                fields:
+                  - { label: Domanda sopra il pulsante, name: domanda, widget: string }
+                  - { label: Pulsante, name: bottone, widget: string }
+          - label: Servizi
+            name: servizi
+            widget: object
+            collapsed: true
+            fields:
+              - *seo
+              - &hero
+                label: Apertura della pagina
+                name: hero
+                widget: object
+                collapsed: true
+                fields:
+                  - { label: Etichetta piccola, name: etichetta, widget: string }
+                  - { label: Titolo, name: titolo, widget: string, hint: "La parte tra *asterischi* compare in corsivo." }
+                  - { label: Testo, name: testo, widget: text }
+                  - { label: Foto, name: immagine, widget: image }
+          - { label: Progetti, name: progetti, widget: object, collapsed: true, hint: "Nel testo di apertura {progetti} e {foto} diventano i numeri aggiornati.", fields: [*seo, *hero] }
+          - { label: Blog, name: blog, widget: object, collapsed: true, fields: [*seo, *hero] }
+          - { label: Guide, name: guide, widget: object, collapsed: true, fields: [*seo, *hero] }
+          - { label: Chi sono, name: chiSono, widget: object, collapsed: true, fields: [*seo, *hero] }
+          - { label: Domande frequenti, name: domande, widget: object, collapsed: true, hint: "Nel titolo {domande} diventa il numero delle domande.", fields: [*seo, *hero] }
+          - { label: Contatti, name: contatti, widget: object, collapsed: true, fields: [*seo] }
+          - { label: Sistemi costruttivi, name: sistemi, widget: object, collapsed: true, fields: [*seo] }
+          - { label: Link e collaborazioni, name: link, widget: object, collapsed: true, fields: [*seo] }
+
+  # ---------------------------------------------------------------- STUDIO
+  - name: studio
+    label: Lo studio
+    icon: person
+    media_folder: /public/media/originali
+    public_folder: /media/originali
+    files:
+      - name: studio
+        label: Contatti, biografia e qualifiche
+        file: src/data/contenuti/studio.json
+        fields:
+          - label: Contatti
+            name: contatti
+            widget: object
+            fields:
+              - { label: Email, name: email, widget: string }
+              - { label: Telefono (anche WhatsApp), name: telefono, widget: string, hint: "Es. +39 328 022 5705" }
+              - { label: Indirizzo, name: indirizzo, widget: string }
+              - { label: CAP, name: cap, widget: string }
+              - { label: Comune, name: comune, widget: string }
+              - { label: Provincia (sigla), name: provincia, widget: string }
+              - { label: Partita IVA, name: piva, widget: string }
+              - { label: Pagina Facebook dello studio, name: facebook, widget: string, required: false }
+              - { label: Profilo Facebook personale, name: facebookPersonale, widget: string, required: false }
+              - { label: Curriculum (link al PDF), name: cv, widget: file, required: false }
+              - { label: Comuni in cui lavora lo studio, name: comuniServiti, widget: list, hint: "Per Google: i comuni della zona servita." }
+          - { label: Biografia (pagina Chi sono), name: bio, widget: list, label_singular: paragrafo, collapsed: true, field: { label: Paragrafo, name: p, widget: text, hint: "**grassetto** tra due asterischi doppi." } }
+          - { label: Qualifiche, name: qualifiche, widget: list, label_singular: qualifica, collapsed: true, field: { label: Qualifica, name: q, widget: string } }
+          - { label: Incarichi, name: incarichi, widget: list, label_singular: incarico, collapsed: true, field: { label: Incarico, name: i, widget: string } }
+          - label: Il metodo (le quattro fasi)
+            name: metodo
+            widget: list
+            collapsed: true
+            allow_add: false
+            summary: '{{n}} {{title}}'
+            fields:
+              - { label: Numero, name: n, widget: string }
+              - { label: Titolo, name: title, widget: string }
+              - { label: Testo, name: text, widget: text }
+              - { label: Foto, name: img, widget: image }
+          - label: Link e collaborazioni
+            name: collaborazioni
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Enti, name: enti, widget: list, collapsed: true, summary: '{{nome}}', fields: [{ label: Nome, name: nome, widget: string }, { label: Sito, name: url, widget: string, required: false }] }
+              - { label: Risorse, name: risorse, widget: list, collapsed: true, summary: '{{nome}}', fields: [{ label: Nome, name: nome, widget: string }, { label: Sito, name: url, widget: string, required: false }] }
+              - { label: Professionisti, name: professionisti, widget: list, collapsed: true, summary: '{{nome}}', fields: [{ label: Nome, name: nome, widget: string }, { label: Sito, name: url, widget: string, required: false }] }
+      - name: intervista
+        label: Intervista (Story Time)
+        file: src/data/contenuti/intervista.json
+        fields:
+          - { label: Programma, name: programma, widget: string }
+          - { label: Emittente, name: emittente, widget: string }
+          - label: Estratti video
+            name: estratti
+            widget: list
+            label_singular: estratto
+            collapsed: true
+            summary: '{{n}} {{titolo}}'
+            fields:
+              - { label: Numero, name: n, widget: string }
+              - { label: Tema, name: tema, widget: string }
+              - { label: Titolo, name: titolo, widget: string }
+              - { label: File video (MP4), name: file, widget: file }
+              - { label: Immagine di anteprima, name: poster, widget: image }
+              - { label: Durata, name: durata, widget: string, hint: "Es. 1:45" }
+              - { label: Durata per Google, name: iso, widget: hidden }
+              - { label: Citazione, name: citazione, widget: text }
+              - { label: Trascrizione, name: trascrizione, widget: list, field: { label: Paragrafo, name: p, widget: text } }
+          - label: Intervista completa (domande e risposte)
+            name: completa
+            widget: list
+            collapsed: true
+            summary: '{{q}}'
+            fields:
+              - { label: Domanda, name: q, widget: string }
+              - { label: Risposta, name: a, widget: list, field: { label: Paragrafo, name: p, widget: text } }
+      - name: iniziative
+        label: Iniziative senza foto (pagina Progetti)
+        file: src/data/contenuti/iniziative.json
+        fields:
+          - label: Iniziative
+            name: iniziative
+            widget: list
+            collapsed: true
+            summary: '{{title}}'
+            fields:
+              - { label: Titolo, name: title, widget: string }
+              - { label: Luogo, name: place, widget: string }
+              - { label: Anno, name: year, widget: string, required: false }
+              - { label: Testo, name: text, widget: text }
+      - name: sistemi
+        label: Sistemi costruttivi (Light Steel Frame e Isotex)
+        file: src/data/contenuti/sistemi.json
+        fields:
+          - { <<: *blocchi, label: Light Steel Frame, name: lsf }
+          - { <<: *blocchi, label: Isotex, name: isotex }

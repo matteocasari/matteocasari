@@ -1,0 +1,64 @@
+{
+  "ordine": 70,
+  "slug": "progettazione-dei-giardini-e-garden-design",
+  "nav": "Giardini e garden design",
+  "name": "Progettazione di giardini e garden design",
+  "serviceType": "Progettazione del verde e garden design",
+  "h1": "Progettazione di giardini e *garden design*",
+  "seoTitle": "Garden design e giardini a Mirandola | Arch. Matteo Casari",
+  "description": "Garden designer a Mirandola: progetto e riqualificazione di giardini privati e pubblici con essenze autoctone, dal concept alla direzione lavori, coaching e accompagnamento al vivaio.",
+  "hero": "/media/giardini/pensile-1200.webp",
+  "card": "/media/giardini/percorso-836.webp",
+  "short": "Giardini privati e pubblici con essenze autoctone, dal concept alla direzione lavori, con coaching e accompagnamento al vivaio.",
+  "lead": "Lo studio dell’**Arch. Matteo Casari** a Mirandola si occupa del **disegno e della riqualificazione di spazi verdi**, curando dettagli e armonia attraverso lo studio della valutazione di impatto ambientale e della mitigazione ambientale.",
+  "tags": [
+    "Giardini privati",
+    "Verde pubblico",
+    "Essenze autoctone",
+    "Coaching"
+  ],
+  "blocks": [
+    {
+      "type": "split",
+      "eyebrow": "Progettazione giardini",
+      "title": "Sostenibilità, risparmio e manutenzione futura",
+      "paras": [
+        "Mi sono laureato nel 2004 con una tesi sulla **sistemazione dei giardini pubblici nel Comune di San Felice sul Panaro** (MO).",
+        "Lo studio realizza **giardini privati e pubblici** usando essenze il più possibile **autoctone**, nel rispetto della sostenibilità, del risparmio energetico e dei costi di manutenzione futuri. Il servizio comprende tutte le fasi, **dal concept alla direzione lavori**, con un approccio basato sulla conoscenza botanica e dei materiali."
+      ],
+      "img": "/media/giardini/percorso-836.webp"
+    },
+    {
+      "type": "split",
+      "eyebrow": "Coaching",
+      "title": "Ti accompagniamo anche al vivaio",
+      "paras": [
+        "Oltre alla progettazione e realizzazione lo studio offre il **coaching**: pochi incontri in cui spieghiamo come realizzare lo spazio, accompagniamo il cliente al vivaio a scegliere le piante più idonee e spieghiamo come piantarle e curarle.",
+        "Lo studio vi segue passo passo dalla progettazione alla realizzazione, incluse le **pratiche per i permessi** necessari."
+      ],
+      "img": "/media/giardini/giardino-moderno-751.webp",
+      "reverse": true
+    },
+    {
+      "type": "credential",
+      "title": "Progettazione di aree ed edifici verdi",
+      "text": "Attestato di frequenza al corso “**Progettazione di aree ed edifici verdi**” (Beta Formazione). Matteo Casari è **garden designer**.",
+      "img": "/media/giardini/attestato-1100.webp"
+    }
+  ],
+  "cta": "Vuoi progettare o rinnovare il tuo giardino?",
+  "faq": [
+    {
+      "q": "Progettate giardini privati e pubblici?",
+      "a": "Sì, giardini privati e spazi verdi pubblici, con essenze il più possibile autoctone e attenzione a sostenibilità, risparmio energetico e costi di manutenzione."
+    },
+    {
+      "q": "Cos’è il coaching per il giardino?",
+      "a": "Una consulenza di pochi incontri: spieghiamo come realizzare lo spazio, accompagniamo al vivaio a scegliere le piante e spieghiamo come piantarle e curarle."
+    },
+    {
+      "q": "Seguite anche i permessi?",
+      "a": "Sì: lo studio segue il progetto fino alla realizzazione e redige le pratiche per ottenere i permessi necessari."
+    }
+  ]
+}

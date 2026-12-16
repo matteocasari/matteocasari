@@ -1,0 +1,181 @@
+{
+  "ordine": 80,
+  "slug": "sanatoria-difformita-salva-casa",
+  "domanda": "Come sanare una difformità edilizia con il Salva Casa in Emilia-Romagna?",
+  "breve": "Sanatoria e Salva Casa",
+  "seoTitle": "Sanatoria e Salva Casa in Emilia-Romagna | Arch. Casari",
+  "description": "Stato legittimo, tolleranze, doppia conformità e sanatoria semplificata dopo il DL 69/2024 e la legge regionale 5/2025: cosa si può regolarizzare, con quali costi di legge e prima di vendere casa.",
+  "categoria": "Pratiche edilizie",
+  "inBreve": "Dal 2024 il decreto Salva Casa distingue due strade. Gli **abusi totali** si sanano solo con la **doppia conformità** (art. 36 del DPR 380/2001). Le **parziali difformità** seguono una procedura semplificata (art. 36-bis): serve la conformità urbanistica di oggi e quella edilizia dell’epoca, e il Comune ha 45 giorni per decidere, poi vale il silenzio-assenso. Molte piccole differenze di misura rientrano nelle **tolleranze**, fino al 6% per le unità sotto i 60 m² realizzate entro il 24 maggio 2024. L’Emilia-Romagna ha recepito le regole con la legge regionale 5/2025.",
+  "punti": [
+    "Il primo passo è verificare lo stato legittimo: i titoli edilizi a confronto con lo stato di fatto.",
+    "Tolleranze per lavori eseguiti entro il 24 maggio 2024: dal 2% (oltre 500 m²) al 6% (sotto 60 m²); dopo quella data il 2%.",
+    "Parziale difformità: sanatoria semplificata, decisione in 45 giorni con silenzio-assenso.",
+    "Abuso totale: serve la doppia conformità; dopo 60 giorni senza risposta la domanda si intende respinta.",
+    "La sanatoria produce effetti solo dopo il pagamento integrale dell’oblazione."
+  ],
+  "sezioni": [
+    {
+      "h2": "Prima di tutto: lo stato legittimo",
+      "paras": [
+        "Lo stato legittimo di un immobile è attestato dal titolo che ne ha previsto o legittimato la costruzione, oppure dall’ultimo titolo che ha riguardato l’intero immobile, se il Comune aveva verificato i titoli precedenti (art. 9-bis del DPR 380/2001). Contano anche le sanatorie, ma solo dopo il pagamento di sanzioni e oblazioni.",
+        "Per gli edifici costruiti quando il titolo non era obbligatorio valgono il primo accatastamento e altre prove come foto, cartografie e atti. Il tecnico confronta questi documenti con lo stato di fatto: è il lavoro da fare prima di qualunque progetto o vendita."
+      ]
+    },
+    {
+      "h2": "Le tolleranze: quando non è un abuso",
+      "paras": [
+        "Le piccole differenze rispetto al progetto approvato non sono abusi se restano entro le tolleranze. Per gli interventi realizzati entro il 24 maggio 2024 la tolleranza cresce al diminuire della superficie utile (art. 34-bis del DPR 380/2001 e art. 19-bis della LR 23/2004):"
+      ],
+      "table": {
+        "head": [
+          "Superficie utile dell’unità",
+          "Tolleranza"
+        ],
+        "rows": [
+          {
+            "celle": [
+              "Oltre 500 m²",
+              "2%"
+            ]
+          },
+          {
+            "celle": [
+              "Da 300 a 500 m²",
+              "3%"
+            ]
+          },
+          {
+            "celle": [
+              "Da 100 a 300 m²",
+              "4%"
+            ]
+          },
+          {
+            "celle": [
+              "Da 60 a 100 m²",
+              "5%"
+            ]
+          },
+          {
+            "celle": [
+              "Sotto 60 m²",
+              "6%"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "h2": "Le due strade della sanatoria",
+      "table": {
+        "head": [
+          "",
+          "Abuso totale (art. 36)",
+          "Parziale difformità (art. 36-bis)"
+        ],
+        "rows": [
+          {
+            "celle": [
+              "Requisito",
+              "Doppia conformità: alle norme di quando è stata realizzata l’opera e a quelle di oggi",
+              "Conformità urbanistica di oggi ed edilizia dell’epoca dell’opera"
+            ]
+          },
+          {
+            "celle": [
+              "Tempi del Comune",
+              "60 giorni, poi la domanda si intende respinta",
+              "45 giorni, poi vale il silenzio-assenso"
+            ]
+          },
+          {
+            "celle": [
+              "Particolarità",
+              "Procedura ordinaria",
+              "Il titolo può essere subordinato a opere da eseguire prima, anche strutturali"
+            ]
+          }
+        ]
+      },
+      "paras": [
+        "In Emilia-Romagna l’oblazione per il permesso in sanatoria è pari al contributo di costruzione in misura doppia, con un minimo di 2.000 euro per nuove costruzioni e ristrutturazioni e di 1.032 euro per gli interventi di recupero. Negli altri casi va da 1.032 a 10.328 euro, ridotti a 516-5.164 euro se c’è la doppia conformità (art. 17 della LR 23/2004). Si aggiungono le spese tecniche."
+      ]
+    },
+    {
+      "h2": "Vendere casa con una difformità",
+      "paras": [
+        "Secondo le Sezioni Unite della Cassazione (sentenza 8230 del 2019) l’atto di vendita è valido se dichiara un titolo edilizio che esiste davvero ed è riferito all’immobile, anche quando l’immobile non è del tutto conforme a quel titolo.",
+        "La **conformità catastale** invece è richiesta a pena di nullità: l’atto deve indicare i dati catastali, le planimetrie e la dichiarazione di conformità allo stato di fatto (art. 29 della legge 52/1985). Le tolleranze vanno dichiarate dal tecnico negli atti di trasferimento. Conviene verificare tutto prima del preliminare: la pagina [Valutazioni immobiliari](/valutazioni-immobiliari/) spiega come lo studio prepara la verifica."
+      ]
+    },
+    {
+      "h2": "Come lavora lo studio",
+      "steps": [
+        {
+          "t": "Accesso agli atti",
+          "d": "Recupero dei titoli edilizi e delle pratiche in Comune e delle planimetrie catastali."
+        },
+        {
+          "t": "Rilievo",
+          "d": "Misure dell’immobile e confronto con i documenti."
+        },
+        {
+          "t": "Strategia",
+          "d": "Tolleranza da dichiarare, sanatoria semplificata, sanatoria ordinaria o ripristino."
+        },
+        {
+          "t": "Pratica e oblazione",
+          "d": "Presentazione allo sportello edilizio e pagamento degli importi dovuti."
+        },
+        {
+          "t": "Catasto",
+          "d": "Aggiornamento delle planimetrie quando serve."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quanto costa una sanatoria?",
+      "a": "Ai costi tecnici si aggiunge l’oblazione stabilita dalla legge: in Emilia-Romagna è pari al contributo di costruzione doppio, con minimi di 2.000 o 1.032 euro secondo l’intervento, oppure da 1.032 a 10.328 euro negli altri casi (art. 17 della LR 23/2004)."
+    },
+    {
+      "q": "Cosa sono le tolleranze costruttive?",
+      "a": "Piccole differenze rispetto al progetto approvato che la legge non considera abusi: il 2% in generale e, per i lavori eseguiti entro il 24 maggio 2024, fino al 6% per le unità sotto i 60 m²."
+    },
+    {
+      "q": "Cosa succede se il Comune non risponde alla sanatoria?",
+      "a": "Per le parziali difformità (art. 36-bis) dopo 45 giorni vale il silenzio-assenso. Per gli abusi totali (art. 36) dopo 60 giorni la domanda si intende respinta."
+    }
+  ],
+  "fonti": [
+    {
+      "t": "DPR 380/2001, art. 36 (accertamento di conformità)",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2001-06-06;380~art36"
+    },
+    {
+      "t": "DPR 380/2001, art. 36-bis (parziali difformità)",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2001-06-06;380~art36bis"
+    },
+    {
+      "t": "DPR 380/2001, art. 9-bis (stato legittimo)",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2001-06-06;380~art9bis"
+    },
+    {
+      "t": "Legge regionale Emilia-Romagna 23/2004, artt. 17 e 19-bis (Demetra)",
+      "url": "https://demetra.regione.emilia-romagna.it/al/articolo?urn=er:assemblealegislativa:legge:2004;23"
+    },
+    {
+      "t": "Legge 52/1985, art. 29 (conformità catastale negli atti)",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1985-02-27;52~art29"
+    }
+  ],
+  "servizi": [
+    "progettazione-direzione-lavori-e-collaudo",
+    "valutazioni-immobiliari"
+  ],
+  "img": "/media/valutazioni/conformita-909.webp",
+  "pubblicata": "2026-10-27",
+  "aggiornata": "2026-10-27"
+}

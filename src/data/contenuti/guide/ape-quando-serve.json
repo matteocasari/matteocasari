@@ -1,0 +1,145 @@
+{
+  "ordine": 90,
+  "slug": "ape-quando-serve",
+  "domanda": "Quando serve l’APE e come si ottiene in Emilia-Romagna?",
+  "breve": "APE: quando serve",
+  "seoTitle": "APE a Mirandola: quando serve e quanto dura | Arch. Casari",
+  "description": "Quando è obbligatorio l’attestato di prestazione energetica, quanto dura, chi lo redige in Emilia-Romagna, perché il sopralluogo è obbligatorio e quali sanzioni si rischiano.",
+  "categoria": "Energia",
+  "inBreve": "L’APE serve per **vendere, donare o affittare** un immobile, per le **nuove costruzioni** e per le **ristrutturazioni importanti** prima dell’agibilità; gli indici energetici vanno riportati anche negli annunci. Vale al massimo **10 anni**. In Emilia-Romagna lo redige un certificatore accreditato, che deve fare il **sopralluogo**: senza sopralluogo l’APE è nullo. L’attestato viene registrato nel sistema regionale SACE.",
+  "punti": [
+    "L’APE va messo a disposizione all’inizio delle trattative e consegnato alla firma.",
+    "Gli annunci di vendita e affitto devono riportare classe e indici energetici.",
+    "Validità massima 10 anni, a condizione di rispettare i controlli sugli impianti termici.",
+    "In Emilia-Romagna il sopralluogo è obbligatorio (DGR 1275/2015).",
+    "Vendere senza APE costa da 3.000 a 18.000 euro di sanzione; affittare senza APE da 300 a 1.800 euro."
+  ],
+  "sezioni": [
+    {
+      "h2": "Quando è obbligatorio",
+      "list": [
+        "Vendita e donazione di un immobile.",
+        "Nuovo contratto di locazione.",
+        "Nuove costruzioni e ristrutturazioni importanti, prima della SCEA di agibilità.",
+        "Annunci immobiliari, che devono riportare la classe e gli indici di prestazione energetica."
+      ]
+    },
+    {
+      "h2": "Quanto dura",
+      "paras": [
+        "L’APE vale al massimo 10 anni (in Emilia-Romagna dalla registrazione). Decade prima se non vengono fatti i controlli di efficienza degli impianti termici: in quel caso perde validità il 31 dicembre dell’anno successivo alla prima scadenza non rispettata. Va rifatto anche dopo lavori che cambiano la prestazione energetica, come un cappotto, nuovi serramenti o un nuovo impianto."
+      ]
+    },
+    {
+      "h2": "Chi lo redige in Emilia-Romagna",
+      "paras": [
+        "Lo redige un certificatore accreditato presso l’organismo regionale (ART-ER); l’accreditamento dura tre anni. La delibera regionale 1275/2015 richiede un **rilievo in sito con sopralluogo obbligatorio**: senza sopralluogo l’attestato è nullo. L’APE viene poi registrato nel sistema regionale SACE e la Regione esegue controlli documentali e ispezioni a campione.",
+        "L’Arch. Matteo Casari è certificatore energetico dal 2016 e redige gli APE per vendite, affitti e fine lavori a Mirandola e nella bassa modenese. Vedi la pagina [Certificazione energetica](/certificazione-energetica/)."
+      ]
+    },
+    {
+      "h2": "Le sanzioni",
+      "table": {
+        "head": [
+          "Caso",
+          "Sanzione (art. 15 del D.Lgs. 192/2005)"
+        ],
+        "rows": [
+          {
+            "celle": [
+              "Vendita senza APE",
+              "Da 3.000 a 18.000 euro"
+            ]
+          },
+          {
+            "celle": [
+              "Nuova costruzione o ristrutturazione importante senza APE",
+              "Da 3.000 a 18.000 euro"
+            ]
+          },
+          {
+            "celle": [
+              "Nuova locazione senza APE",
+              "Da 300 a 1.800 euro"
+            ]
+          },
+          {
+            "celle": [
+              "Annuncio senza indici energetici",
+              "Da 500 a 3.000 euro"
+            ]
+          },
+          {
+            "celle": [
+              "APE non conforme rilasciato dal professionista",
+              "Da 700 a 4.200 euro"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "h2": "Come si ottiene con lo studio",
+      "steps": [
+        {
+          "t": "Documenti",
+          "d": "Planimetrie, dati catastali, libretto dell’impianto termico e informazioni su serramenti e lavori eseguiti."
+        },
+        {
+          "t": "Sopralluogo",
+          "d": "Rilievo dell’involucro e degli impianti, come richiesto dalla normativa regionale."
+        },
+        {
+          "t": "Calcolo",
+          "d": "Calcolo della prestazione energetica e della classe."
+        },
+        {
+          "t": "Registrazione",
+          "d": "Registrazione dell’APE nel sistema SACE e consegna dell’attestato."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Chi deve procurare l’APE?",
+      "a": "Il proprietario che vende o affitta: deve metterlo a disposizione dall’inizio delle trattative e consegnarlo alla firma del contratto, che contiene la clausola con cui l’acquirente o l’inquilino dichiara di averlo ricevuto."
+    },
+    {
+      "q": "Un APE fatto online senza sopralluogo è valido?",
+      "a": "In Emilia-Romagna no: la delibera regionale 1275/2015 richiede il sopralluogo del certificatore e senza sopralluogo l’attestato è nullo."
+    },
+    {
+      "q": "La direttiva europea case green cambia l’APE?",
+      "a": "La direttiva prevede un nuovo APE con scala da A a G, ma al 27 ottobre 2026 l’Italia non l’ha ancora recepita. Gli APE già rilasciati restano validi."
+    }
+  ],
+  "fonti": [
+    {
+      "t": "D.Lgs. 19 agosto 2005 n. 192, art. 6 (obblighi APE)",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-08-19;192~art6"
+    },
+    {
+      "t": "D.Lgs. 192/2005, art. 15 (sanzioni)",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-08-19;192~art15"
+    },
+    {
+      "t": "Regione Emilia-Romagna, DGR 1275/2015 sulla certificazione energetica (PDF)",
+      "url": "https://energia.regione.emilia-romagna.it/documenti/doc2015/DGR_1275_2015.pdf"
+    },
+    {
+      "t": "Regione Emilia-Romagna: normativa regionale sulla certificazione energetica",
+      "url": "https://energia.regione.emilia-romagna.it/riqualificazione-edifici-e-certificazione-energetica/normativa/normativa-regionale/certificazione-energetica"
+    }
+  ],
+  "servizi": [
+    "certificazione-energetica"
+  ],
+  "progetti": [
+    "villetta-classe-a-medolla"
+  ],
+  "img": "/media/progetti/villetta-classe-a-medolla/render-02-1100.webp",
+  "pubblicata": "2026-10-27",
+  "aggiornata": "2026-10-27",
+  "volatile": "Il recepimento della direttiva europea sulle prestazioni energetiche degli edifici (EPBD 2024/1275) cambierà il formato dell’APE. Questa guida è aggiornata al 27 ottobre 2026."
+}

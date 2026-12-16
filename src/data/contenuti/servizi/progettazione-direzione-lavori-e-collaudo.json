@@ -1,0 +1,129 @@
+{
+  "ordine": 10,
+  "slug": "progettazione-direzione-lavori-e-collaudo",
+  "nav": "Progettazione e direzione lavori",
+  "name": "Progettazione, direzione lavori e collaudo",
+  "serviceType": "Progettazione architettonica e direzione lavori",
+  "h1": "Progettazione, direzione lavori e *collaudo* a Mirandola",
+  "seoTitle": "Progettazione e direzione lavori a Mirandola | Arch. Casari",
+  "description": "Architettura a tutte le scale nella bassa modenese: studi di fattibilità, PDC, SCIA, CIL, autorizzazioni paesaggistiche, direzione lavori generale e specialistica, collaudi. Studio Arch. Matteo Casari, Mirandola.",
+  "hero": "/media/progettazione/schizzo-1100.webp",
+  "card": "/media/progettazione/schizzo-1100.webp",
+  "short": "Architettura a tutte le scale, dalle pratiche edilizie (PDC, SCIA, CIL, sanatorie) alla direzione lavori e ai collaudi in corso d’opera.",
+  "lead": "Lo studio di architettura **Matteo Casari Architetto** di Mirandola si occupa di **architettura a tutte le scale** – studi di fattibilità, progettazione paesaggistica, interni, restauro – offrendo servizi professionali che vanno **dalla progettazione alla realizzazione delle opere**.",
+  "tags": [
+    "Pratiche edilizie",
+    "Direzione lavori",
+    "Collaudi",
+    "Restauro"
+  ],
+  "blocks": [
+    {
+      "type": "split",
+      "eyebrow": "Progettazione",
+      "title": "Dal permesso di costruire all’agibilità",
+      "paras": [
+        "Lo studio redige tutte le pratiche necessarie a costruire, ristrutturare o regolarizzare un immobile e segue l’iter con gli enti fino alla richiesta di **abitabilità/agibilità**."
+      ],
+      "list": [
+        "Permessi di Costruire (PDC)",
+        "S.C.I.A. e C.I.L.",
+        "Accertamenti di conformità",
+        "Autorizzazioni paesaggistiche",
+        "Vincolo idrogeologico",
+        "Richiesta di abitabilità e agibilità"
+      ],
+      "img": "/media/progettazione/progetti-edili-456.webp",
+      "contain": true
+    },
+    {
+      "type": "text",
+      "title": "La direzione lavori",
+      "paras": [
+        "Le attività di **direzione lavori** iniziano già alla conclusione delle fasi di progettazione, con la verifica della completezza e dell’adeguatezza dei documenti progettuali rispetto alle normative in vigore. Questa fase comprende l’analisi critica della documentazione e la supervisione dello sviluppo dei progetti costruttivi, con particolare attenzione al **cost control**; la verifica dei documenti d’appalto conclude la progettazione.",
+        "In fase di realizzazione le opere di tutte le categorie (edili, strutturali, impiantistiche, facciate, acustica, certificazione ambientale) vengono realizzate dai professionisti incaricati delle **direzioni lavori specialistiche**, sotto la direzione e la responsabilità del Direttore Lavori. Lo studio propone sia la **direzione lavori generale** sia le direzioni specialistiche e l’assistenza ai collaudi."
+      ]
+    },
+    {
+      "type": "cards",
+      "eyebrow": "Cosa comprende",
+      "title": "Il servizio di direzione lavori, punto per punto",
+      "cols": 3,
+      "items": [
+        {
+          "title": "Supervisione tecnica e normativa",
+          "text": "Sorveglianza costante in tutte le fasi costruttive, per un’esecuzione a regola d’arte e conforme al progetto e agli accordi contrattuali. Riunioni settimanali programmate con verbali condivisi."
+        },
+        {
+          "title": "Rapporti con gli enti",
+          "text": "Gestione dei rapporti con enti pubblici e pubbliche amministrazioni per gli adempimenti tecnico-amministrativi connessi all’incarico."
+        },
+        {
+          "title": "Controllo dei materiali",
+          "text": "Verifica delle schede tecniche delle forniture e delle modalità di esecuzione; se necessario campionature, prove di laboratorio o visite negli stabilimenti di produzione."
+        },
+        {
+          "title": "Non conformità e varianti",
+          "text": "Analisi delle non conformità, interventi per eliminare difetti progettuali o esecutivi e valutazione comparativa delle soluzioni tecniche."
+        },
+        {
+          "title": "Tempi, costi e contabilità",
+          "text": "Programmazione delle fasi e verifica dello stato di avanzamento secondo il cronoprogramma, contabilità di cantiere, certificati di avanzamento lavori e coordinamento dei progettisti."
+        },
+        {
+          "title": "Fine lavori e agibilità",
+          "text": "Assistenza ai collaudi, documentazione “as built”, certificazioni strutturali e al fuoco, pratiche per abitabilità/agibilità e CPI, verbali di ultimazione e chiusura contabile."
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "title": "Il collaudo in corso d’opera",
+      "intro": [
+        "Lo studio ha un’esperienza quinquennale nel collaudo. Il compito del collaudatore in corso d’opera è:"
+      ],
+      "items": [
+        "verificare che la struttura progettata corrisponda a quella realizzata, con ispezioni nelle varie fasi costruttive;",
+        "controllare i certificati delle prove sui materiali strutturali impiegati;",
+        "esaminare le indagini realizzate per il progetto, come quella geotecnica;",
+        "verificare che tutti gli elementi strutturali superino le verifiche di legge;",
+        "imporre nuove prove o verifiche in caso di dubbi sulla bontà della realizzazione."
+      ],
+      "outro": [
+        "Le consulenze sul collaudo riguardano **collaudi amministrativi**, **collaudi tecnico-funzionali** e **collaudi delle strutture in calcestruzzo, legno o acciaio**."
+      ],
+      "img": "/media/progettazione/collaudo-512.webp"
+    },
+    {
+      "type": "gallery",
+      "title": "In cantiere",
+      "images": [
+        "/media/progettazione/sopralluogo-488.webp",
+        "/media/progettazione/tecnici-cantiere-620.webp",
+        "/media/progettazione/cantiere-tramonto-800.webp",
+        "/media/progettazione/gru-cantiere-380.webp"
+      ],
+      "layout": "grid"
+    }
+  ],
+  "cta": "Hai un progetto da avviare o un cantiere da seguire?",
+  "faq": [
+    {
+      "q": "Quali pratiche edilizie segue lo studio?",
+      "a": "Permessi di Costruire (PDC), SCIA, CIL, accertamenti di conformità, autorizzazioni paesaggistiche, vincolo idrogeologico e richiesta di abitabilità/agibilità."
+    },
+    {
+      "q": "Lo studio fa anche direzione lavori?",
+      "a": "Sì: direzione lavori generale e direzioni specialistiche, con riunioni settimanali, controllo di materiali, tempi e costi, contabilità di cantiere e assistenza fino al collaudo e alla chiusura dei lavori."
+    },
+    {
+      "q": "Che tipi di collaudo vengono seguiti?",
+      "a": "Collaudi amministrativi, tecnico-funzionali e collaudi delle strutture in calcestruzzo, legno o acciaio, anche in corso d’opera."
+    }
+  ],
+  "progetti": [
+    "cimitero-motta-cavezzo",
+    "dehor-chiosco-kakao-san-felice-sul-panaro",
+    "muro-di-cinta-via-smerieri-mirandola"
+  ]
+}

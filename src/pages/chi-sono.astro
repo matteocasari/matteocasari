@@ -1,4 +1,5 @@
 ---
+import pagine from "../data/contenuti/pagine.json";
 import Base from "../layouts/Base.astro";
 import PageHero from "../components/PageHero.astro";
 import Img from "../components/Img.astro";
@@ -40,15 +41,15 @@ const videoSchema = intervista.map((x) => ({
 ---
 
 <Base
-  title="Chi sono: Arch. Matteo Casari, architetto a Mirandola"
-  description="Matteo Casari, architetto nato a Mirandola nel 1978: da geometra ad architetto, laurea a Firenze, studio dal 2008, tecnico competente in acustica, coordinatore della sicurezza, garden designer, CTU e consigliere dell'Ordine degli Architetti di Modena."
+  title={pagine.chiSono.seo.titolo}
+  description={pagine.chiSono.seo.descrizione}
   image="chi-sono/ritratto"
   overlay
   crumbs={crumbs}
   pageType="AboutPage"
   schema={[about, ...videoSchema, faqPage("/chi-sono/", faqGenerali)]}
 >
-  <PageHero image="chi-sono/ritratto" split contain={false} position="50% 6%" eyebrow="Chi sono" title="Matteo Casari, *architetto*" text="Studio di architettura in Mirandola: una storia professionale che affonda le radici nel cuore della bassa modenese." crumbs={crumbs}>
+  <PageHero image={pagine.chiSono.hero.immagine} split contain={false} position="50% 6%" eyebrow={pagine.chiSono.hero.etichetta} title={pagine.chiSono.hero.titolo} text={pagine.chiSono.hero.testo} crumbs={crumbs}>
     <div class="mt-7 flex flex-wrap gap-3">
       <a href={site.cv} rel="noopener" target="_blank" class="btn btn-primary">Scarica il curriculum (PDF)</a>
     </div>

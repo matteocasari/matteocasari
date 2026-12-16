@@ -1,0 +1,60 @@
+{
+  "ordine": 60,
+  "slug": "certificazione-energetica",
+  "nav": "Certificazione energetica (APE)",
+  "name": "Certificazione energetica (APE)",
+  "serviceType": "Attestato di Prestazione Energetica",
+  "h1": "Certificazione energetica: *Attestato di Prestazione Energetica* (APE)",
+  "seoTitle": "Certificazione energetica APE a Mirandola | Arch. Matteo Casari",
+  "description": "Attestato di Prestazione Energetica (APE) per vendita, affitto e ristrutturazione a Mirandola e in provincia di Modena: certificatore energetico iscritto, normativa Emilia-Romagna.",
+  "hero": "/media/energia/classi-720.webp",
+  "heroSplit": true,
+  "card": "/media/energia/classi-720.webp",
+  "short": "Attestati di Prestazione Energetica (APE) per vendita, affitto e ristrutturazione, secondo la normativa dell’Emilia-Romagna.",
+  "lead": "L’**Attestato di Prestazione Energetica (APE)** fa conoscere in modo sintetico all’acquirente, all’affittuario o al proprietario le caratteristiche energetiche del “sistema edificio-impianto”, confrontandole con le prestazioni di un edificio efficiente (classi A+, A, B).",
+  "tags": [
+    "APE",
+    "Vendita e affitto",
+    "Classe energetica",
+    "Emilia-Romagna"
+  ],
+  "blocks": [
+    {
+      "type": "split",
+      "eyebrow": "A cosa serve",
+      "title": "Una scelta più consapevole, costi di gestione chiari",
+      "paras": [
+        "Un edificio dotato di APE permette di compiere una **scelta più consapevole** al momento dell’acquisto, dell’affitto o della ristrutturazione e di valutare su base standard i **costi di gestione** legati al riscaldamento.",
+        "L’APE è redatto in base alle direttive europee **2002/91/CE** e **2010/31/UE**, recepite in Italia dal **D.Lgs. 192/2005** e successivi fino alla **Legge 90/2013**. In Emilia-Romagna, come in altre Regioni che hanno legiferato in materia, è in vigore la normativa regionale."
+      ],
+      "img": "/media/energia/ape-emilia-romagna-560.webp",
+      "contain": true
+    },
+    {
+      "type": "split",
+      "eyebrow": "Quando è obbligatorio",
+      "title": "I casi in cui serve l’APE",
+      "paras": [
+        "Pratiche di certificazione energetica per la classificazione degli immobili, necessarie per la **vendita** e l’**affitto**, per le nuove costruzioni e le ristrutturazioni importanti e per accedere alle detrazioni. Matteo Casari è **certificatore energetico** e membro del gruppo di lavoro “Certificazione Energetica” della Federazione degli Ordini degli Architetti dell’Emilia-Romagna."
+      ],
+      "img": "/media/energia/casi-ape-414.webp",
+      "contain": true,
+      "reverse": true
+    }
+  ],
+  "cta": "Ti serve l’APE per vendere o affittare un immobile?",
+  "faq": [
+    {
+      "q": "Quando serve l’Attestato di Prestazione Energetica?",
+      "a": "Per vendere o affittare un immobile, per le nuove costruzioni e le ristrutturazioni importanti: l’APE descrive le caratteristiche energetiche del sistema edificio-impianto."
+    },
+    {
+      "q": "Quale normativa si applica in Emilia-Romagna?",
+      "a": "L’APE segue le direttive europee 2002/91/CE e 2010/31/UE e il D.Lgs. 192/2005 fino alla L. 90/2013; in Emilia-Romagna vale la specifica normativa regionale."
+    },
+    {
+      "q": "Chi redige l’APE?",
+      "a": "Un certificatore energetico abilitato: l’Arch. Matteo Casari è certificatore energetico e lavora a Mirandola e in provincia di Modena."
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 ---
+import pagine from "../../data/contenuti/pagine.json";
 import Base from "../../layouts/Base.astro";
 import PageHero from "../../components/PageHero.astro";
 import ProjectStack from "../../components/ui/project-stack";
@@ -36,15 +37,15 @@ const stackCards = [...progetti.filter((p) => p.home), ...progetti.filter((p) =>
 ---
 
 <Base footerCta={false}
-  title="Progetti: restauri, opere pubbliche, eventi | Arch. Casari"
-  description="I progetti dello studio Matteo Casari di Mirandola: restauro del Cippo Tre Martiri, cimitero di San Possidonio, Villa Molza, villette in X-LAM, dehor, concorsi, piani di sicurezza per eventi e studi acustici."
+  title={pagine.progetti.seo.titolo}
+  description={pagine.progetti.seo.descrizione}
   image="progetti/rotonda-mirandola/render-01"
   overlay
   crumbs={crumbs}
   pageType="CollectionPage"
   schema={[list]}
 >
-  <PageHero image="progetti/rotonda-mirandola/render-01" eyebrow="Progetti" title="Vent’anni di lavoro *nella bassa modenese*" text={`${progetti.length} progetti e ${foto} immagini originali: restauri e opere pubbliche, architettura e urbanistica, studi, manifestazioni, acustica, cantieri e concorsi.`} crumbs={crumbs} fullMobile />
+  <PageHero image={pagine.progetti.hero.immagine} eyebrow={pagine.progetti.hero.etichetta} title={pagine.progetti.hero.titolo} text={pagine.progetti.hero.testo.replace("{progetti}", String(progetti.length)).replace("{foto}", String(foto))} crumbs={crumbs} fullMobile />
 
   <!-- Barra filtri (sotto la hero) + pila di card filtrabile per categoria -->
   <div style="--color-background:#ffffff;--color-foreground:#0a0a0a;--color-muted-foreground:#4b4b4b;--color-border:#e6e4e0">

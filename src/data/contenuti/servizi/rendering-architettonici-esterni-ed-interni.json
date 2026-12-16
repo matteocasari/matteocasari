@@ -1,0 +1,89 @@
+{
+  "ordine": 30,
+  "slug": "rendering-architettonici-esterni-ed-interni",
+  "nav": "Rendering architettonici",
+  "name": "Rendering architettonici",
+  "serviceType": "Rendering architettonico e modellazione 3D",
+  "h1": "Rendering architettonici *emozionali* per presentare i progetti",
+  "seoTitle": "Rendering architettonici a Mirandola | Arch. Matteo Casari",
+  "description": "Render fotorealistici, modellazione 3D, render 360° e fotomontaggi in alta qualità per studi di architettura e privati: progetti più chiari, più vendibili, con risparmio di tempo e denaro.",
+  "hero": "/media/progetti/villette-bassa-modenese/render-03-1100.webp",
+  "card": "/media/progetti/villette-bassa-modenese/render-08-1100.webp",
+  "short": "Render fotorealistici, modellazione 3D, render 360° e fotomontaggi in alta qualità per presentare un progetto prima che esista.",
+  "lead": "Lo studio di architettura dell’**Arch. Matteo Casari** a Mirandola offre **render fotorealistici, modellazione 3D, render 360°, fotomontaggi** e render 3D in alta qualità: siamo specializzati nella presentazione efficace dei progetti, per aiutare studi di architettura e privati a ottenere un prodotto **più facilmente vendibile** e di maggiore appeal visivo, risparmiando tempo e denaro.",
+  "tags": [
+    "Render fotorealistici",
+    "Modellazione 3D",
+    "Render 360°",
+    "Fotomontaggi"
+  ],
+  "blocks": [
+    {
+      "type": "split",
+      "eyebrow": "Perché un rendering",
+      "title": "L’evoluzione della progettualità in ottica tecnologica",
+      "paras": [
+        "L’architettura è in continua evoluzione grazie al supporto tecnologico. I **rendering architettonici** sono tra gli strumenti più utili e apprezzati, sia dal progettista sia dal cliente finale, per **coinvolgere emotivamente** chi deve scegliere.",
+        "Sono la **naturale evoluzione dei disegni di progetto**: piante e prospetti indicano dimensioni, superfici e altezze ma lasciano troppo spazio alla fantasia e non sono abbastanza chiari per i non addetti ai lavori. Il render mostra come il progetto si presenterà davvero."
+      ],
+      "img": "/media/rendering/evoluzione-1100.webp",
+      "contain": true
+    },
+    {
+      "type": "gallery",
+      "title": "Studi di villette nella bassa modenese",
+      "caption": "Render di studio per case unifamiliari e bifamiliari, 2024/25.",
+      "images": [
+        "/media/progetti/villette-bassa-modenese/render-01-1100.webp",
+        "/media/progetti/villette-bassa-modenese/render-05-1100.webp",
+        "/media/progetti/villette-bassa-modenese/render-11-1100.webp",
+        "/media/progetti/villette-bassa-modenese/render-16-1100.webp",
+        "/media/progetti/villette-bassa-modenese/render-19-1100.webp",
+        "/media/progetti/villette-bassa-modenese/render-21-1024.webp"
+      ],
+      "layout": "triptych"
+    },
+    {
+      "type": "videos",
+      "title": "Rendering in movimento",
+      "intro": "Rendering realizzati da Felicetto Francesco – architettura-laformadellacqua.com, collaboratori dello studio.",
+      "items": [
+        {
+          "id": "zO_IKqQs_7E",
+          "thumb": "/media/video/rendering-1-480.webp",
+          "title": "Video rendering architettonico 1"
+        },
+        {
+          "id": "JMqm1wwRbgs",
+          "thumb": "/media/video/rendering-2-480.webp",
+          "title": "Video rendering architettonico 2"
+        },
+        {
+          "id": "IOzSuFwu6U8",
+          "thumb": "/media/video/rendering-3-480.webp",
+          "title": "Video rendering architettonico 3"
+        }
+      ]
+    }
+  ],
+  "cta": "Vuoi vedere il tuo progetto prima di costruirlo?",
+  "faq": [
+    {
+      "q": "Che tipo di rendering realizzate?",
+      "a": "Render fotorealistici di esterni e interni, modellazione 3D, render 360°, fotomontaggi e video in alta qualità."
+    },
+    {
+      "q": "A chi si rivolge il servizio?",
+      "a": "A privati e a studi di architettura che vogliono presentare un progetto in modo chiaro, coinvolgente e più facilmente vendibile."
+    },
+    {
+      "q": "Perché un render invece dei soli disegni?",
+      "a": "Piante e prospetti danno le misure ma lasciano spazio all’immaginazione; il render mostra come apparirà davvero il progetto, aiuta a decidere e fa risparmiare tempo e denaro."
+    }
+  ],
+  "progetti": [
+    "studi-villette-bassa-modenese",
+    "hotel-per-non-vedenti-san-felice-sul-panaro",
+    "uffici-medolla"
+  ]
+}

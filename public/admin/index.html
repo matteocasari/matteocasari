@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Pannello del sito · Matteo Casari Architetto</title>
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <style>
+    /* Pannello nei colori e nel carattere del sito (rosso del logo #c21c41, Montserrat),
+       con testi e pulsanti un po' più grandi per leggere meglio. Solo variabili di Sveltia CMS. */
+    @font-face { font-family: 'Montserrat Casari'; src: url('/admin/fonts/montserrat.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+    :root:root,
+    :root:root[data-theme] {
+      --sui-base-hue: 345;
+      --sui-font-family-default: 'Montserrat Casari', system-ui, sans-serif;
+      --sui-font-size-x-small: 13px;
+      --sui-font-size-small: 15px;
+      --sui-font-size-default: 16px;
+      --sui-font-size-large: 18px;
+      --sui-font-size-x-large: 22px;
+      --sui-control-medium-height: 40px;
+      --sui-checkbox-height: 22px;
+    }
+    /* selettore rinforzato: le regole del tema chiaro di Sveltia arrivano dopo questo stile */
+    :root:root:not([data-theme='dark']) {
+      --sui-primary-accent-color: #c21c41;
+      --sui-primary-accent-color-light: #d8345a;
+      --sui-primary-accent-color-dark: #9e1735;
+      --sui-primary-accent-color-text: #9e1735;
+    }
+    /* i suggerimenti sotto i campi un po' più leggibili */
+    [data-field-type] .hint, [data-field-type] [id$='-hint'] { font-size: 14px; line-height: 1.45; }
+  </style>
+</head>
+<body>
+  <!-- Sveltia CMS 5: legge /admin/config.yml -->
+  <script src="https://unpkg.com/@sveltia/cms@5.9.0/dist/sveltia-cms.js"></script>
+  <script>
+    // pagina "Guida" dentro il pannello: come si usa, sempre a portata di mano
+    window.CMS?.registerCustomPage({
+      id: 'guida',
+      label: 'Guida',
+      icon: 'menu_book',
+      url: '/admin/guida.html',
+    });
+  </script>
+</body>
+</html>

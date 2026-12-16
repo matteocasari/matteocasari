@@ -1,4 +1,5 @@
 ---
+import pagine from "../data/contenuti/pagine.json";
 import Base from "../layouts/Base.astro";
 import { collaborazioni } from "../data/site";
 const crumbs = [{ name: "Link e collaborazioni", path: "/link-e-collaborazioni/" }];
@@ -9,7 +10,7 @@ const groups = [
 ];
 ---
 
-<Base title="Link utili e collaborazioni | Arch. Matteo Casari" description="Professionisti con cui collabora lo studio di architettura Matteo Casari di Mirandola, enti di riferimento e link utili per l'edilizia." crumbs={crumbs}>
+<Base title={pagine.link.seo.titolo} description={pagine.link.seo.descrizione} crumbs={crumbs}>
   <section class="container-site py-10 md:py-14">
     <p class="eyebrow mb-3">Rete</p>
     <h1 class="text-h1 max-w-3xl">Link utili e <em>collaborazioni</em></h1>

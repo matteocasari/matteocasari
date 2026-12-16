@@ -1,0 +1,76 @@
+{
+  "ordine": 30,
+  "slug": "architetto-o-geometra",
+  "domanda": "Architetto o geometra: chi scegliere per ristrutturare casa?",
+  "breve": "Architetto o geometra",
+  "seoTitle": "Architetto o geometra per ristrutturare casa? | Arch. Casari",
+  "description": "Le competenze di architetti e geometri secondo la legge, quando serve l’architetto e perché per molte pratiche edilizie sono abilitati entrambi.",
+  "categoria": "Scegliere il professionista",
+  "inBreve": "Per molte pratiche edilizie di una casa sono abilitati sia il geometra sia l’architetto. Le differenze stanno nei limiti di legge: il geometra può progettare solo **costruzioni civili di modesta entità**, mentre l’architetto può progettare edifici di qualsiasi dimensione ed è l’unico, insieme all’ingegnere per la parte tecnica, abilitato agli interventi su **edifici di interesse storico e artistico**. Se l’intervento cambia gli spazi o la struttura, conta anche la formazione progettuale.",
+  "punti": [
+    "Le competenze del geometra sono definite dal R.D. 274/1929: costruzioni civili di modesta entità.",
+    "Le competenze dell’architetto sono definite dal R.D. 2537/1925: edilizia civile senza limiti di dimensione.",
+    "Gli interventi su edifici vincolati e di rilevante carattere artistico spettano all’architetto.",
+    "Per pratiche come CILA, catasto o APE spesso sono abilitati entrambi.",
+    "L’Arch. Matteo Casari ha entrambe le formazioni: diploma da geometra e laurea in Architettura."
+  ],
+  "sezioni": [
+    {
+      "h2": "Cosa dice la legge",
+      "paras": [
+        "Le competenze del geometra derivano dal Regio Decreto 274 del 1929, che le limita alle costruzioni civili di modesta entità. La giurisprudenza ha nel tempo escluso dai geometri la progettazione di strutture complesse in cemento armato.",
+        "L’architetto, secondo il Regio Decreto 2537 del 1925, progetta opere di edilizia civile senza limiti di dimensione. L’art. 52 riserva agli architetti le opere di edilizia civile che presentano rilevante carattere artistico e il restauro degli edifici vincolati."
+      ]
+    },
+    {
+      "h2": "Quando conviene un architetto",
+      "list": [
+        "Quando l’intervento cambia la distribuzione degli spazi, le aperture o le facciate.",
+        "Quando l’edificio è vincolato o di valore storico, come una villa o un centro storico.",
+        "Quando servono progetto architettonico, interni e direzione lavori con un solo referente.",
+        "Quando l’intervento richiede competenze collegate: acustica, energia, sicurezza, bonus."
+      ]
+    },
+    {
+      "h2": "Due formazioni nello stesso studio",
+      "paras": [
+        "L’Arch. Matteo Casari si è diplomato all’I.T.G. Guarini di Modena e si è laureato in Architettura all’Università di Firenze nel 2004. Unisce la pratica tecnica di cantiere alla progettazione: lo studio ha seguito restauri come quello del [Cippo Tre Martiri a Cavezzo](/progetti/restauro-cippo-tre-martiri-cavezzo/), opere pubbliche come il [cimitero di San Possidonio](/progetti/cimitero-san-possidonio/) e il progetto di restauro di [Villa Molza](/progetti/villa-molza-bomporto/)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Un geometra può progettare una casa?",
+      "a": "Sì, se si tratta di una costruzione civile di modesta entità. Per edifici più complessi, vincolati o di valore storico la legge riserva la progettazione ad architetti e ingegneri."
+    },
+    {
+      "q": "Chi può presentare una CILA?",
+      "a": "Un tecnico abilitato iscritto al proprio albo: architetto, ingegnere, geometra o perito edile, nei limiti delle rispettive competenze."
+    },
+    {
+      "q": "Il restauro di un edificio vincolato chi lo progetta?",
+      "a": "L’architetto. L’art. 52 del R.D. 2537/1925 riserva agli architetti il restauro degli edifici di interesse storico e artistico, salvo la parte tecnica che può essere svolta anche dall’ingegnere."
+    }
+  ],
+  "fonti": [
+    {
+      "t": "R.D. 11 febbraio 1929 n. 274 (regolamento della professione di geometra)",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1929-02-11;274"
+    },
+    {
+      "t": "R.D. 23 ottobre 1925 n. 2537, art. 52 (professioni di ingegnere e architetto)",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1925-10-23;2537"
+    }
+  ],
+  "servizi": [
+    "progettazione-direzione-lavori-e-collaudo"
+  ],
+  "progetti": [
+    "cimitero-motta-cavezzo",
+    "restauro-cippo-tre-martiri-cavezzo",
+    "villa-molza-bomporto"
+  ],
+  "img": "/media/progetti/palazzina-via-tassi/render-04-1066.webp",
+  "pubblicata": "2026-10-27",
+  "aggiornata": "2026-10-27"
+}

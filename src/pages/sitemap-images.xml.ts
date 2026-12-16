@@ -1,3 +1,4 @@
+import { articoli } from "../lib/blog";
 // Sitemap immagini: le foto originali di ogni pagina, con didascalia (Google Images)
 import type { APIRoute } from "astro";
 import { getCollection } from "astro:content";
@@ -20,7 +21,7 @@ const blockImgs = (b: Block): string[] => {
 };
 export const GET: APIRoute = async () => {
   const S = site.url;
-  const posts = await getCollection("blog");
+  const posts = await articoli();
   const pages: [string, string[]][] = [
     ["/", ["home/architettura", "chi-sono/ritratto", "sistemi/lsf-01", "sistemi/isotex-01", ...servizi.slice(0, 3).map((s) => s.card), ...progetti.filter((p) => p.home).map((p) => p.cover), ...metodo.map((m) => m.img)]],
     ["/servizi/", ["home/mappa-servizi", ...servizi.map((s) => s.card)]],

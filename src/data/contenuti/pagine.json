@@ -1,0 +1,183 @@
+{
+  "home": {
+    "seo": {
+      "titolo": "Studio di architettura a Mirandola | Arch. Matteo Casari",
+      "descrizione": "Studio di architettura a Mirandola (MO) dell'Arch. Matteo Casari: progettazione e direzione lavori, interni, rendering, acustica, Sisma Bonus, APE, sicurezza cantieri, giardini e valutazioni immobiliari."
+    },
+    "hero": {
+      "riga1": "Studio di architettura",
+      "riga2": "a Mirandola",
+      "testo": "Progettazione e direzione lavori, interni, acustica, energia e sicurezza nei cantieri, dal primo sopralluogo al collaudo, nella bassa modenese.",
+      "bottone": "Guarda i progetti",
+      "frase": "Dal progetto al cantiere, un solo *interlocutore* per l’intera opera."
+    },
+    "servizi": {
+      "etichetta": "Servizi",
+      "titolo": "Un unico studio, *dal progetto al collaudo*",
+      "testo": "Lo studio opera in ambiti diversi ma collegati: chi progetta conosce anche l’acustica, l’energia, la sicurezza del cantiere e le pratiche per i bonus. Per il cliente significa un solo interlocutore.",
+      "carosello": [
+        {
+          "immagine": "/media/progettazione/cantiere-tramonto-800.webp",
+          "titolo": "Progettazione e direzione lavori",
+          "dettaglio": "Pratiche edilizie, cantiere e collaudo"
+        },
+        {
+          "immagine": "/media/interni/sala-da-pranzo-1100.webp",
+          "titolo": "Architettura d’interni",
+          "dettaglio": "Arredi su misura, servizio chiavi in mano"
+        },
+        {
+          "immagine": "/media/progetti/villette-bassa-modenese/render-08-1100.webp",
+          "titolo": "Rendering architettonici",
+          "dettaglio": "Immagini fotorealistiche e modellazione 3D"
+        },
+        {
+          "immagine": "/media/acustica/fonometro-400.webp",
+          "titolo": "Acustica",
+          "dettaglio": "Impatto, clima e requisiti passivi"
+        },
+        {
+          "immagine": "/media/sicurezza/casco-300.webp",
+          "titolo": "Sicurezza nei cantieri",
+          "dettaglio": "Coordinamento in progettazione ed esecuzione"
+        },
+        {
+          "immagine": "/media/giardini/percorso-836.webp",
+          "titolo": "Giardini e garden design",
+          "dettaglio": "Dal concept alla direzione lavori"
+        },
+        {
+          "immagine": "/media/valutazioni/edifici-1000.webp",
+          "titolo": "Valutazioni immobiliari",
+          "dettaglio": "Stime di mercato e conformità"
+        },
+        {
+          "immagine": "/media/eventi/piazza-concerto-800.webp",
+          "titolo": "Pubblico spettacolo ed eventi",
+          "dettaglio": "Piani di sicurezza per il pubblico"
+        }
+      ],
+      "domanda": "Acustica, Sisma Bonus, APE, sicurezza, giardini…",
+      "bottone": "Vedi tutti i servizi"
+    },
+    "progetti": {
+      "etichetta": "Progetti",
+      "titolo": "Restauri, opere pubbliche e *nuove architetture*",
+      "domanda": "Villa Molza, concorsi, eventi, cantieri post-sisma…",
+      "bottone": "Esplora il portfolio"
+    },
+    "chiSono": {
+      "etichetta": "Chi sono",
+      "titolo": "Architetto, nato e cresciuto *nella bassa modenese*",
+      "testo": "Mi chiamo **Matteo Casari**, sono nato a Mirandola nel 1978 e mi sono laureato in Architettura a Firenze nel 2004. Nel 2008 ho aperto il mio studio a San Felice sul Panaro; dal 2015 la sede è a **Mirandola**. Dal 2025 sono **consigliere dell’Ordine degli Architetti della Provincia di Modena**.",
+      "foto": "/media/chi-sono/ritratto-382.webp",
+      "bottone": "Conosci lo studio"
+    },
+    "sistemi": {
+      "etichetta": "Sistemi costruttivi",
+      "titolo": "Light Steel Frame e Isotex: *costruire meglio*",
+      "testo": "Strutture leggere in acciaio zincato e pareti monolitiche in blocchi cassero di legno cemento: tempi di cantiere più brevi, isolamento continuo e ottima risposta sismica.",
+      "bottone": "Scopri i sistemi",
+      "fotoLsf": "/media/sistemi/lsf-01-1017.webp",
+      "fotoIsotex": "/media/sistemi/isotex-01-695.webp"
+    },
+    "blog": {
+      "etichetta": "Blog",
+      "titolo": "Approfondimenti e *Skypass,* il primo romanzo"
+    },
+    "faq": {
+      "domanda": "Preventivi, sede dello studio, qualifiche…",
+      "bottone": "Leggi tutte le domande"
+    }
+  },
+  "servizi": {
+    "seo": {
+      "titolo": "Servizi di architettura a Mirandola | Arch. Matteo Casari",
+      "descrizione": "Progettazione e direzione lavori, interni, rendering, Sisma Bonus, acustica, APE, giardini, sicurezza nei cantieri, valutazioni immobiliari e piani di sicurezza per eventi: i servizi dello studio di Mirandola."
+    },
+    "hero": {
+      "etichetta": "Servizi",
+      "titolo": "Tutti i servizi dello studio, *un solo interlocutore*",
+      "testo": "Lo studio di architettura in Mirandola **Matteo Casari Architetto** opera in diversificati ambiti di intervento: dalla progettazione urbanistica e architettonica all’acustica, dalla direzione lavori alla certificazione energetica.",
+      "immagine": "/media/home/mappa-servizi-885.webp"
+    }
+  },
+  "progetti": {
+    "seo": {
+      "titolo": "Progetti: restauri, opere pubbliche, eventi | Arch. Casari",
+      "descrizione": "I progetti dello studio Matteo Casari di Mirandola: restauro del Cippo Tre Martiri, cimitero di San Possidonio, Villa Molza, villette in X-LAM, dehor, concorsi, piani di sicurezza per eventi e studi acustici."
+    },
+    "hero": {
+      "etichetta": "Progetti",
+      "titolo": "Vent’anni di lavoro *nella bassa modenese*",
+      "testo": "{progetti} progetti e {foto} immagini originali: restauri e opere pubbliche, architettura e urbanistica, studi, manifestazioni, acustica, cantieri e concorsi.",
+      "immagine": "/media/progetti/rotonda-mirandola/render-01-1600.webp"
+    }
+  },
+  "blog": {
+    "seo": {
+      "titolo": "Blog: sisma, acustica, energia e Skypass | Arch. Casari",
+      "descrizione": "Il blog dell'architetto Matteo Casari: video-articoli su Sisma Bonus, ricostruzione, acustica, APE e sistemi costruttivi nella bassa modenese, interviste e notizie su Skypass, il suo primo romanzo."
+    },
+    "hero": {
+      "etichetta": "Blog",
+      "titolo": "Approfondimenti, interviste e *Skypass*",
+      "testo": "Sisma Bonus, ricostruzione, acustica, energia e sistemi costruttivi spiegati in brevi video dall’Arch. Matteo Casari, le interviste e le notizie sul suo romanzo d’esordio.",
+      "immagine": "/media/blog/skypass-494.webp"
+    }
+  },
+  "guide": {
+    "seo": {
+      "titolo": "Guide: pratiche edilizie, bonus, APE, acustica | Arch. Casari",
+      "descrizione": "Risposte chiare dell'Arch. Matteo Casari di Mirandola alle domande più frequenti: costi dell'architetto, CILA e SCIA, sanatorie, APE, acustica, bonus edilizi 2026, sicurezza in cantiere ed eventi."
+    },
+    "hero": {
+      "etichetta": "Guide",
+      "titolo": "Le risposte alle domande *più frequenti*",
+      "testo": "Costi, pratiche edilizie, sanatorie, APE, acustica, bonus, sicurezza ed eventi: spiegati in modo semplice dall’Arch. Matteo Casari, con le norme di riferimento e la data di aggiornamento.",
+      "immagine": "/media/progettazione/schizzo-1100.webp"
+    }
+  },
+  "chiSono": {
+    "seo": {
+      "titolo": "Chi sono: Arch. Matteo Casari, architetto a Mirandola",
+      "descrizione": "Matteo Casari, architetto nato a Mirandola nel 1978: da geometra ad architetto, laurea a Firenze, studio dal 2008, tecnico competente in acustica, coordinatore della sicurezza, garden designer, CTU e consigliere dell'Ordine degli Architetti di Modena."
+    },
+    "hero": {
+      "etichetta": "Chi sono",
+      "titolo": "Matteo Casari, *architetto*",
+      "testo": "Studio di architettura in Mirandola: una storia professionale che affonda le radici nel cuore della bassa modenese.",
+      "immagine": "/media/chi-sono/ritratto-382.webp"
+    }
+  },
+  "domande": {
+    "seo": {
+      "titolo": "Domande frequenti: architetto a Mirandola | Arch. Matteo Casari",
+      "descrizione": "Costi dell'architetto, CILA e SCIA, sanatorie, bonus edilizi 2026, APE, acustica, sicurezza in cantiere, perizie ed eventi: le risposte dell'Arch. Matteo Casari di Mirandola alle domande più frequenti."
+    },
+    "hero": {
+      "etichetta": "Domande frequenti",
+      "titolo": "{domande} domande, *risposte chiare*",
+      "testo": "Le domande che le persone fanno più spesso su architetti, pratiche edilizie e servizi tecnici nella bassa modenese, con risposte dell’Arch. Matteo Casari.",
+      "immagine": "/media/progetti/villetta-x-lam-mirandola/foto-02-1066.webp"
+    }
+  },
+  "contatti": {
+    "seo": {
+      "titolo": "Contatti e dove siamo: studio a Mirandola | Arch. Matteo Casari",
+      "descrizione": "Studio di architettura Matteo Casari, Via La Marchesa 25, 41037 Mirandola (MO). Tel. +39 328 022 5705, matteocasariarchitetto@gmail.com. Lun–ven 9–18, sabato 9–12."
+    }
+  },
+  "sistemi": {
+    "seo": {
+      "titolo": "Light Steel Frame e Isotex a Mirandola | Arch. Matteo Casari",
+      "descrizione": "Progettare in Light Steel Frame (LSF) e con i blocchi cassero Isotex in legno cemento: definizione, prestazioni, fasi di cantiere e confronto con muratura e cemento armato. Studio Arch. Matteo Casari, Mirandola."
+    }
+  },
+  "link": {
+    "seo": {
+      "titolo": "Link utili e collaborazioni | Arch. Matteo Casari",
+      "descrizione": "Professionisti con cui collabora lo studio di architettura Matteo Casari di Mirandola, enti di riferimento e link utili per l'edilizia."
+    }
+  }
+}

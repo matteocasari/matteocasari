@@ -5,10 +5,13 @@
 // è statica e già aperta. Immagini originali dello studio (matteocasariarchitetto).
 import Img from "./Img.astro";
 
-interface Props { image?: string; old?: string }
+interface Props { image?: string; old?: string; testi: { riga1: string; riga2: string; testo: string; bottone: string; frase: string } }
 // Foto originale dello studio: Villa Molza (restauro). La hero la mostra prima in bianco e nero (archivio)
 // e la fa virare a colori allo scorrere, mentre la finestra si apre: dall'esistente all'opera restaurata.
-const { image = "home/architettura", old = "home/architettura" } = Astro.props;
+const { image = "home/architettura", old = "home/architettura", testi } = Astro.props as { image?: string; old?: string; testi: { riga1: string; riga2: string; testo: string; bottone: string; frase: string } };
+const esc = (x: string) => x.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+// nella frase finale la parola tra *asterischi* resta più chiara, come nel disegno originale
+const frase = esc(testi.frase).replace(/\*([^*]+)\*/g, '<span class="text-white/55">$1</span>');
 ---
 
 <section class="hq on-dark relative text-white" data-no-reveal aria-labelledby="hero-title">
@@ -33,11 +36,11 @@ const { image = "home/architettura", old = "home/architettura" } = Astro.props;
       <div class="flex items-end justify-between gap-8">
         <div class="max-w-xl">
           <h1 id="hero-title" class="text-[clamp(1.9rem,2vw+1.1rem,3rem)] font-bold leading-[1.04] tracking-[-0.035em]">
-            <span class="sr-only">Matteo Casari, </span>Studio di architettura<br /> a Mirandola
+            <span class="sr-only">Matteo Casari, </span>{testi.riga1}<br /> {testi.riga2}
           </h1>
-          <p class="hq-lead mt-4 max-w-md text-sm leading-relaxed text-white/70">Progettazione e direzione lavori, interni, acustica, energia e sicurezza nei cantieri, dal primo sopralluogo al collaudo, nella bassa modenese.</p>
+          <p class="hq-lead mt-4 max-w-md text-sm leading-relaxed text-white/70">{testi.testo}</p>
           <div class="mt-7 flex gap-1.5">
-            <a href="/progetti/" class="btn btn-primary min-w-[13rem] sm:min-w-[16rem]">Guarda i progetti</a>
+            <a href="/progetti/" class="btn btn-primary min-w-[13rem] sm:min-w-[16rem]">{testi.bottone}</a>
             <a href="/chi-sono/" class="btn-arrow" aria-label="Scopri lo studio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg></a>
           </div>
         </div>
@@ -46,7 +49,7 @@ const { image = "home/architettura", old = "home/architettura" } = Astro.props;
 
     <!-- frase che compare a finestra aperta -->
     <div class="hq-after container-site pointer-events-none absolute inset-x-0 top-1/2">
-      <p class="max-w-5xl text-display">Dal progetto al cantiere, un solo <span class="text-white/55">interlocutore</span> per l’intera opera.</p>
+      <p class="max-w-5xl text-display" set:html={frase} />
     </div>
   </div>
 </section>

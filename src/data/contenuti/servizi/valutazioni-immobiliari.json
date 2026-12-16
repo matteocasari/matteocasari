@@ -1,0 +1,60 @@
+{
+  "ordine": 90,
+  "slug": "valutazioni-immobiliari",
+  "nav": "Valutazioni immobiliari",
+  "name": "Valutazioni immobiliari e conformità",
+  "serviceType": "Stime immobiliari e attestazioni di conformità urbanistica e catastale",
+  "h1": "Valutazioni immobiliari e *conformità urbanistica*",
+  "seoTitle": "Valutazioni immobiliari a Mirandola | Arch. Matteo Casari",
+  "description": "Stime del valore di mercato secondo gli standard internazionali (IVS), il Codice Tecnoborsa e le linee guida ABI; attestazioni di conformità urbanistica e catastale per rogiti e mutui in Emilia-Romagna.",
+  "hero": "/media/valutazioni/edifici-1000.webp",
+  "card": "/media/valutazioni/stima-1100.webp",
+  "short": "Stime del valore di mercato secondo IVS, Tecnoborsa e linee guida ABI, e attestazioni di conformità urbanistica e catastale.",
+  "lead": "La **stima del valore di mercato degli immobili** secondo gli **standard internazionali di valutazione (IVS)**, il Codice delle valutazioni immobiliari di **Tecnoborsa** e le linee guida **ABI**, che richiedono al perito capacità ed esperienza dimostrabili anche con un certificato di un ente accreditato ISO IEC 17024.",
+  "tags": [
+    "Stime immobiliari",
+    "Standard IVS",
+    "Linee guida ABI",
+    "Conformità catastale"
+  ],
+  "blocks": [
+    {
+      "type": "split",
+      "eyebrow": "Valutazioni",
+      "title": "Da una stima soggettiva a una valutazione verificabile",
+      "paras": [
+        "Gli accordi di Basilea, gli IAS/IFRS, la consulenza per gli organi di giustizia e per i privati richiedono **rapporti di valutazione** sempre più professionali, in applicazione degli standard estimativi internazionali.",
+        "In Italia gli standard trasformano l’approccio alle valutazioni: si passa da una modalità **soggettiva e poco verificabile** a una **oggettiva e verificabile**, certificando il processo di valutazione e il risultato ottenuto."
+      ],
+      "img": "/media/valutazioni/standard-1041.webp",
+      "contain": true
+    },
+    {
+      "type": "split",
+      "eyebrow": "Conformità",
+      "title": "Attestazione di conformità urbanistica e catastale",
+      "paras": [
+        "Conoscere la **conformità edilizia e urbanistica** è utile in caso di trasferimento, surroga o accensione di un mutuo. In caso di rogito la responsabilità della conformità non è del notaio ma del **venditore**: per tutelarsi si può affidare la dichiarazione a un tecnico abilitato.",
+        "Lo studio offre garanzie di qualità e celerità per questa pratica, **obbligatoria a Modena e in Emilia-Romagna**, a prezzi concorrenziali."
+      ],
+      "img": "/media/valutazioni/conformita-909.webp",
+      "contain": true,
+      "reverse": true
+    }
+  ],
+  "cta": "Devi stimare un immobile o verificarne la conformità prima del rogito?",
+  "faq": [
+    {
+      "q": "Con quali standard stimate gli immobili?",
+      "a": "Standard internazionali di valutazione (IVS), Codice delle valutazioni immobiliari di Tecnoborsa e linee guida ABI."
+    },
+    {
+      "q": "Chi è responsabile della conformità urbanistica al rogito?",
+      "a": "Il venditore, non il notaio: per tutelarsi può affidare a un tecnico abilitato la dichiarazione di conformità urbanistica e catastale, obbligatoria a Modena e in Emilia-Romagna."
+    },
+    {
+      "q": "Quando serve la verifica di conformità?",
+      "a": "In caso di compravendita, surroga o accensione di un mutuo."
+    }
+  ]
+}

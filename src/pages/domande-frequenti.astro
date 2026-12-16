@@ -1,4 +1,5 @@
 ---
+import pagine from "../data/contenuti/pagine.json";
 // Tutte le domande frequenti per area: pagina pensata per motori di ricerca e assistenti AI (FAQPage unico),
 // con collegamenti ai servizi e alle guide di approfondimento.
 import Base from "../layouts/Base.astro";
@@ -14,14 +15,14 @@ const guidePer = (pagina: string) => guide.filter((g) => g.servizi.some((s) => p
 ---
 
 <Base footerCta={false}
-  title="Domande frequenti: architetto a Mirandola | Arch. Matteo Casari"
-  description="Costi dell'architetto, CILA e SCIA, sanatorie, bonus edilizi 2026, APE, acustica, sicurezza in cantiere, perizie ed eventi: le risposte dell'Arch. Matteo Casari di Mirandola alle domande più frequenti."
+  title={pagine.domande.seo.titolo}
+  description={pagine.domande.seo.descrizione}
   image="progettazione/schizzo"
   overlay
   crumbs={crumbs}
   schema={[faqPage("/domande-frequenti/", tutte)]}
 >
-  <PageHero image="progetti/villetta-x-lam-mirandola/foto-02" eyebrow="Domande frequenti" title={`${tutte.length} domande, *risposte chiare*`} text="Le domande che le persone fanno più spesso su architetti, pratiche edilizie e servizi tecnici nella bassa modenese, con risposte dell’Arch. Matteo Casari." crumbs={crumbs} />
+  <PageHero image={pagine.domande.hero.immagine} eyebrow={pagine.domande.hero.etichetta} title={pagine.domande.hero.titolo.replace("{domande}", String(tutte.length))} text={pagine.domande.hero.testo} crumbs={crumbs} />
 
   <nav class="container-site pt-10 md:pt-14" aria-label="Aree">
     <ul class="flex flex-wrap gap-2">
