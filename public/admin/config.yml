@@ -229,7 +229,7 @@ collections:
       - { label: Indirizzo della pagina, name: slug, widget: hidden }
       - { label: Nome nel menu, name: nav, widget: string }
       - { label: Nome completo, name: name, widget: string }
-      - { label: Titolo della pagina, name: h1, widget: string, hint: "La parte tra *asterischi* compare in corsivo." }
+      - { label: Titolo della pagina, name: h1, widget: string, hint: "La parte tra due asterischi compare in corsivo, ad esempio `Restauro *conservativo*`." }
       - { label: Testo di apertura, name: lead, widget: text }
       - { label: Descrizione breve (schede dei servizi), name: short, widget: text }
       - { label: Parole chiave, name: tags, widget: list, required: false }
@@ -257,7 +257,7 @@ collections:
                 widget: list
                 label_singular: paragrafo
                 required: false
-                field: { label: Paragrafo, name: p, widget: text, hint: "**grassetto** tra due asterischi doppi, [testo del link](/indirizzo/) per un collegamento" }
+                field: { label: Paragrafo, name: p, widget: text, hint: "Grassetto: `**parola**`. Collegamento: `[testo del link](/acustica/)`." }
               - { label: Elenco puntato, name: list, widget: list, required: false, field: { label: Voce, name: v, widget: text } }
               - { label: Foto, name: img, widget: image }
               - { label: Foto a sinistra, name: reverse, widget: boolean, required: false, default: false }
@@ -581,14 +581,14 @@ collections:
                   - { label: 'Titolo, riga 2', name: riga2, widget: string }
                   - { label: Testo, name: testo, widget: text }
                   - { label: Pulsante, name: bottone, widget: string }
-                  - { label: Frase che compare scorrendo, name: frase, widget: text, hint: "La parola tra *asterischi* resta più chiara." }
+                  - { label: Frase che compare scorrendo, name: frase, widget: text, hint: "La parola tra due asterischi resta più chiara, ad esempio `un solo *interlocutore*`." }
               - label: Servizi
                 name: servizi
                 widget: object
                 collapsed: true
                 fields:
                   - { label: Etichetta, name: etichetta, widget: string }
-                  - { label: Titolo, name: titolo, widget: string, hint: "La parte tra *asterischi* compare in corsivo." }
+                  - { label: Titolo, name: titolo, widget: string, hint: "La parte tra due asterischi compare in corsivo, ad esempio `Restauro *conservativo*`." }
                   - { label: Testo, name: testo, widget: text }
                   - label: Foto che scorrono (massimo 8)
                     name: carosello
@@ -619,7 +619,7 @@ collections:
                 fields:
                   - { label: Etichetta, name: etichetta, widget: string }
                   - { label: Titolo, name: titolo, widget: string }
-                  - { label: Testo, name: testo, widget: text, hint: "**grassetto** tra due asterischi doppi." }
+                  - { label: Testo, name: testo, widget: text, hint: "Grassetto: `**parola**`." }
                   - { label: Foto, name: foto, widget: image }
                   - { label: Pulsante, name: bottone, widget: string }
               - label: Sistemi costruttivi
@@ -660,7 +660,7 @@ collections:
                 collapsed: true
                 fields:
                   - { label: Etichetta piccola, name: etichetta, widget: string }
-                  - { label: Titolo, name: titolo, widget: string, hint: "La parte tra *asterischi* compare in corsivo." }
+                  - { label: Titolo, name: titolo, widget: string, hint: "La parte tra due asterischi compare in corsivo, ad esempio `Restauro *conservativo*`." }
                   - { label: Testo, name: testo, widget: text }
                   - { label: Foto, name: immagine, widget: image }
           - { label: Progetti, name: progetti, widget: object, collapsed: true, hint: "Nel testo di apertura {progetti} e {foto} diventano i numeri aggiornati.", fields: [*seo, *hero] }
@@ -698,7 +698,7 @@ collections:
               - { label: Profilo Facebook personale, name: facebookPersonale, widget: string, required: false }
               - { label: Curriculum (link al PDF), name: cv, widget: file, required: false }
               - { label: Comuni in cui lavora lo studio, name: comuniServiti, widget: list, hint: "Per Google: i comuni della zona servita." }
-          - { label: Biografia (pagina Chi sono), name: bio, widget: list, label_singular: paragrafo, collapsed: true, field: { label: Paragrafo, name: p, widget: text, hint: "**grassetto** tra due asterischi doppi." } }
+          - { label: Biografia (pagina Chi sono), name: bio, widget: list, label_singular: paragrafo, collapsed: true, field: { label: Paragrafo, name: p, widget: text, hint: "Grassetto: `**parola**`." } }
           - { label: Qualifiche, name: qualifiche, widget: list, label_singular: qualifica, collapsed: true, field: { label: Qualifica, name: q, widget: string } }
           - { label: Incarichi, name: incarichi, widget: list, label_singular: incarico, collapsed: true, field: { label: Incarico, name: i, widget: string } }
           - label: Il metodo (le quattro fasi)
