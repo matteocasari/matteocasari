@@ -1,7 +1,7 @@
 # Matteo Casari Architetto – sito web
 
 Sito statico dello studio di architettura **Matteo Casari Architetto** (Mirandola, Modena).
-Astro 5 + Tailwind CSS 4, pubblicazione su Netlify (`netlify.toml`, moduli con Netlify Forms).
+Astro 5 + Tailwind CSS 4, pubblicazione su Netlify (`netlify.toml`, modulo contatti su Google Fogli tramite Apps Script: URL in `src/data/site.ts`, `formEndpoint`).
 
 ## Comandi
 

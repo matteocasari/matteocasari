@@ -9,6 +9,8 @@ export const site = {
   email: "matteocasariarchitetto@gmail.com",
   phone: { label: "+39 328 022 5705", tel: "+393280225705" },
   whatsapp: "https://wa.me/393280225705", // stesso cellulare dello studio
+  // modulo contatti: URL /exec dell'app web Google Apps Script (account matteocasari.oamo@gmail.com) che salva su Google Fogli e manda la mail
+  formEndpoint: "https://script.google.com/macros/s/AKfycbwGXpAK9VK5LuLKTZ8ru5DgZdKGnS3U9fQuNNmXKrEGn19LmVW2z4QYtBew7Q4z0P6Diw/exec",
   piva: "02966800365",
   address: { street: "Via La Marchesa, 25", postalCode: "41037", city: "Mirandola", province: "MO", region: "Emilia-Romagna" },
   geo: { lat: 44.896249, lng: 11.0546847 },

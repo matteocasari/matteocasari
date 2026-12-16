@@ -1,17 +1,22 @@
 ---
-// Modulo contatti (Netlify Forms, nessun cookie di terze parti), al posto del form Weebly originale. Honeypot anti-spam.
+// Modulo contatti: le richieste vanno a un'app web Google Apps Script (site.formEndpoint) che le salva su Google Fogli
+// e manda la mail allo studio. Anti-spam: campo trappola, tempo minimo di compilazione, invio possibile solo dal sito (JS).
+// Telefono: accettati +39, spazi, trattini e punti; nel foglio viene salvato come testo (niente errore del +39).
 import { servizi } from "../data/servizi";
+import { site, whatsappUrl } from "../data/site";
 const input = "mt-2 block w-full border-0 border-b border-ink/25 bg-transparent px-0 py-3 text-base text-ink placeholder:text-ink/40 focus:border-accento-deep focus:outline-none focus:ring-0";
 const label = "text-[0.7rem] font-bold uppercase tracking-[0.16em] text-ink/70";
+const link = "font-semibold underline underline-offset-2";
 ---
 
-<form name="richiesta" method="POST" action="/grazie/" data-netlify="true" netlify-honeypot="sito-web" class="grid gap-x-8 gap-y-6 sm:grid-cols-2">
-  <input type="hidden" name="form-name" value="richiesta" />
-  <p class="hidden"><label>Non compilare: <input name="sito-web" tabindex="-1" autocomplete="off" /></label></p>
-  <label class="block"><span class={label}>Nome e cognome *</span><input class={input} name="nome" autocomplete="name" required /></label>
-  <label class="block"><span class={label}>Email *</span><input class={input} type="email" name="email" autocomplete="email" required /></label>
-  <label class="block"><span class={label}>Telefono</span><input class={input} type="tel" name="telefono" autocomplete="tel" /></label>
-  <label class="block"><span class={label}>Comune dell’immobile o dell’evento</span><input class={input} name="comune" placeholder="es. Mirandola, San Felice sul Panaro" /></label>
+<form data-modulo data-endpoint={site.formEndpoint} method="POST" action="/grazie/" class="grid gap-x-8 gap-y-6 sm:grid-cols-2">
+  <p class="hidden" aria-hidden="true"><label>Non compilare: <input name="sito-web" tabindex="-1" autocomplete="off" /></label></p>
+  <input type="hidden" name="tempo" value="" />
+  <input type="hidden" name="pagina" value="" />
+  <label class="block"><span class={label}>Nome e cognome *</span><input class={input} name="nome" autocomplete="name" maxlength="120" required /></label>
+  <label class="block"><span class={label}>Email *</span><input class={input} type="email" name="email" autocomplete="email" maxlength="160" required /></label>
+  <label class="block"><span class={label}>Telefono</span><input class={input} type="tel" name="telefono" autocomplete="tel" inputmode="tel" maxlength="25" placeholder="es. +39 333 123 4567" /></label>
+  <label class="block"><span class={label}>Comune dell’immobile o dell’evento</span><input class={input} name="comune" maxlength="120" placeholder="es. Mirandola, San Felice sul Panaro" /></label>
   <label class="block sm:col-span-2">
     <span class={label}>Di cosa hai bisogno?</span>
     <select class={input} name="servizio">
@@ -22,13 +27,83 @@ const label = "text-[0.7rem] font-bold uppercase tracking-[0.16em] text-ink/70";
       <option>Altro</option>
     </select>
   </label>
-  <label class="block sm:col-span-2"><span class={label}>Messaggio *</span><textarea class={input + " min-h-32 resize-y"} name="messaggio" required placeholder="Tipo di immobile o di intervento, tempi, domande…"></textarea></label>
+  <label class="block sm:col-span-2"><span class={label}>Messaggio *</span><textarea class={input + " min-h-32 resize-y"} name="messaggio" maxlength="5000" required placeholder="Tipo di immobile o di intervento, tempi, domande…"></textarea></label>
   <label class="flex items-start gap-3 text-sm leading-relaxed text-ink/75 sm:col-span-2">
     <input type="checkbox" name="privacy" value="accettata" required class="mt-1 size-4 shrink-0 accent-[#c21c41]" />
     <span>Ho letto l’<a href="/privacy-policy/" class="underline underline-offset-2 hover:text-accento-deep">informativa privacy</a> e acconsento al trattamento dei dati per ricevere una risposta. *</span>
   </label>
   <div class="flex flex-wrap items-center gap-6 sm:col-span-2">
-    <button type="submit" class="btn btn-primary">Invia la richiesta</button>
+    <button type="submit" class="btn btn-primary" data-invia>Invia la richiesta</button>
     <p class="text-xs text-ink/60">Sarai ricontattato al più presto. * Campi obbligatori</p>
   </div>
+  <p data-stato role="alert" class="hidden border-l-2 border-accento pl-4 text-sm leading-relaxed text-ink sm:col-span-2">
+    <span data-stato-testo></span>
+    Puoi anche scrivere a <a class={link} href={`mailto:${site.email}`}>{site.email}</a> o su <a class={link} href={whatsappUrl} target="_blank" rel="noopener">WhatsApp</a>.
+  </p>
+  <noscript>
+    <p class="text-sm text-ink sm:col-span-2">Per inviare il modulo serve JavaScript attivo. In alternativa scrivi a <a class={link} href={`mailto:${site.email}`}>{site.email}</a> o chiama il {site.phone.label}.</p>
+  </noscript>
 </form>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>("form[data-modulo]");
+  if (form) {
+    const aperto = Date.now();
+    const campo = (n: string) => form.elements.namedItem(n) as HTMLInputElement;
+    const tel = campo("telefono");
+    const bottone = form.querySelector<HTMLButtonElement>("[data-invia]")!;
+    const stato = form.querySelector<HTMLElement>("[data-stato]")!;
+    const statoTesto = form.querySelector<HTMLElement>("[data-stato-testo]")!;
+
+    // Telefono: solo cifre, spazi, ( ) . - / e un "+" iniziale; da 6 a 15 cifre. Vuoto va bene (campo facoltativo).
+    const controllaTelefono = () => {
+      const v = tel.value.trim();
+      const cifre = v.replace(/\D/g, "").length;
+      const ok = !v || (/^\+?[\d\s().\/-]+$/.test(v) && cifre >= 6 && cifre <= 15);
+      tel.setCustomValidity(ok ? "" : "Inserisci un numero valido: solo cifre e spazi, con il prefisso +39 se vuoi.");
+      return ok;
+    };
+    tel.addEventListener("input", controllaTelefono);
+
+    const mostraErrore = (testo: string) => {
+      statoTesto.textContent = testo;
+      stato.classList.remove("hidden");
+    };
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      stato.classList.add("hidden");
+      if (!controllaTelefono() || !form.reportValidity()) return;
+
+      const endpoint = form.dataset.endpoint;
+      if (!endpoint) {
+        mostraErrore("Il modulo non è ancora attivo.");
+        return;
+      }
+
+      campo("tempo").value = String(Math.round((Date.now() - aperto) / 1000));
+      campo("pagina").value = location.pathname;
+
+      // il pulsante .btn ha la scritta duplicata per l'effetto hover (lib/buttons.ts): si cambiano entrambe le copie
+      const scritte = [...bottone.querySelectorAll<HTMLElement>(".btn-label, .btn-hover > span")];
+      const scriviBottone = (t: string) => (scritte.length ? scritte.forEach((s) => (s.textContent = t)) : (bottone.textContent = t));
+      const testoBottone = "Invia la richiesta";
+      bottone.disabled = true;
+      scriviBottone("Invio in corso…");
+      try {
+        // URLSearchParams = richiesta "semplice": nessun preflight CORS verso Google.
+        const res = await fetch(endpoint, { method: "POST", body: new URLSearchParams(new FormData(form) as unknown as Record<string, string>) });
+        const esito = await res.json();
+        if (esito.ok) {
+          location.href = "/grazie/";
+          return;
+        }
+        mostraErrore(esito.errore || "Invio non riuscito, riprova tra poco.");
+      } catch {
+        mostraErrore("Invio non riuscito, riprova tra poco.");
+      }
+      bottone.disabled = false;
+      scriviBottone(testoBottone);
+    });
+  }
+</script>
